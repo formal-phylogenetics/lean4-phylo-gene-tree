@@ -31,9 +31,9 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | [3. Evolutionary models and model selection](#3-evolutionary-models-and-model-selection) | 75 | 0 | 0 | 0 | 75 |
 | [4. Bayesian inference](#4-bayesian-inference) | 54 | 0 | 0 | 0 | 54 |
 | [5. Parsimony, support, rooting and scalable inference](#5-parsimony-support-rooting-and-scalable-inference) | 63 | 0 | 0 | 0 | 63 |
-| [6. Ancestral state and sequence reconstruction](#6-ancestral-state-and-sequence-reconstruction) | 25 | 0 | 0 | 0 | 25 |
+| [6. Ancestral state and sequence reconstruction](#6-ancestral-state-and-sequence-reconstruction) | 22 | 0 | 0 | 0 | 22 |
 | [7. Alignment-free tree inference](#7-alignment-free-tree-inference) | 32 | 0 | 0 | 0 | 32 |
-| **All** | **386** | **0** | **0** | **2** | **384** |
+| **All** | **383** | **0** | **0** | **2** | **381** |
 
 <!-- END catalog:summary -->
 
@@ -428,9 +428,6 @@ substitution models of family 3 go to the root library.
 - [ ] Moutet, Rivals, Pardi (2025), [Algorithms to reconstruct past indels: The deletion-only parsimony problem](https://doi.org/10.1371/journal.pcbi.1012585)
 - [ ] Salman, Hosszú (2025), [TaxaTreeMapper: A Novel Algorithm for Phylogenetic Ancestral State Reconstruction Using Set Theory](https://doi.org/10.36244/icj.2025.5.2)
 - [ ] Jin (2026), [A three-leaf counterexample for Fitch reconstruction under a molecular clock](https://clopen.solutions/submissions/aim-paper-main-43/v1/)
-- [ ] random-notes contributors (2026), [Accuracy and safety radii for Fitch ancestral-state reconstruction](https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/fitch-ancestral-reconstruction/paper.tex)
-- [ ] random-notes contributors (2026), [How few tips can determine a Fitch root state? Exact support counts and optimal tip placement](https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/fitch-extremal/paper.tex)
-- [ ] random-notes contributors (2026), [When Fitch root-support counts stabilize and how tree shape changes the minimum](https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/fitch-minimum-support/paper.tex)
 
 ### 7. Alignment-free tree inference
 

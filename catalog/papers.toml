@@ -1,17 +1,37 @@
 # The papers of this hub, one [[paper]] per repository to be, grouped by family of methods:
-# estimating a tree from sequences, typically one alignment or locus.
+# estimating a tree from sequences, typically one locus, aligned or not, and reconstructing the
+# ancestral states and sequences at its nodes.
 #
-# Started on 2026-11-25 from the maintainer's checklist and its expansion. Authors, years, titles and
-# links are the lists', checked against Crossref, which gave the links that the lists lacked. Each
-# formalization records the exact citation in its Phase 0, and corrects the entry here. Jukes and
-# Cantor's chapter "Evolution of Protein Molecules" (in H. N. Munro (ed.), Mammalian Protein
-# Metabolism III, Academic Press, 1969), the source of the JC69 model, is the source of a foundation
-# (the root's sequence models), not a paper of this catalog.
+# Started on 2026-11-25 from the maintainer's checklist and its expansion. The families, their
+# papers and the order of the papers in each, by year, are those of the maintainer's catalogue of
+# the field (2026-11-28). The citations of the entries made before it were checked against Crossref;
+# the others are the catalogue's. Each formalization records the exact citation in its Phase 0, and
+# corrects the entry here. Jukes and Cantor's chapter "Evolution of Protein Molecules" (in H. N.
+# Munro (ed.), Mammalian Protein Metabolism III, Academic Press, 1969), the source of the JC69
+# model, is the source of a foundation (the root's sequence models), not a paper of this catalog.
 #
 # Fields of a paper:
 #   id          the repository is lean4-<id>: the method's name in lower case when the paper names
 #               one, otherwise first author and year, with a keyword when two papers would share it
-#   family      the 
+#   family      the [[family]] it belongs to (each paper is in exactly one)
+#   order       its place in the family, by year
+#   short       the method's name, when it has one
+#   kind        "theory" (an identifiability, consistency or characterization theorem),
+#               "theory+algorithm", "theory+method", or "method"
+#   root        the Lean package, the root of its code and, by default, the paper's name: the
+#               method's name, otherwise first author and year (lean4-phylogenetics'
+#               docs/CONVENTIONS.md, Section 2)
+#   paper       optional: the paper's name, when it is not the root (CONVENTIONS, Section 2)
+#   status      "todo", "partial" (some results are formalized elsewhere: see covered_by),
+#               "in-progress" (its repository exists), or "formalized"
+#   repo        only when the repository is not named lean4-<id>, as for papers on one topic that
+#               share a repository (CONVENTIONS, Section 3)
+#   commit      for a formalized paper: the commit that other repositories require
+#   uses        other hubs whose library its formalization requires, besides this one
+#   builds_on   ids of papers, of any hub's catalog, whose results its proofs use. Only what is known
+#               before the paper's inventory; its Phase 1 completes the list here
+#   covered_by  what is already formalized, and where
+#   note        anything else
 
 [[family]]
 id = 1
@@ -34,6 +54,14 @@ title = "Bayesian inference"
 [[family]]
 id = 5
 title = "Parsimony, support, rooting and scalable inference"
+
+[[family]]
+id = 6
+title = "Ancestral state and sequence reconstruction"
+
+[[family]]
+id = 7
+title = "Alignment-free tree inference"
 
 # ---------------------------------------------------------------------------------------------
 # 1. Maximum likelihood
@@ -65,21 +93,96 @@ root = "Felsenstein1981"
 status = "todo"
 
 [[paper]]
-id = "rogers1997"
+id = "masami1984"
 family = 1
 order = 3
-authors = "Rogers"
+authors = "Masami, Taka-aki"
+year = "1984"
+title = "MAXIMUM LIKELIHOOD METHOD OF PHYLOGENETIC INFERENCE FROM DNA SEQUENCE DATA"
+url = "https://doi.org/10.5691/jjb.5.1"
+kind = "method"
+root = "Masami1984"
+status = "todo"
+
+[[paper]]
+id = "goldman1990"
+family = 1
+order = 4
+authors = "Goldman"
+year = "1990"
+title = "Maximum Likelihood Inference of Phylogenetic Trees, with Special Reference to a Poisson Process Model of DNA Substitution and to Parsimony Analyses"
+url = "https://doi.org/10.2307/2992355"
+kind = "theory+algorithm"
+root = "Goldman1990"
+status = "todo"
+
+[[paper]]
+id = "kishino1990"
+family = 1
+order = 5
+authors = "Kishino, Miyata, Hasegawa"
+year = "1990"
+title = "Maximum likelihood inference of protein phylogeny and the origin of chloroplasts"
+url = "https://doi.org/10.1007/bf02109483"
+kind = "method"
+root = "Kishino1990"
+status = "todo"
+
+[[paper]]
+id = "fastdnaml"
+family = 1
+order = 6
+short = "fastDNAmL"
+authors = "Olsen et al."
+year = "1994"
+title = "fastDNAmL: a tool for construction of phylogenetic trees of DNA sequences using maximum likelihood."
+url = "https://doi.org/10.1093/bioinformatics/10.1.41"
+kind = "method"
+root = "Fastdnaml"
+status = "todo"
+
+[[paper]]
+id = "molphy"
+family = 1
+order = 7
+short = "MOLPHY"
+authors = "Adachi, Hasegawa"
+year = "1996"
+title = "MOLPHY version 2.3 : programs for molecular phylogenetics based on maximum likelihood"
+url = "https://stat.sys.i.kyoto-u.ac.jp/titech/class/doc/csm96.pdf"
+kind = "method"
+root = "Molphy"
+status = "todo"
+
+[[paper]]
+id = "paml"
+family = 1
+order = 8
+short = "PAML"
+authors = "Yang"
 year = "1997"
-title = "On the Consistency of Maximum Likelihood Estimation of Phylogenetic Trees from Nucleotide Sequences"
-url = "https://doi.org/10.2307/2413629"
-kind = "theory"
-root = "Rogers1997"
+title = "PAML: a program package for phylogenetic analysis by maximum likelihood"
+url = "https://doi.org/10.1093/bioinformatics/13.5.555"
+kind = "method"
+root = "Paml"
+status = "todo"
+
+[[paper]]
+id = "rogers1998"
+family = 1
+order = 9
+authors = "Rogers, Swofford"
+year = "1998"
+title = "A fast method for approximating maximum likelihoods of phylogenetic trees from nucleotide sequences"
+url = "https://doi.org/10.1080/106351598261049"
+kind = "method"
+root = "Rogers1998"
 status = "todo"
 
 [[paper]]
 id = "lewis1998"
 family = 1
-order = 4
+order = 10
 authors = "Lewis"
 year = "1998"
 title = "A Genetic Algorithm for Maximum-Likelihood Phylogeny Inference Using Nucleotide Sequence Data"
@@ -89,9 +192,107 @@ root = "Lewis1998"
 status = "todo"
 
 [[paper]]
+id = "stewart2001"
+family = 1
+order = 11
+authors = "Stewart et al."
+year = "2001"
+title = "Parallel Implementation and Performance of FastDNAml - A Program for Maximum Likelihood Phylogenetic Inference"
+url = "https://doi.org/10.1145/582034.582054"
+kind = "method"
+root = "Stewart2001"
+status = "todo"
+
+[[paper]]
+id = "salter2001"
+family = 1
+order = 12
+authors = "Salter, Pearl"
+year = "2001"
+title = "Stochastic search strategy for estimation of maximum likelihood phylogenetic trees."
+url = "https://doi.org/10.1080/10635150117772"
+kind = "method"
+root = "Salter2001"
+status = "todo"
+
+[[paper]]
+id = "friedman2002"
+family = 1
+order = 13
+authors = "Friedman et al."
+year = "2002"
+title = "A Structural EM Algorithm for Phylogenetic Inference"
+url = "https://doi.org/10.1089/10665270252935494"
+kind = "method"
+root = "Friedman2002"
+status = "todo"
+
+[[paper]]
+id = "stamatakis2002-accelerating"
+family = 1
+order = 14
+authors = "Stamatakis et al."
+year = "2002"
+title = "Accelerating Parallel Maximum Likelihood-Based Phylogenetic Tree Calculations Using Subtree Equality Vectors"
+url = "https://doi.org/10.1109/sc.2002.10016"
+kind = "method"
+root = "Stamatakis2002Accelerating"
+status = "todo"
+
+[[paper]]
+id = "axml"
+family = 1
+order = 15
+short = "AxML"
+authors = "Stamatakis et al."
+year = "2002"
+title = "AxML: a fast program for sequential and parallel phylogenetic tree calculations based on the maximum likelihood method."
+url = "https://doi.org/10.1109/csb.2002.1039325"
+kind = "method"
+root = "Axml"
+status = "todo"
+
+[[paper]]
+id = "brauer2002"
+family = 1
+order = 16
+authors = "Brauer et al."
+year = "2002"
+title = "Genetic Algorithms and Parallel Processing in Maximum-Likelihood Phylogeny Inference"
+url = "https://doi.org/10.1093/oxfordjournals.molbev.a003994"
+kind = "method"
+root = "Brauer2002"
+status = "todo"
+
+[[paper]]
+id = "lemmon2002"
+family = 1
+order = 17
+authors = "Lemmon, Milinkovitch"
+year = "2002"
+title = "The metapopulation genetic algorithm: An efficient solution for the problem of large phylogeny estimation"
+url = "https://doi.org/10.1073/pnas.162224399"
+kind = "method"
+root = "Lemmon2002"
+status = "todo"
+
+[[paper]]
+id = "tree-puzzle"
+family = 1
+order = 18
+short = "TREE-PUZZLE"
+authors = "Schmidt et al."
+year = "2002"
+title = "TREE-PUZZLE: maximum likelihood phylogenetic analysis using quartets and parallel computing"
+url = "https://doi.org/10.1093/bioinformatics/18.3.502"
+kind = "method"
+root = "TreePuzzle"
+status = "todo"
+
+[[paper]]
 id = "phyml"
 family = 1
-order = 5
+order = 19
 short = "PhyML"
 authors = "Guindon, Gascuel"
 year = "2003"
@@ -102,21 +303,57 @@ root = "PhyMl"
 status = "todo"
 
 [[paper]]
-id = "chor2005"
+id = "jonsson2003"
 family = 1
-order = 6
-authors = "Chor, Tuller"
+order = 20
+authors = "Jönsson, Söderberg"
+year = "2003"
+title = "An Approximate Maximum Likelihood Approach, Applied to Phylogenetic Trees"
+url = "https://doi.org/10.1089/106652703322539060"
+kind = "method"
+root = "Jonsson2003"
+status = "todo"
+
+[[paper]]
+id = "stamatakis2004"
+family = 1
+order = 21
+authors = "Stamatakis, Ludwig, Meier"
+year = "2004"
+title = "A fast program for maximum likelihood-based inference of large phylogenetic trees"
+url = "https://doi.org/10.1145/967900.967940"
+kind = "method"
+root = "Stamatakis2004"
+status = "todo"
+
+[[paper]]
+id = "poladian2005"
+family = 1
+order = 22
+authors = "Poladian"
 year = "2005"
-title = "Maximum Likelihood of Evolutionary Trees: Hardness and Approximation"
-url = "https://doi.org/10.1093/bioinformatics/bti1027"
-kind = "theory"
-root = "Chor2005"
+title = "A GA for maximum likelihood phylogenetic inference using neighbour-joining as a genotype to phenotype mapping"
+url = "https://doi.org/10.1145/1068009.1068076"
+kind = "method"
+root = "Poladian2005"
+status = "todo"
+
+[[paper]]
+id = "stamatakis2005-program"
+family = 1
+order = 23
+authors = "Stamatakis"
+year = "2005"
+title = "An efficient program for phylogenetic inference using simulated annealing"
+url = "https://doi.org/10.1109/ipdps.2005.90"
+kind = "method"
+root = "Stamatakis2005Program"
 status = "todo"
 
 [[paper]]
 id = "hordijk2005"
 family = 1
-order = 7
+order = 24
 authors = "Hordijk, Gascuel"
 year = "2005"
 title = "Improving the Efficiency of SPR Moves in Phylogenetic Tree Search Methods Based on Maximum Likelihood"
@@ -126,9 +363,47 @@ root = "Hordijk2005"
 status = "todo"
 
 [[paper]]
+id = "chor2005"
+family = 1
+order = 25
+authors = "Chor, Tuller"
+year = "2005"
+title = "Maximum Likelihood of Evolutionary Trees: Hardness and Approximation"
+url = "https://doi.org/10.1093/bioinformatics/bti1027"
+kind = "theory"
+root = "Chor2005"
+status = "todo"
+
+[[paper]]
+id = "piqpnni"
+family = 1
+order = 26
+short = "pIQPNNI"
+authors = "Minh et al."
+year = "2005"
+title = "pIQPNNI: parallel reconstruction of large maximum likelihood phylogenies"
+url = "https://doi.org/10.1093/bioinformatics/bti594"
+kind = "method"
+root = "Piqpnni"
+status = "todo"
+
+[[paper]]
+id = "raxml-iii"
+family = 1
+order = 27
+short = "RAxML-III"
+authors = "Stamatakis, Ludwig, Meier"
+year = "2005"
+title = "RAxML-III: a fast program for maximum likelihood-based inference of large phylogenetic trees"
+url = "https://doi.org/10.1093/bioinformatics/bti191"
+kind = "method"
+root = "RaxmlIII"
+status = "todo"
+
+[[paper]]
 id = "roch2006"
 family = 1
-order = 8
+order = 28
 authors = "Roch"
 year = "2006"
 title = "A Short Proof That Phylogenetic Tree Reconstruction by Maximum Likelihood Is Hard"
@@ -138,9 +413,21 @@ root = "Roch2006"
 status = "todo"
 
 [[paper]]
+id = "chor2006"
+family = 1
+order = 29
+authors = "Chor, Tuller"
+year = "2006"
+title = "Finding a maximum likelihood tree is hard"
+url = "https://doi.org/10.1145/1183907.1183909"
+kind = "theory"
+root = "Chor2006"
+status = "todo"
+
+[[paper]]
 id = "raxml"
 family = 1
-order = 9
+order = 30
 short = "RAxML"
 authors = "Stamatakis"
 year = "2006"
@@ -151,22 +438,94 @@ root = "Raxml"
 status = "todo"
 
 [[paper]]
-id = "fasttree"
+id = "p2007"
 family = 1
-order = 10
-short = "FastTree"
-authors = "Price, Dehal, Arkin"
-year = "2009"
-title = "FastTree: Computing Large Minimum Evolution Trees with Profiles Instead of a Distance Matrix"
-url = "https://doi.org/10.1093/molbev/msp077"
+order = 31
+authors = "P. et al."
+year = "2007"
+title = "A GLOBAL MAXIMUM LIKELIHOOD SUPER-QUARTET PHYLOGENY METHOD"
+url = "https://doi.org/10.1142/9781860947995_0014"
+kind = "theory+algorithm"
+root = "P2007"
+status = "todo"
+
+[[paper]]
+id = "morrison2007"
+family = 1
+order = 32
+authors = "Morrison"
+year = "2007"
+title = "Increasing the Efficiency of Searches for the Maximum Likelihood Tree in a Phylogenetic Analysis of up to 150 Nucleotide Sequences"
+url = "https://doi.org/10.1080/10635150701779808"
 kind = "method"
-root = "FastTree"
+root = "Morrison2007"
+status = "todo"
+
+[[paper]]
+id = "ott2007"
+family = 1
+order = 33
+authors = "Ott et al."
+year = "2007"
+title = "Large-scale maximum likelihood-based phylogenetic analysis on the IBM BlueGene/L"
+url = "https://doi.org/10.1145/1362622.1362628"
+kind = "method"
+root = "Ott2007"
+status = "todo"
+
+[[paper]]
+id = "paml4"
+family = 1
+order = 34
+short = "PAML 4"
+authors = "Yang"
+year = "2007"
+title = "PAML 4: Phylogenetic Analysis by Maximum Likelihood"
+url = "https://doi.org/10.1093/molbev/msm088"
+kind = "method"
+root = "Paml4"
+status = "todo"
+
+[[paper]]
+id = "guo2008"
+family = 1
+order = 35
+authors = "Guo, Li, Liu"
+year = "2008"
+title = "A topological transformation in evolutionary tree search methods based on maximum likelihood combining p-ECR and neighbor joining"
+url = "https://doi.org/10.1186/1471-2105-9-s6-s4"
+kind = "method"
+root = "Guo2008"
+status = "todo"
+
+[[paper]]
+id = "stamatakis2008"
+family = 1
+order = 36
+authors = "Stamatakis, Ott"
+year = "2008"
+title = "Efficient computation of the phylogenetic likelihood function on multi-gene alignments and multi-core architectures"
+url = "https://doi.org/10.1098/rstb.2008.0163"
+kind = "method"
+root = "Stamatakis2008"
+status = "todo"
+
+[[paper]]
+id = "kim2008"
+family = 1
+order = 37
+authors = "Kim, Sanderson"
+year = "2008"
+title = "Penalized Likelihood Phylogenetic Inference: Bridging the Parsimony-Likelihood Gap"
+url = "https://doi.org/10.1080/10635150802422274"
+kind = "theory+algorithm"
+root = "Kim2008"
 status = "todo"
 
 [[paper]]
 id = "fasttree2"
 family = 1
-order = 11
+order = 38
 short = "FastTree 2"
 authors = "Price, Dehal, Arkin"
 year = "2010"
@@ -177,9 +536,22 @@ root = "FastTree2"
 status = "todo"
 
 [[paper]]
+id = "metapiga2"
+family = 1
+order = 39
+short = "MetaPIGA v2.0"
+authors = "Helaers, Milinkovitch"
+year = "2010"
+title = "MetaPIGA v2.0: maximum likelihood large phylogeny estimation using the metapopulation genetic algorithm and other stochastic heuristics"
+url = "https://doi.org/10.1186/1471-2105-11-379"
+kind = "method"
+root = "Metapiga2"
+status = "todo"
+
+[[paper]]
 id = "phyml3"
 family = 1
-order = 12
+order = 40
 short = "PhyML 3.0"
 authors = "Guindon et al."
 year = "2010"
@@ -191,9 +563,105 @@ status = "todo"
 builds_on = ["phyml"]
 
 [[paper]]
+id = "stamatakis2010"
+family = 1
+order = 41
+authors = "Stamatakis, Alachiotis"
+year = "2010"
+title = "Time and memory efficient likelihood-based tree searches on phylogenomic alignments with missing data"
+url = "https://doi.org/10.1093/bioinformatics/btq205"
+kind = "method"
+root = "Stamatakis2010"
+status = "todo"
+
+[[paper]]
+id = "izquierdocarrasco2011"
+family = 1
+order = 42
+authors = "Izquierdo-Carrasco, Smith, Stamatakis"
+year = "2011"
+title = "Algorithms, data structures, and numerics for likelihood-based phylogenetic inference of huge trees"
+url = "https://doi.org/10.1186/1471-2105-12-470"
+kind = "method"
+root = "Izquierdocarrasco2011"
+status = "todo"
+
+[[paper]]
+id = "westesson2011"
+family = 1
+order = 43
+authors = "Westesson et al."
+year = "2011"
+title = "An alignment-free generalization to indels of Felsenstein's phylogenetic pruning algorithm"
+url = "https://www.semanticscholar.org/paper/b487b0cc69b2930470a30818a5bccfa2b96bfdfb"
+kind = "theory+algorithm"
+root = "Westesson2011"
+status = "todo"
+
+[[paper]]
+id = "betreuer2011"
+family = 1
+order = 44
+authors = "Betreuer et al."
+year = "2011"
+title = "An Efficient Algorithm for Phylogeny Reconstruction by Maximum Likelihood"
+url = "https://www.semanticscholar.org/paper/f8a394209b2c076e549e709d389b429c6c69afea"
+kind = "method"
+root = "Betreuer2011"
+status = "todo"
+
+[[paper]]
+id = "holder2011"
+family = 1
+order = 45
+authors = "Holder, Steel"
+year = "2011"
+title = "Estimating phylogenetic trees from pairwise likelihoods and posterior probabilities of substitution counts"
+url = "https://doi.org/10.1016/j.jtbi.2011.04.005"
+kind = "theory+algorithm"
+root = "Holder2011"
+status = "todo"
+
+[[paper]]
+id = "kiryu2011"
+family = 1
+order = 46
+authors = "Kiryu"
+year = "2011"
+title = "Sufficient statistics and expectation maximization algorithms in phylogenetic tree models"
+url = "https://doi.org/10.1093/bioinformatics/btr420"
+kind = "theory+algorithm"
+root = "Kiryu2011"
+status = "todo"
+
+[[paper]]
+id = "tsuji2012"
+family = 1
+order = 47
+authors = "Tsuji et al."
+year = "2012"
+title = "An asynchronous parallel genetic algorithm for the maximum likelihood phylogenetic tree search"
+url = "https://doi.org/10.1109/cec.2012.6256560"
+kind = "method"
+root = "Tsuji2012"
+status = "todo"
+
+[[paper]]
+id = "kenney2012"
+family = 1
+order = 48
+authors = "Kenney, Gu"
+year = "2012"
+title = "Hessian Calculation for Phylogenetic Likelihood based on the Pruning Algorithm and its Applications"
+url = "https://doi.org/10.1515/1544-6115.1779"
+kind = "method"
+root = "Kenney2012"
+status = "todo"
+
+[[paper]]
 id = "raxml8"
 family = 1
-order = 13
+order = 49
 short = "RAxML 8"
 authors = "Stamatakis"
 year = "2014"
@@ -207,7 +675,7 @@ builds_on = ["raxml"]
 [[paper]]
 id = "examl3"
 family = 1
-order = 14
+order = 50
 short = "ExaML 3"
 authors = "Kozlov, Aberer, Stamatakis"
 year = "2015"
@@ -220,7 +688,7 @@ status = "todo"
 [[paper]]
 id = "iqtree"
 family = 1
-order = 15
+order = 51
 short = "IQ-TREE"
 authors = "Nguyen et al."
 year = "2015"
@@ -231,9 +699,58 @@ root = "IqTree"
 status = "todo"
 
 [[paper]]
+id = "flouri2015"
+family = 1
+order = 52
+authors = "Flouri et al."
+year = "2015"
+title = "The Phylogenetic Likelihood Library"
+url = "https://doi.org/10.1093/sysbio/syu084"
+kind = "method"
+root = "Flouri2015"
+status = "todo"
+
+[[paper]]
+id = "kobert2016"
+family = 1
+order = 53
+authors = "Kobert, Stamatakis, Flouri"
+year = "2016"
+title = "Efficient detection of repeating sites to accelerate phylogenetic likelihood calculations"
+url = "https://doi.org/10.1101/035873"
+kind = "method"
+root = "Kobert2016"
+status = "todo"
+
+[[paper]]
+id = "chernomor2016"
+family = 1
+order = 54
+authors = "Chernomor, von Haeseler, Minh"
+year = "2016"
+title = "Terrace Aware Data Structure for Phylogenomic Inference from Supermatrices"
+url = "https://doi.org/10.1093/sysbio/syw037"
+kind = "theory+algorithm"
+root = "Chernomor2016"
+status = "todo"
+
+[[paper]]
+id = "w-iq-tree"
+family = 1
+order = 55
+short = "W-IQ-TREE"
+authors = "Trifinopoulos et al."
+year = "2016"
+title = "W-IQ-TREE: a fast online phylogenetic tool for maximum likelihood analysis"
+url = "https://doi.org/10.1093/nar/gkw256"
+kind = "method"
+root = "WIqTree"
+status = "todo"
+
+[[paper]]
 id = "raxml-ng"
 family = 1
-order = 16
+order = 56
 short = "RAxML-NG"
 authors = "Kozlov et al."
 year = "2019"
@@ -247,7 +764,7 @@ builds_on = ["raxml"]
 [[paper]]
 id = "iqtree2"
 family = 1
-order = 17
+order = 57
 short = "IQ-TREE 2"
 authors = "Minh et al."
 year = "2020"
@@ -259,9 +776,143 @@ status = "todo"
 builds_on = ["iqtree"]
 
 [[paper]]
+id = "yoon2020"
+family = 1
+order = 58
+authors = "Yoon, Kim"
+year = "2020"
+title = "Optimizing taxon addition order and branch lengths in the construction of phylogenetic trees using maximum likelihood"
+url = "https://doi.org/10.1142/s0219720020500031"
+kind = "theory+algorithm"
+root = "Yoon2020"
+status = "todo"
+
+[[paper]]
+id = "whidden2020"
+family = 1
+order = 59
+authors = "Whidden et al."
+year = "2020"
+title = "Systematic Exploration of the High Likelihood Set of Phylogenetic Tree Topologies."
+url = "https://doi.org/10.1093/sysbio/syz047"
+kind = "theory+algorithm"
+root = "Whidden2020"
+status = "todo"
+
+[[paper]]
+id = "feng2021"
+family = 1
+order = 60
+authors = "Feng et al."
+year = "2021"
+title = "Estimation of cell lineage trees by maximum-likelihood phylogenetics"
+url = "https://doi.org/10.1214/20-aoas1400"
+kind = "method"
+root = "Feng2021"
+status = "todo"
+
+[[paper]]
+id = "azouri2021"
+family = 1
+order = 61
+authors = "Azouri et al."
+year = "2021"
+title = "Harnessing machine learning to guide phylogenetic-tree search algorithms"
+url = "https://doi.org/10.1038/s41467-021-22073-8"
+kind = "method"
+root = "Azouri2021"
+status = "todo"
+
+[[paper]]
+id = "ab12phylo"
+family = 1
+order = 62
+short = "AB12PHYLO"
+authors = "Kaindl, Small, Stam"
+year = "2022"
+title = "AB12PHYLO: An Integrated Pipeline for Maximum Likelihood Phylogenetic Inference from ABI Trace Data"
+url = "https://doi.org/10.1094/phytofr-08-21-0055-a"
+kind = "method"
+root = "Ab12phylo"
+status = "todo"
+
+[[paper]]
+id = "jun2023"
+family = 1
+order = 63
+authors = "Jun et al."
+year = "2023"
+title = "A topology-marginal composite likelihood via a generalized phylogenetic pruning algorithm"
+url = "https://doi.org/10.1186/s13015-023-00235-1"
+kind = "method"
+root = "Jun2023"
+status = "todo"
+
+[[paper]]
+id = "togkousidis2023"
+family = 1
+order = 64
+authors = "Togkousidis et al."
+year = "2023"
+title = "Adaptive RAxML-NG: Accelerating Phylogenetic Inference under Maximum Likelihood using Dataset Difficulty"
+url = "https://doi.org/10.1093/molbev/msad227"
+kind = "method"
+root = "Togkousidis2023"
+status = "todo"
+
+[[paper]]
+id = "haag2023"
+family = 1
+order = 65
+authors = "Haag et al."
+year = "2023"
+title = "The Free Lunch is not over yet—systematic exploration of numerical thresholds in maximum likelihood phylogenetic inference"
+url = "https://doi.org/10.1093/bioadv/vbad124"
+kind = "method"
+root = "Haag2023"
+status = "todo"
+
+[[paper]]
+id = "gao2025"
+family = 1
+order = 66
+authors = "Gao, Grünewald"
+year = "2025"
+title = "A Maximum-Likelihood Method to Construct Phylogenetic Trees Using Low-Homoplasy Markers: New Insights into Neoaves Phylogeny"
+url = "https://doi.org/10.1101/2025.07.10.664098"
+kind = "method"
+root = "Gao2025"
+status = "todo"
+
+[[paper]]
+id = "togkousidis2025"
+family = 1
+order = 67
+authors = "Togkousidis, Stamatakis, Gascuel"
+year = "2025"
+title = "Accelerating Maximum Likelihood Phylogenetic Inference via Early Stopping to Evade (Over-)optimization"
+url = "https://doi.org/10.1093/sysbio/syaf043"
+kind = "method"
+root = "Togkousidis2025"
+status = "todo"
+
+[[paper]]
+id = "beagle"
+family = 1
+order = 68
+short = "BEAGLE"
+authors = "Redelings et al."
+year = "2026"
+title = "BEAGLE in Action: Phylogenetic Likelihoods for Very Large State Spaces"
+url = "https://arxiv.org/abs/2611.03873"
+kind = "method"
+root = "Beagle"
+status = "todo"
+
+[[paper]]
 id = "iqtree3"
 family = 1
-order = 18
+order = 69
 short = "IQ-TREE 3"
 authors = "Wong et al."
 year = "2026"
@@ -271,6 +922,19 @@ kind = "method"
 root = "IqTree3"
 status = "todo"
 builds_on = ["iqtree2"]
+
+[[paper]]
+id = "lvd"
+family = 1
+order = 70
+short = "LvD"
+authors = "Bryant, Scornavacca, Swofford"
+year = "2026"
+title = "LvD: A New Algorithm for Computing the Likelihood of a Phylogeny"
+url = "https://arxiv.org/abs/2601.19064"
+kind = "method"
+root = "Lvd"
+status = "todo"
 
 # ---------------------------------------------------------------------------------------------
 # 2. Distance-based inference
@@ -303,9 +967,21 @@ root = "Fitch1967"
 status = "todo"
 
 [[paper]]
-id = "neighbor-joining"
+id = "cavallisforza1967"
 family = 2
 order = 3
+authors = "Cavalli-sforza, Edwards"
+year = "1967"
+title = "Phylogenetic Analysis: Models and Estimation Procedures"
+url = "https://doi.org/10.1111/j.1558-5646.1967.tb03411.x"
+kind = "theory+algorithm"
+root = "Cavallisforza1967"
+status = "todo"
+
+[[paper]]
+id = "neighbor-joining"
+family = 2
+order = 4
 short = "NJ"
 authors = "Saitou, Nei"
 year = "1987"
@@ -321,7 +997,7 @@ covered_by = [
 [[paper]]
 id = "studier1988"
 family = 2
-order = 4
+order = 5
 authors = "Studier, Keppler"
 year = "1988"
 title = "A Note on the Neighbor-Joining Algorithm of Saitou and Nei"
@@ -336,9 +1012,21 @@ covered_by = [
 ]
 
 [[paper]]
+id = "rzhetsky1992"
+family = 2
+order = 6
+authors = "Rzhetsky, Nei"
+year = "1992"
+title = "Statistical properties of the ordinary least-squares, generalized least-squares, and minimum-evolution methods of phylogenetic inference"
+url = "https://doi.org/10.1007/bf00161174"
+kind = "theory+algorithm"
+root = "Rzhetsky1992"
+status = "todo"
+
+[[paper]]
 id = "lake1994"
 family = 2
-order = 5
+order = 7
 authors = "Lake"
 year = "1994"
 title = "Reconstructing Evolutionary Trees from DNA and Protein Sequences: Paralinear Distances"
@@ -350,7 +1038,7 @@ status = "todo"
 [[paper]]
 id = "lockhart1994"
 family = 2
-order = 6
+order = 8
 short = "LogDet"
 authors = "Lockhart et al."
 year = "1994"
@@ -363,7 +1051,7 @@ status = "todo"
 [[paper]]
 id = "farach1995"
 family = 2
-order = 7
+order = 9
 authors = "Farach, Kannan, Warnow"
 year = "1995"
 title = "A Robust Model for Finding Optimal Evolutionary Trees"
@@ -375,7 +1063,7 @@ status = "todo"
 [[paper]]
 id = "bionj"
 family = 2
-order = 8
+order = 10
 short = "BIONJ"
 authors = "Gascuel"
 year = "1997"
@@ -387,9 +1075,45 @@ status = "todo"
 builds_on = ["neighbor-joining"]
 
 [[paper]]
+id = "makarenkov1997"
+family = 2
+order = 11
+authors = "Makarenkov, Leclerc"
+year = "1997"
+title = "Circular orders of tree metrics, and their uses for the reconstruction and fitting of phylogenetic trees"
+url = "https://doi.org/10.1090/dimacs/037/11"
+kind = "theory+algorithm"
+root = "Makarenkov1997"
+status = "todo"
+
+[[paper]]
+id = "makarenkov1999"
+family = 2
+order = 12
+authors = "Makarenkov, Leclerc"
+year = "1999"
+title = "An Algorithm for the Fitting of a Tree Metric According to a Weighted Least-Squares Criterion"
+url = "https://doi.org/10.1007/s003579900040"
+kind = "theory+algorithm"
+root = "Makarenkov1999"
+status = "todo"
+
+[[paper]]
+id = "pearson1999"
+family = 2
+order = 13
+authors = "Pearson, Robins, Zhang"
+year = "1999"
+title = "Generalized neighbor-joining: more reliable phylogenetic tree reconstruction"
+url = "https://doi.org/10.1093/oxfordjournals.molbev.a026165"
+kind = "method"
+root = "Pearson1999"
+status = "todo"
+
+[[paper]]
 id = "atteson1999"
 family = 2
-order = 9
+order = 14
 authors = "Atteson"
 year = "1999"
 title = "The Performance of Neighbor-Joining Methods of Phylogenetic Reconstruction"
@@ -401,7 +1125,7 @@ status = "todo"
 [[paper]]
 id = "pauplin2000"
 family = 2
-order = 10
+order = 15
 authors = "Pauplin"
 year = "2000"
 title = "Direct Calculation of a Tree Length Using a Distance Matrix"
@@ -411,9 +1135,22 @@ root = "Pauplin2000"
 status = "todo"
 
 [[paper]]
+id = "njml"
+family = 2
+order = 16
+short = "NJML"
+authors = "Ota, Li"
+year = "2000"
+title = "NJML: a hybrid algorithm for the neighbor-joining and maximum-likelihood methods"
+url = "https://doi.org/10.1093/oxfordjournals.molbev.a026423"
+kind = "method"
+root = "Njml"
+status = "todo"
+
+[[paper]]
 id = "weighbor"
 family = 2
-order = 11
+order = 17
 short = "Weighbor"
 authors = "Bruno, Socci, Halpern"
 year = "2000"
@@ -427,7 +1164,7 @@ builds_on = ["neighbor-joining"]
 [[paper]]
 id = "desper2002"
 family = 2
-order = 12
+order = 18
 authors = "Desper, Gascuel"
 year = "2002"
 title = "Fast and Accurate Phylogeny Reconstruction Algorithms Based on the Minimum-Evolution Principle"
@@ -437,9 +1174,33 @@ root = "Desper2002"
 status = "todo"
 
 [[paper]]
+id = "ranwez2002"
+family = 2
+order = 19
+authors = "Ranwez, Gascuel"
+year = "2002"
+title = "Improvement of Distance-Based Phylogenetic Methods by a Local Maximum Likelihood Approach Using Triplets"
+url = "https://doi.org/10.1093/oxfordjournals.molbev.a004019"
+kind = "method"
+root = "Ranwez2002"
+status = "todo"
+
+[[paper]]
+id = "denis2003"
+family = 2
+order = 20
+authors = "Denis, Gascuel"
+year = "2003"
+title = "On the consistency of the minimum evolution principle of phylogenetic inference"
+url = "https://doi.org/10.1016/s0166-218x(02)00285-8"
+kind = "theory"
+root = "Denis2003"
+status = "todo"
+
+[[paper]]
 id = "desper2004"
 family = 2
-order = 13
+order = 21
 authors = "Desper, Gascuel"
 year = "2004"
 title = "Theoretical Foundation of the Balanced Minimum Evolution Method of Phylogenetic Inference and Its Relationship to Weighted Least-Squares Tree Fitting"
@@ -449,9 +1210,117 @@ root = "Desper2004"
 status = "todo"
 
 [[paper]]
+id = "ogurtsov2004"
+family = 2
+order = 22
+authors = "Ogurtsov, Sunyaev, Kondrashov"
+year = "2004"
+title = "Indel-Based Evolutionary Distance and Mouse–Human Divergence"
+url = "https://doi.org/10.1101/gr.2450504"
+kind = "theory+algorithm"
+root = "Ogurtsov2004"
+status = "todo"
+
+[[paper]]
+id = "mailund2004"
+family = 2
+order = 23
+authors = "Mailund, Pedersen"
+year = "2004"
+title = "QuickJoin—fast neighbour-joining tree reconstruction"
+url = "https://doi.org/10.1093/bioinformatics/bth359"
+kind = "method"
+root = "Mailund2004"
+status = "todo"
+
+[[paper]]
+id = "xu2005"
+family = 2
+order = 24
+authors = "Xu, Dai, Zhu"
+year = "2005"
+title = "A lower bound on the edge radius of Saitou and Nei's method for phylogenetic reconstruction"
+url = "https://doi.org/10.1016/j.ipl.2005.02.006"
+kind = "theory"
+root = "Xu2005"
+status = "todo"
+
+[[paper]]
+id = "dasilva2005"
+family = 2
+order = 25
+authors = "da Silva et al."
+year = "2005"
+title = "A multi-neighbor-joining approach for phylogenetic tree reconstruction and visualization."
+url = "https://europepmc.org/article/MED/16342037"
+kind = "method"
+root = "Dasilva2005"
+status = "todo"
+
+[[paper]]
+id = "levy2005"
+family = 2
+order = 26
+authors = "Levy, Yoshida, Pachter"
+year = "2005"
+title = "Beyond Pairwise Distances: Neighbor-Joining with Phylogenetic Diversity Estimates"
+url = "https://doi.org/10.1093/molbev/msj059"
+kind = "theory+algorithm"
+root = "Levy2005"
+status = "todo"
+
+[[paper]]
+id = "chen2005"
+family = 2
+order = 27
+authors = "Chen, Shi, Wang"
+year = "2005"
+title = "Constructing Neighbor-Joining phylogenetic trees with reduced redundancy computation"
+url = "https://doi.org/10.1109/icecs.2005.4633525"
+kind = "method"
+root = "Chen2005"
+status = "todo"
+
+[[paper]]
+id = "bryant2005"
+family = 2
+order = 28
+authors = "Bryant"
+year = "2005"
+title = "On the Uniqueness of the Selection Criterion in Neighbor-Joining"
+url = "https://doi.org/10.1007/s00357-005-0003-x"
+kind = "theory"
+root = "Bryant2005"
+status = "todo"
+
+[[paper]]
+id = "contois2005"
+family = 2
+order = 29
+authors = "Contois, Levy"
+year = "2005"
+title = "Small Trees and Generalized Neighbor-Joining"
+url = "https://doi.org/10.1017/cbo9780511610684.022"
+kind = "theory+algorithm"
+root = "Contois2005"
+status = "todo"
+
+[[paper]]
+id = "sheneman2006"
+family = 2
+order = 30
+authors = "Sheneman, Evans, Foster"
+year = "2006"
+title = "Clearcut: a fast implementation of relaxed neighbor joining"
+url = "https://doi.org/10.1093/bioinformatics/btl478"
+kind = "method"
+root = "Sheneman2006"
+status = "todo"
+
+[[paper]]
 id = "gascuel2006"
 family = 2
-order = 14
+order = 31
 authors = "Gascuel, Steel"
 year = "2006"
 title = "Neighbor-Joining Revealed"
@@ -462,9 +1331,69 @@ status = "todo"
 builds_on = ["neighbor-joining"]
 
 [[paper]]
+id = "mailund2006"
+family = 2
+order = 32
+authors = "Mailund et al."
+year = "2006"
+title = "Recrafting the neighbor-joining method"
+url = "https://doi.org/10.1186/1471-2105-7-29"
+kind = "theory+algorithm"
+root = "Mailund2006"
+status = "todo"
+
+[[paper]]
+id = "evans2006"
+family = 2
+order = 33
+authors = "Evans, Sheneman, Foster"
+year = "2006"
+title = "Relaxed Neighbor Joining: A Fast Distance-Based Phylogenetic Tree Construction Method"
+url = "https://doi.org/10.1007/s00239-005-0176-2"
+kind = "method"
+root = "Evans2006"
+status = "todo"
+
+[[paper]]
+id = "gronau2007"
+family = 2
+order = 34
+authors = "Gronau, Moran"
+year = "2007"
+title = "Neighbor Joining Algorithms for Inferring Phylogenies via LCA Distances"
+url = "https://doi.org/10.1089/cmb.2006.0115"
+kind = "theory+algorithm"
+root = "Gronau2007"
+status = "todo"
+
+[[paper]]
+id = "eickmeyer2007"
+family = 2
+order = 35
+authors = "Eickmeyer, Yoshida"
+year = "2007"
+title = "Partitioning the Sample Space on Five Taxa for the Neighbor Joining Algorithm"
+url = "https://arxiv.org/abs/math/0703081"
+kind = "theory"
+root = "Eickmeyer2007"
+status = "todo"
+
+[[paper]]
+id = "abraham2007"
+family = 2
+order = 36
+authors = "Abraham et al."
+year = "2007"
+title = "Reconstructing approximate tree metrics"
+url = "https://doi.org/10.1145/1281100.1281110"
+kind = "theory+algorithm"
+root = "Abraham2007"
+status = "todo"
+
+[[paper]]
 id = "eickmeyer2008"
 family = 2
-order = 15
+order = 37
 authors = "Eickmeyer et al."
 year = "2008"
 title = "On the Optimality of the Neighbor-Joining Algorithm"
@@ -475,9 +1404,45 @@ status = "todo"
 builds_on = ["neighbor-joining"]
 
 [[paper]]
+id = "zhang2008"
+family = 2
+order = 38
+authors = "Zhang, Sun"
+year = "2008"
+title = "Random local neighbor joining: A new method for reconstructing phylogenetic trees"
+url = "https://doi.org/10.1016/j.ympev.2008.01.019"
+kind = "method"
+root = "Zhang2008"
+status = "todo"
+
+[[paper]]
+id = "eickmeyer2008-geometry"
+family = 2
+order = 39
+authors = "Eickmeyer, Yoshida"
+year = "2008"
+title = "The Geometry of the Neighbor-Joining Algorithm for Small Trees"
+url = "https://doi.org/10.1007/978-3-540-85101-1_7"
+kind = "theory"
+root = "Eickmeyer2008Geometry"
+status = "todo"
+
+[[paper]]
+id = "bordewich2009"
+family = 2
+order = 40
+authors = "Bordewich et al."
+year = "2009"
+title = "Consistency of Topological Moves Based on the Balanced Minimum Evolution Principle of Phylogenetic Inference"
+url = "https://doi.org/10.1109/tcbb.2008.37"
+kind = "theory"
+root = "Bordewich2009"
+status = "todo"
+
+[[paper]]
 id = "elias2009"
 family = 2
-order = 16
+order = 41
 authors = "Elias, Lagergren"
 year = "2009"
 title = "Fast Neighbor Joining"
@@ -488,22 +1453,22 @@ status = "todo"
 builds_on = ["neighbor-joining"]
 
 [[paper]]
-id = "mihaescu2009"
+id = "fasttree"
 family = 2
-order = 17
-authors = "Mihaescu, Levy, Pachter"
+order = 42
+short = "FastTree"
+authors = "Price, Dehal, Arkin"
 year = "2009"
-title = "Why Neighbor-Joining Works"
-url = "https://doi.org/10.1007/s00453-007-9116-4"
-kind = "theory"
-root = "Mihaescu2009"
+title = "FastTree: Computing Large Minimum Evolution Trees with Profiles Instead of a Distance Matrix"
+url = "https://doi.org/10.1093/molbev/msp077"
+kind = "method"
+root = "FastTree"
 status = "todo"
-builds_on = ["neighbor-joining"]
 
 [[paper]]
 id = "ninja"
 family = 2
-order = 18
+order = 43
 short = "NINJA"
 authors = "Wheeler"
 year = "2009"
@@ -515,9 +1480,70 @@ status = "todo"
 builds_on = ["neighbor-joining"]
 
 [[paper]]
+id = "mihaescu2009"
+family = 2
+order = 44
+authors = "Mihaescu, Levy, Pachter"
+year = "2009"
+title = "Why Neighbor-Joining Works"
+url = "https://doi.org/10.1007/s00453-007-9116-4"
+kind = "theory"
+root = "Mihaescu2009"
+status = "todo"
+builds_on = ["neighbor-joining"]
+
+[[paper]]
+id = "tria2010"
+family = 2
+order = 45
+authors = "Tria et al."
+year = "2010"
+title = "A Stochastic Local Search Algorithm for Distance-Based Phylogeny Reconstruction"
+url = "https://doi.org/10.1093/molbev/msq154"
+kind = "method"
+root = "Tria2010"
+status = "todo"
+
+[[paper]]
+id = "s2010"
+family = 2
+order = 46
+authors = "S. et al."
+year = "2010"
+title = "Distance-based phylogenetic algorithms: New insights and applications"
+url = "https://doi.org/10.1142/s0218202510004672"
+kind = "method"
+root = "S2010"
+status = "todo"
+
+[[paper]]
+id = "gilks2011"
+family = 2
+order = 47
+authors = "Gilks, Nye, Lio"
+year = "2011"
+title = "A Variance-Components Model for Distance-Matrix Phylogenetic Reconstruction"
+url = "https://doi.org/10.2202/1544-6115.1574"
+kind = "method"
+root = "Gilks2011"
+status = "todo"
+
+[[paper]]
+id = "haws2011"
+family = 2
+order = 48
+authors = "Haws, Hodge, Yoshida"
+year = "2011"
+title = "Optimality of the Neighbor Joining Algorithm and Faces of the Balanced Minimum Evolution Polytope"
+url = "https://doi.org/10.1007/s11538-011-9640-x"
+kind = "theory+algorithm"
+root = "Haws2011"
+status = "todo"
+
+[[paper]]
 id = "fiorini2012"
 family = 2
-order = 19
+order = 49
 authors = "Fiorini, Joret"
 year = "2012"
 title = "Approximating the Balanced Minimum Evolution Problem"
@@ -527,9 +1553,45 @@ root = "Fiorini2012"
 status = "todo"
 
 [[paper]]
+id = "misawa2012"
+family = 2
+order = 50
+authors = "Misawa, Tajima"
+year = "2012"
+title = "New Weighting Methods for Phylogenetic Tree Reconstruction Using Multiple Loci"
+url = "https://doi.org/10.1007/s00239-012-9513-4"
+kind = "theory+algorithm"
+root = "Misawa2012"
+status = "todo"
+
+[[paper]]
+id = "bordewich2013"
+family = 2
+order = 51
+authors = "Bordewich, Mihaescu"
+year = "2013"
+title = "Accuracy Guarantees for Phylogeny Reconstruction Algorithms Based on Balanced Minimum Evolution"
+url = "https://doi.org/10.1109/tcbb.2013.39"
+kind = "theory"
+root = "Bordewich2013"
+status = "todo"
+
+[[paper]]
+id = "ponski2013"
+family = 2
+order = 52
+authors = "Płoński, Radomski"
+year = "2013"
+title = "Neighbor Joining Plus - algorithm for phylogenetic tree reconstruction with proper nodes assignment"
+url = "https://arxiv.org/abs/1310.2114"
+kind = "method"
+root = "Ponski2013"
+status = "todo"
+
+[[paper]]
 id = "fastme2"
 family = 2
-order = 20
+order = 53
 short = "FastME 2.0"
 authors = "Lefort, Desper, Gascuel"
 year = "2015"
@@ -541,9 +1603,57 @@ status = "todo"
 builds_on = ["desper2002"]
 
 [[paper]]
+id = "li2015"
+family = 2
+order = 54
+authors = "Li"
+year = "2015"
+title = "Methodology A fast neighbor joining method"
+url = "https://doi.org/10.4238/2015.july.31.22"
+kind = "method"
+root = "Li2015"
+status = "todo"
+
+[[paper]]
+id = "zhai2016"
+family = 2
+order = 55
+authors = "Zhai, Bouchard-Côté"
+year = "2016"
+title = "Inferring rooted population trees using asymmetric neighbor joining"
+url = "https://doi.org/10.1214/16-aoas964"
+kind = "method"
+root = "Zhai2016"
+status = "todo"
+
+[[paper]]
+id = "kim2019"
+family = 2
+order = 56
+authors = "Kim et al."
+year = "2019"
+title = "Mathematical and Simulation-Based Analysis of the Behavior of Admixed Taxa in the Neighbor-Joining Algorithm"
+url = "https://doi.org/10.1007/s11538-018-0444-0"
+kind = "theory+algorithm"
+root = "Kim2019"
+status = "todo"
+
+[[paper]]
+id = "arvestad2023"
+family = 2
+order = 57
+authors = "Arvestad"
+year = "2023"
+title = "Scalable distance-based phylogeny inference using divide-and-conquer"
+url = "https://doi.org/10.1101/2023.10.11.561902"
+kind = "method"
+root = "Arvestad2023"
+status = "todo"
+
+[[paper]]
 id = "clausen2023"
 family = 2
-order = 21
+order = 58
 authors = "Clausen"
 year = "2023"
 title = "Scaling Neighbor Joining to One Million Taxa with Dynamic and Heuristic Neighbor Joining"
@@ -554,9 +1664,93 @@ status = "todo"
 builds_on = ["neighbor-joining"]
 
 [[paper]]
+id = "fernandez2023"
+family = 2
+order = 59
+authors = "Fernández, Segura-Alabart, Serratosa"
+year = "2023"
+title = "The MultiFurcating Neighbor-Joining Algorithm for Reconstructing Polytomic Phylogenetic Trees"
+url = "https://doi.org/10.1007/s00239-023-10134-z"
+kind = "method"
+root = "Fernandez2023"
+status = "todo"
+
+[[paper]]
+id = "zhang2024-admixed"
+family = 2
+order = 60
+authors = "Zhang et al."
+year = "2024"
+title = "Admixed populations in the neighbor-joining algorithm: a geometric analysis with five taxa"
+url = "https://doi.org/10.1101/2024.10.18.619141"
+kind = "theory"
+root = "Zhang2024Admixed"
+status = "todo"
+
+[[paper]]
+id = "kurt2024"
+family = 2
+order = 61
+authors = "Kurt, Bouchard-Côté, Lagergren"
+year = "2024"
+title = "Sparse Neighbor Joining: rapid phylogenetic inference using a sparse distance matrix"
+url = "https://doi.org/10.1093/bioinformatics/btae701"
+kind = "method"
+root = "Kurt2024"
+status = "todo"
+
+[[paper]]
+id = "penn2025"
+family = 2
+order = 62
+authors = "Penn et al."
+year = "2025"
+title = "Bayesian Inference of Phylogenetic Distances: Revisiting the Eigenvalue Approach"
+url = "https://doi.org/10.1007/s11538-024-01403-z"
+kind = "theory+algorithm"
+root = "Penn2025"
+status = "todo"
+
+[[paper]]
+id = "catanzaro2025"
+family = 2
+order = 63
+authors = "Catanzaro, Dehaybe, Pesenti"
+year = "2025"
+title = "New heuristics for phylogeny estimation under the balanced minimum evolution criterion"
+url = "https://doi.org/10.1093/bioinformatics/btaf361"
+kind = "method"
+root = "Catanzaro2025"
+status = "todo"
+
+[[paper]]
+id = "tapo2026"
+family = 2
+order = 64
+authors = "Tapo, Zhu"
+year = "2026"
+title = "Parallel and scalable balanced minimum evolution algorithm for large-scale phylogenetic inference"
+url = "https://doi.org/10.64898/2026.07.27.740982"
+kind = "method"
+root = "Tapo2026"
+status = "todo"
+
+[[paper]]
+id = "skums2026"
+family = 2
+order = 65
+authors = "Skums"
+year = "2026"
+title = "Phylogenetic Inference under the Balanced Minimum Evolution Criterion via Semidefinite Programming"
+url = "https://arxiv.org/abs/2604.12164"
+kind = "theory+algorithm"
+root = "Skums2026"
+status = "todo"
+
+[[paper]]
 id = "kim2026"
 family = 2
-order = 22
+order = 66
 authors = "Kim et al."
 year = "2026"
 title = "Practical Phylogenetic Usage of Theoretical Advances in Distance-Based Tree Learning"
@@ -565,16 +1759,50 @@ kind = "method"
 root = "Kim2026"
 status = "todo"
 
+[[paper]]
+id = "zampinetti2026"
+family = 2
+order = 67
+authors = "Zampinetti et al."
+year = "2026"
+title = "Scalable and robust phylogenetic tree reconstruction from copy-number data with Sparse Rooted Neighbor Joining"
+url = "https://doi.org/10.64898/2026.07.30.739152"
+kind = "method"
+root = "Zampinetti2026"
+status = "todo"
+
 # ---------------------------------------------------------------------------------------------
 # 3. Evolutionary models and model selection
 # ---------------------------------------------------------------------------------------------
 
-# Molecular substitution models
+[[paper]]
+id = "thomas1969"
+family = 3
+order = 1
+authors = "Thomas, Charles"
+year = "1969"
+title = "Evolution of Protein Molecules"
+url = "https://doi.org/10.1016/b978-1-4832-3211-9.50009-7"
+kind = "theory+algorithm"
+root = "Thomas1969"
+status = "todo"
+
+[[paper]]
+id = "fitch1970"
+family = 3
+order = 2
+authors = "Fitch, Markowitz"
+year = "1970"
+title = "An improved method for determining codon variability in a gene and its application to the rate of fixation of mutations in evolution"
+url = "https://doi.org/10.1007/BF00486096"
+kind = "theory+algorithm"
+root = "Fitch1970"
+status = "todo"
 
 [[paper]]
 id = "neyman1971"
 family = 3
-order = 1
+order = 3
 authors = "Neyman"
 year = "1971"
 title = "Molecular Studies of Evolution: A Source of Novel Statistical Problems"
@@ -585,9 +1813,45 @@ status = "todo"
 note = "A chapter of S. S. Gupta, J. Yackel (eds.), Statistical Decision Theory and Related Topics (Academic Press, 1971)."
 
 [[paper]]
+id = "farris1973"
+family = 3
+order = 4
+authors = "Farris"
+year = "1973"
+title = "A Probability Model for Inferring Evolutionary Trees"
+url = "https://doi.org/10.1093/sysbio/22.3.250"
+kind = "theory+algorithm"
+root = "Farris1973"
+status = "todo"
+
+[[paper]]
+id = "dayhoff1978"
+family = 3
+order = 5
+authors = "Dayhoff, Schwartz, Orcutt"
+year = "1978"
+title = "A Model of Evolutionary Change in Proteins"
+url = "https://courses.cs.duke.edu/spring24/compsci260/resources/AlignmentPapers/1978.dayhoff.schwartz.orcutt.pdf"
+kind = "method"
+root = "Dayhoff1978"
+status = "todo"
+
+[[paper]]
+id = "cavender1978"
+family = 3
+order = 6
+authors = "Cavender"
+year = "1978"
+title = "Taxonomy with confidence"
+url = "https://doi.org/10.1016/0025-5564(78)90089-5"
+kind = "theory"
+root = "Cavender1978"
+status = "todo"
+
+[[paper]]
 id = "kimura1980"
 family = 3
-order = 2
+order = 7
 authors = "Kimura"
 year = "1980"
 title = "A Simple Method for Estimating Evolutionary Rates of Base Substitutions Through Comparative Studies of Nucleotide Sequences"
@@ -599,7 +1863,7 @@ status = "todo"
 [[paper]]
 id = "kimura1981"
 family = 3
-order = 3
+order = 8
 authors = "Kimura"
 year = "1981"
 title = "Estimation of Evolutionary Distances Between Homologous Nucleotide Sequences"
@@ -611,7 +1875,7 @@ status = "todo"
 [[paper]]
 id = "hasegawa1985"
 family = 3
-order = 4
+order = 9
 short = "HKY85"
 authors = "Hasegawa, Kishino, Yano"
 year = "1985"
@@ -624,7 +1888,7 @@ status = "todo"
 [[paper]]
 id = "tavare1986"
 family = 3
-order = 5
+order = 10
 authors = "Tavaré"
 year = "1986"
 title = "Some Probabilistic and Statistical Problems in the Analysis of DNA Sequences"
@@ -637,7 +1901,7 @@ note = "The general time-reversible model. A chapter of R. M. Miura (ed.), Some 
 [[paper]]
 id = "rodriguez1990"
 family = 3
-order = 6
+order = 11
 authors = "Rodríguez et al."
 year = "1990"
 title = "The General Stochastic Model of Nucleotide Substitution"
@@ -649,7 +1913,7 @@ status = "todo"
 [[paper]]
 id = "tamura1992"
 family = 3
-order = 7
+order = 12
 authors = "Tamura"
 year = "1992"
 title = "Estimation of the Number of Nucleotide Substitutions When There Are Strong Transition-Transversion and G+C-Content Biases"
@@ -659,9 +1923,21 @@ root = "Tamura1992"
 status = "todo"
 
 [[paper]]
+id = "jones1992"
+family = 3
+order = 13
+authors = "Jones, Taylor, Thornton"
+year = "1992"
+title = "The rapid generation of mutation data matrices from protein sequences"
+url = "https://doi.org/10.1093/bioinformatics/8.3.275"
+kind = "method"
+root = "Jones1992"
+status = "todo"
+
+[[paper]]
 id = "tamura1993"
 family = 3
-order = 8
+order = 14
 authors = "Tamura, Nei"
 year = "1993"
 title = "Estimation of the Number of Nucleotide Substitutions in the Control Region of Mitochondrial DNA in Humans and Chimpanzees"
@@ -671,9 +1947,33 @@ root = "Tamura1993"
 status = "todo"
 
 [[paper]]
+id = "yang1993"
+family = 3
+order = 15
+authors = "Yang"
+year = "1993"
+title = "Maximum-likelihood estimation of phylogeny from DNA sequences when substitution rates differ over sites"
+url = "https://doi.org/10.1093/oxfordjournals.molbev.a040082"
+kind = "theory+algorithm"
+root = "Yang1993"
+status = "todo"
+
+[[paper]]
+id = "goldman1993"
+family = 3
+order = 16
+authors = "Goldman"
+year = "1993"
+title = "Statistical Tests of Models of DNA Substitution"
+url = "https://doi.org/10.1007/BF00166252"
+kind = "theory+algorithm"
+root = "Goldman1993"
+status = "todo"
+
+[[paper]]
 id = "goldman1994"
 family = 3
-order = 9
+order = 17
 authors = "Goldman, Yang"
 year = "1994"
 title = "A Codon-Based Model of Nucleotide Substitution for Protein-Coding DNA Sequences"
@@ -685,7 +1985,7 @@ status = "todo"
 [[paper]]
 id = "muse1994"
 family = 3
-order = 10
+order = 18
 authors = "Muse, Gaut"
 year = "1994"
 title = "A Likelihood Approach for Comparing Synonymous and Nonsynonymous Nucleotide Substitution Rates, with Application to the Chloroplast Genome"
@@ -695,9 +1995,21 @@ root = "Muse1994"
 status = "todo"
 
 [[paper]]
+id = "yang1994-comparison"
+family = 3
+order = 19
+authors = "Yang, Goldman, Friday"
+year = "1994"
+title = "Comparison of models for nucleotide substitution used in maximum-likelihood phylogenetic estimation."
+url = "https://doi.org/10.1093/oxfordjournals.molbev.a040112"
+kind = "method"
+root = "Yang1994Comparison"
+status = "todo"
+
+[[paper]]
 id = "yang1994"
 family = 3
-order = 11
+order = 20
 authors = "Yang"
 year = "1994"
 title = "Maximum Likelihood Phylogenetic Estimation from DNA Sequences with Variable Rates Over Sites: Approximate Methods"
@@ -707,9 +2019,21 @@ root = "Yang1994"
 status = "todo"
 
 [[paper]]
+id = "m1994"
+family = 3
+order = 21
+authors = "M., Székely, M."
+year = "1994"
+title = "Reconstructing Trees When Sequence Sites Evolve at Variable Rates"
+url = "https://doi.org/10.1089/cmb.1994.1.153"
+kind = "theory+algorithm"
+root = "M1994"
+status = "todo"
+
+[[paper]]
 id = "gu1995"
 family = 3
-order = 12
+order = 22
 authors = "Gu, Fu, Li"
 year = "1995"
 title = "Maximum Likelihood Estimation of the Heterogeneity of Substitution Rate Among Nucleotide Sites"
@@ -721,7 +2045,7 @@ status = "todo"
 [[paper]]
 id = "felsenstein1996"
 family = 3
-order = 13
+order = 23
 authors = "Felsenstein, Churchill"
 year = "1996"
 title = "A Hidden Markov Model Approach to Variation Among Sites in Rate of Evolution"
@@ -731,9 +2055,21 @@ root = "Felsenstein1996"
 status = "todo"
 
 [[paper]]
+id = "waddell1997-timereversible"
+family = 3
+order = 24
+authors = "Waddell, Steel"
+year = "1997"
+title = "General time-reversible distances with unequal rates across sites: mixing gamma and inverse Gaussian distributions with invariant sites"
+url = "https://doi.org/10.1006/mpev.1997.0452"
+kind = "theory+algorithm"
+root = "Waddell1997Timereversible"
+status = "todo"
+
+[[paper]]
 id = "tuffley1998"
 family = 3
-order = 14
+order = 25
 authors = "Tuffley, Steel"
 year = "1998"
 title = "Modeling the Covarion Hypothesis of Nucleotide Substitution"
@@ -743,74 +2079,9 @@ root = "Tuffley1998"
 status = "todo"
 
 [[paper]]
-id = "whelan2001"
-family = 3
-order = 15
-short = "WAG"
-authors = "Whelan, Goldman"
-year = "2001"
-title = "A General Empirical Model of Protein Evolution Derived from Multiple Protein Families Using a Maximum-Likelihood Approach"
-url = "https://doi.org/10.1093/oxfordjournals.molbev.a003851"
-kind = "method"
-root = "Whelan2001"
-status = "todo"
-
-[[paper]]
-id = "lartillot2004"
-family = 3
-order = 16
-short = "CAT"
-authors = "Lartillot, Philippe"
-year = "2004"
-title = "A Bayesian Mixture Model for Across-Site Heterogeneities in the Amino-Acid Replacement Process"
-url = "https://doi.org/10.1093/molbev/msh112"
-kind = "theory+algorithm"
-root = "Lartillot2004"
-status = "todo"
-
-[[paper]]
-id = "le2008"
-family = 3
-order = 17
-short = "LG"
-authors = "Le, Gascuel"
-year = "2008"
-title = "An Improved General Amino Acid Replacement Matrix"
-url = "https://doi.org/10.1093/molbev/msn067"
-kind = "method"
-root = "Le2008"
-status = "todo"
-
-[[paper]]
-id = "kolaczkowski2008"
-family = 3
-order = 18
-authors = "Kolaczkowski, Thornton"
-year = "2008"
-title = "A Mixed Branch Length Model of Heterotachy Improves Phylogenetic Accuracy"
-url = "https://doi.org/10.1093/molbev/msn042"
-kind = "method"
-root = "Kolaczkowski2008"
-status = "todo"
-
-# Substitution-model selection and adequacy
-
-[[paper]]
-id = "goldman1993"
-family = 3
-order = 19
-authors = "Goldman"
-year = "1993"
-title = "Statistical Tests of Models of DNA Substitution"
-url = "https://doi.org/10.1007/BF00166252"
-kind = "theory+algorithm"
-root = "Goldman1993"
-status = "todo"
-
-[[paper]]
 id = "modeltest"
 family = 3
-order = 20
+order = 26
 short = "MODELTEST"
 authors = "Posada, Crandall"
 year = "1998"
@@ -821,9 +2092,46 @@ root = "ModelTest"
 status = "todo"
 
 [[paper]]
+id = "steel2000-invariable"
+family = 3
+order = 27
+authors = "Steel, Huson, Lockhart"
+year = "2000"
+title = "Invariable Sites Models and Their Use in Phylogeny Reconstruction"
+url = "https://doi.org/10.1093/sysbio/49.2.225"
+kind = "theory+algorithm"
+root = "Steel2000Invariable"
+status = "todo"
+
+[[paper]]
+id = "whelan2001"
+family = 3
+order = 28
+short = "WAG"
+authors = "Whelan, Goldman"
+year = "2001"
+title = "A General Empirical Model of Protein Evolution Derived from Multiple Protein Families Using a Maximum-Likelihood Approach"
+url = "https://doi.org/10.1093/oxfordjournals.molbev.a003851"
+kind = "method"
+root = "Whelan2001"
+status = "todo"
+
+[[paper]]
+id = "galtier2001"
+family = 3
+order = 29
+authors = "Galtier"
+year = "2001"
+title = "Maximum-Likelihood Phylogenetic Analysis Under a Covarion-like Model"
+url = "https://doi.org/10.1093/oxfordjournals.molbev.a003868"
+kind = "method"
+root = "Galtier2001"
+status = "todo"
+
+[[paper]]
 id = "bollback2002"
 family = 3
-order = 21
+order = 30
 authors = "Bollback"
 year = "2002"
 title = "Bayesian Model Adequacy and Choice in Phylogenetics"
@@ -833,9 +2141,118 @@ root = "Bollback2002"
 status = "todo"
 
 [[paper]]
+id = "jow2002"
+family = 3
+order = 31
+authors = "Jow et al."
+year = "2002"
+title = "Bayesian Phylogenetics Using an RNA Substitution Model Applied to Early Mammalian Evolution"
+url = "https://doi.org/10.1093/oxfordjournals.molbev.a004221"
+kind = "method"
+root = "Jow2002"
+status = "todo"
+
+[[paper]]
+id = "huelsenbeck2002-testing"
+family = 3
+order = 32
+authors = "Huelsenbeck"
+year = "2002"
+title = "Testing a Covariotide Model of DNA Substitution"
+url = "https://doi.org/10.1093/oxfordjournals.molbev.a004128"
+kind = "theory+algorithm"
+root = "Huelsenbeck2002Testing"
+status = "todo"
+
+[[paper]]
+id = "susko2003"
+family = 3
+order = 33
+authors = "Susko et al."
+year = "2003"
+title = "Estimation of Rates-Across-Sites Distributions in Phylogenetic Substitution Models"
+url = "https://doi.org/10.1080/10635150390235395"
+kind = "theory+algorithm"
+root = "Susko2003"
+status = "todo"
+
+[[paper]]
+id = "siepel2003"
+family = 3
+order = 34
+authors = "Siepel"
+year = "2003"
+title = "Phylogenetic Estimation of Context-Dependent Substitution Rates by Maximum Likelihood"
+url = "https://doi.org/10.1093/molbev/msh039"
+kind = "method"
+root = "Siepel2003"
+status = "todo"
+
+[[paper]]
+id = "lartillot2004"
+family = 3
+order = 35
+short = "CAT"
+authors = "Lartillot, Philippe"
+year = "2004"
+title = "A Bayesian Mixture Model for Across-Site Heterogeneities in the Amino-Acid Replacement Process"
+url = "https://doi.org/10.1093/molbev/msh112"
+kind = "theory+algorithm"
+root = "Lartillot2004"
+status = "todo"
+
+[[paper]]
+id = "pagel2004"
+family = 3
+order = 36
+authors = "Pagel, Meade"
+year = "2004"
+title = "A phylogenetic mixture model for detecting pattern-heterogeneity in gene sequence or character-state data"
+url = "https://doi.org/10.1080/10635150490468675"
+kind = "method"
+root = "Pagel2004"
+status = "todo"
+
+[[paper]]
+id = "siepel2004"
+family = 3
+order = 37
+authors = "Siepel, Haussler"
+year = "2004"
+title = "Combining Phylogenetic and Hidden Markov Models in Biosequence Analysis"
+url = "https://doi.org/10.1089/1066527041410472"
+kind = "method"
+root = "Siepel2004"
+status = "todo"
+
+[[paper]]
+id = "galtier2004"
+family = 3
+order = 38
+authors = "Galtier, Jean-Marie"
+year = "2004"
+title = "Markov-Modulated Markov Chains and the Covarion Process of Molecular Evolution"
+url = "https://doi.org/10.1089/cmb.2004.11.727"
+kind = "theory+algorithm"
+root = "Galtier2004"
+status = "todo"
+
+[[paper]]
+id = "jayaswal2005"
+family = 3
+order = 39
+authors = "Jayaswal, Jermiin, Robinson"
+year = "2005"
+title = "Estimation of Phylogeny Using a General Markov Model"
+url = "https://doi.org/10.1177/117693430500100005"
+kind = "method"
+root = "Jayaswal2005"
+status = "todo"
+
+[[paper]]
 id = "prottest"
 family = 3
-order = 22
+order = 40
 short = "ProtTest"
 authors = "Abascal, Zardoya, Posada"
 year = "2005"
@@ -846,9 +2263,70 @@ root = "ProtTest"
 status = "todo"
 
 [[paper]]
+id = "wang2007"
+family = 3
+order = 41
+authors = "Wang et al."
+year = "2007"
+title = "Testing for Covarion-like Evolution in Protein Sequences"
+url = "https://doi.org/10.1093/molbev/msl155"
+kind = "method"
+root = "Wang2007"
+status = "todo"
+
+[[paper]]
+id = "kolaczkowski2008"
+family = 3
+order = 42
+authors = "Kolaczkowski, Thornton"
+year = "2008"
+title = "A Mixed Branch Length Model of Heterotachy Improves Phylogenetic Accuracy"
+url = "https://doi.org/10.1093/molbev/msn042"
+kind = "method"
+root = "Kolaczkowski2008"
+status = "todo"
+
+[[paper]]
+id = "meade2008"
+family = 3
+order = 43
+authors = "Meade, Pagel"
+year = "2008"
+title = "A Phylogenetic Mixture Model for Heterotachy"
+url = "https://doi.org/10.1007/978-3-540-78993-2_2"
+kind = "method"
+root = "Meade2008"
+status = "todo"
+
+[[paper]]
+id = "le2008"
+family = 3
+order = 44
+short = "LG"
+authors = "Le, Gascuel"
+year = "2008"
+title = "An Improved General Amino Acid Replacement Matrix"
+url = "https://doi.org/10.1093/molbev/msn067"
+kind = "method"
+root = "Le2008"
+status = "todo"
+
+[[paper]]
+id = "quang2008"
+family = 3
+order = 45
+authors = "Quang, Gascuel, Lartillot"
+year = "2008"
+title = "Empirical profile mixture models for phylogenetic reconstruction"
+url = "https://doi.org/10.1093/bioinformatics/btn445"
+kind = "method"
+root = "Quang2008"
+status = "todo"
+
+[[paper]]
 id = "jmodeltest"
 family = 3
-order = 23
+order = 46
 short = "jModelTest"
 authors = "Posada"
 year = "2008"
@@ -860,22 +2338,71 @@ status = "todo"
 builds_on = ["modeltest"]
 
 [[paper]]
-id = "partitionfinder"
+id = "le2008-mixture"
 family = 3
-order = 24
-short = "PartitionFinder"
-authors = "Lanfear et al."
-year = "2012"
-title = "PartitionFinder: Combined Selection of Partitioning Schemes and Substitution Models for Phylogenetic Analyses"
-url = "https://doi.org/10.1093/molbev/mss020"
+order = 47
+authors = "Le, Lartillot, Gascuel"
+year = "2008"
+title = "Phylogenetic mixture models for proteins"
+url = "https://doi.org/10.1098/rstb.2008.0180"
 kind = "method"
-root = "PartitionFinder"
+root = "Le2008Mixture"
+status = "todo"
+
+[[paper]]
+id = "waddell2009"
+family = 3
+order = 48
+authors = "Waddell, Ota, Penny"
+year = "2009"
+title = "Measuring Fit of Sequence Data to Phylogenetic Model: Gain of Power Using Marginal Tests"
+url = "https://doi.org/10.1007/s00239-009-9268-8"
+kind = "method"
+root = "Waddell2009"
+status = "todo"
+
+[[paper]]
+id = "procov"
+family = 3
+order = 49
+short = "PROCOV"
+authors = "Wang, Susko, Roger"
+year = "2009"
+title = "PROCOV: maximum likelihood estimation of protein phylogeny under covarion models and site-specific covarion pattern analysis"
+url = "https://doi.org/10.1186/1471-2148-9-225"
+kind = "theory+algorithm"
+root = "Procov"
+status = "todo"
+
+[[paper]]
+id = "phast"
+family = 3
+order = 50
+short = "PHAST"
+authors = "Hubisz, Pollard, Siepel"
+year = "2011"
+title = "PHAST and RPHAST: phylogenetic analysis with space/time models"
+url = "https://doi.org/10.1093/bib/bbq072"
+kind = "method"
+root = "Phast"
+status = "todo"
+
+[[paper]]
+id = "evans2012-generalized"
+family = 3
+order = 51
+authors = "Evans, Sullivan"
+year = "2012"
+title = "Generalized mixture models for molecular phylogenetic estimation"
+url = "https://doi.org/10.1093/sysbio/syr093"
+kind = "method"
+root = "Evans2012Generalized"
 status = "todo"
 
 [[paper]]
 id = "jmodeltest2"
 family = 3
-order = 25
+order = 52
 short = "jModelTest 2"
 authors = "Darriba et al."
 year = "2012"
@@ -887,9 +2414,82 @@ status = "todo"
 builds_on = ["jmodeltest"]
 
 [[paper]]
+id = "partitionfinder"
+family = 3
+order = 53
+short = "PartitionFinder"
+authors = "Lanfear et al."
+year = "2012"
+title = "PartitionFinder: Combined Selection of Partitioning Schemes and Substitution Models for Phylogenetic Analyses"
+url = "https://doi.org/10.1093/molbev/mss020"
+kind = "method"
+root = "PartitionFinder"
+status = "todo"
+
+[[paper]]
+id = "demaio2013"
+family = 3
+order = 54
+authors = "de Maio, Schlötterer, Kosiol"
+year = "2013"
+title = "Linking Great Apes Genome Evolution across Time Scales Using Polymorphism-Aware Phylogenetic Models"
+url = "https://doi.org/10.1093/molbev/mst131"
+kind = "method"
+root = "Demaio2013"
+status = "todo"
+
+[[paper]]
+id = "veraruiz2014"
+family = 3
+order = 55
+authors = "Vera-Ruiz et al."
+year = "2014"
+title = "Statistical tests to identify appropriate types of nucleotide sequence recoding in molecular phylogenetics"
+url = "https://doi.org/10.1186/1471-2105-15-s2-s8"
+kind = "method"
+root = "Veraruiz2014"
+status = "todo"
+
+[[paper]]
+id = "woodhams2015"
+family = 3
+order = 56
+authors = "Woodhams, Fernández-Sánchez, Sumner"
+year = "2015"
+title = "A New Hierarchy of Phylogenetic Models Consistent with Heterogeneous Substitution Rates"
+url = "https://doi.org/10.1093/sysbio/syv021"
+kind = "method"
+root = "Woodhams2015"
+status = "todo"
+
+[[paper]]
+id = "arenas2015"
+family = 3
+order = 57
+authors = "Arenas, Sánchez-Cobos, Bastolla"
+year = "2015"
+title = "Maximum-Likelihood Phylogenetic Inference with Selection on Protein Folding Stability"
+url = "https://doi.org/10.1093/molbev/msv085"
+kind = "method"
+root = "Arenas2015"
+status = "todo"
+
+[[paper]]
+id = "williams2015"
+family = 3
+order = 58
+authors = "Williams et al."
+year = "2015"
+title = "New substitution models for rooting phylogenetic trees"
+url = "https://doi.org/10.1098/rstb.2014.0336"
+kind = "method"
+root = "Williams2015"
+status = "todo"
+
+[[paper]]
 id = "bmodeltest"
 family = 3
-order = 26
+order = 59
 short = "bModelTest"
 authors = "Bouckaert, Drummond"
 year = "2017"
@@ -902,7 +2502,7 @@ status = "todo"
 [[paper]]
 id = "modelfinder"
 family = 3
-order = 27
+order = 60
 short = "ModelFinder"
 authors = "Kalyaanamoorthy et al."
 year = "2017"
@@ -913,15 +2513,188 @@ root = "ModelFinder"
 status = "todo"
 
 [[paper]]
+id = "pargenes"
+family = 3
+order = 61
+short = "ParGenes"
+authors = "Morel, Kozlov, Stamatakis"
+year = "2019"
+title = "ParGenes: a tool for massively parallel model selection and phylogenetic tree inference on thousands of genes"
+url = "https://doi.org/10.1093/bioinformatics/bty839"
+kind = "method"
+root = "Pargenes"
+status = "todo"
+
+[[paper]]
+id = "schrempf2019"
+family = 3
+order = 62
+authors = "Schrempf et al."
+year = "2019"
+title = "Polymorphism-Aware Species Trees with Advanced Mutation Models, Bootstrap, and Rate Heterogeneity."
+url = "https://doi.org/10.1093/molbev/msz043"
+kind = "theory+algorithm"
+root = "Schrempf2019"
+status = "todo"
+
+[[paper]]
+id = "tmrs"
+family = 3
+order = 63
+short = "TMRS"
+authors = "Kiryu, Ichikawa, Kojima"
+year = "2019"
+title = "TMRS: an algorithm for computing the time to the most recent substitution event from a multiple alignment column"
+url = "https://doi.org/10.1186/s13015-019-0158-3"
+kind = "method"
+root = "Tmrs"
+status = "todo"
+
+[[paper]]
+id = "jermiin2020"
+family = 3
+order = 64
+authors = "Jermiin, Catullo, Holland"
+year = "2020"
+title = "A new phylogenetic protocol: dealing with model misspecification and confirmation bias in molecular phylogenetics"
+url = "https://doi.org/10.1093/nargab/lqaa041"
+kind = "method"
+root = "Jermiin2020"
+status = "todo"
+
+[[paper]]
+id = "puller2020"
+family = 3
+order = 65
+authors = "Puller, Sagulenko, Neher"
+year = "2020"
+title = "Efficient inference, potential, and limitations of site-specific substitution models."
+url = "https://doi.org/10.1093/ve/veaa066"
+kind = "method"
+root = "Puller2020"
+status = "todo"
+
+[[paper]]
+id = "baele2021"
+family = 3
+order = 66
+authors = "Baele et al."
+year = "2021"
+title = "Markov-Modulated Continuous-Time Markov Chains to Identify Site- and Branch-Specific Evolutionary Variation in BEAST"
+url = "https://doi.org/10.1093/sysbio/syaa037"
+kind = "theory+algorithm"
+root = "Baele2021"
+status = "todo"
+
+[[paper]]
+id = "cherryml"
+family = 3
+order = 67
+short = "CherryML"
+authors = "Prillo et al."
+year = "2023"
+title = "CherryML: scalable maximum likelihood estimation of phylogenetic models"
+url = "https://doi.org/10.1038/s41592-023-01917-9"
+kind = "method"
+root = "Cherryml"
+status = "todo"
+
+[[paper]]
 id = "fabreti2023"
 family = 3
-order = 28
+order = 68
 authors = "Fabreti, Höhna"
 year = "2023"
 title = "Nucleotide Substitution Model Selection Is Not Necessary for Bayesian Inference of Phylogeny with Well-Behaved Priors"
 url = "https://doi.org/10.1093/sysbio/syad041"
 kind = "theory+method"
 root = "Fabreti2023"
+status = "todo"
+
+[[paper]]
+id = "phyloacc-gt"
+family = 3
+order = 69
+short = "PhyloAcc-GT"
+authors = "Yan et al."
+year = "2023"
+title = "PhyloAcc-GT: A Bayesian Method for Inferring Patterns of Substitution Rate Shifts on Targeted Lineages Accounting for Gene Tree Discordance"
+url = "https://doi.org/10.1093/molbev/msad195"
+kind = "method"
+root = "PhyloaccGt"
+status = "todo"
+
+[[paper]]
+id = "magee2023"
+family = 3
+order = 70
+authors = "Magee et al."
+year = "2023"
+title = "Random-effects substitution models for phylogenetics via scalable gradient approximations"
+url = "https://arxiv.org/abs/2303.13642"
+kind = "theory+algorithm"
+root = "Magee2023"
+status = "todo"
+
+[[paper]]
+id = "waddell2024"
+family = 3
+order = 71
+authors = "Waddell, Bouckaert"
+year = "2024"
+title = "An independent base composition of each rate class for improved likelihood-based phylogeny estimation; the 5rf model"
+url = "https://doi.org/10.1101/2024.09.03.610719"
+kind = "theory+algorithm"
+root = "Waddell2024"
+status = "todo"
+
+[[paper]]
+id = "mixturefinder"
+family = 3
+order = 72
+short = "MixtureFinder"
+authors = "Ren et al."
+year = "2025"
+title = "MixtureFinder: Estimating DNA Mixture Models for Phylogenetic Analyses"
+url = "https://doi.org/10.1093/molbev/msae264"
+kind = "method"
+root = "Mixturefinder"
+status = "todo"
+
+[[paper]]
+id = "ren2026"
+family = 3
+order = 73
+authors = "Ren et al."
+year = "2026"
+title = "A New Information Theoretic Approach Shows that Mixture Models Outperform Partition Models for Phylogenetic Analyses of Amino Acid Data"
+url = "https://doi.org/10.64898/2026.03.16.712229"
+kind = "theory+algorithm"
+root = "Ren2026"
+status = "todo"
+
+[[paper]]
+id = "goloboff2026"
+family = 3
+order = 74
+authors = "Goloboff"
+year = "2026"
+title = "Phylogenetic Analysis of Characters with Dependencies under Maximum Likelihood."
+url = "https://doi.org/10.1093/sysbio/syaf051"
+kind = "theory+algorithm"
+root = "Goloboff2026"
+status = "todo"
+
+[[paper]]
+id = "lorcaalonso2026"
+family = 3
+order = 75
+authors = "Lorca-Alonso et al."
+year = "2026"
+title = "Site-Specific Structure and Stability Constrained Substitution Models Improve Phylogenetic Inference"
+url = "https://doi.org/10.1093/sysbio/syaf007"
+kind = "theory+algorithm"
+root = "Lorcaalonso2026"
 status = "todo"
 
 # ---------------------------------------------------------------------------------------------
@@ -941,9 +2714,21 @@ root = "Rannala1996"
 status = "todo"
 
 [[paper]]
-id = "mau1999"
+id = "yang1997-bayesian"
 family = 4
 order = 2
+authors = "Yang, Rannala"
+year = "1997"
+title = "Bayesian phylogenetic inference using DNA sequences: a Markov Chain Monte Carlo Method"
+url = "https://doi.org/10.1093/oxfordjournals.molbev.a025811"
+kind = "method"
+root = "Yang1997Bayesian"
+status = "todo"
+
+[[paper]]
+id = "mau1999"
+family = 4
+order = 3
 authors = "Mau, Newton, Larget"
 year = "1999"
 title = "Bayesian Phylogenetic Inference via Markov Chain Monte Carlo Methods"
@@ -955,7 +2740,7 @@ status = "todo"
 [[paper]]
 id = "larget1999"
 family = 4
-order = 3
+order = 4
 authors = "Larget, Simon"
 year = "1999"
 title = "Markov Chain Monte Carlo Algorithms for the Bayesian Analysis of Phylogenetic Trees"
@@ -965,9 +2750,21 @@ root = "Larget1999"
 status = "todo"
 
 [[paper]]
+id = "huelsenbeck2001"
+family = 4
+order = 5
+authors = "Huelsenbeck et al."
+year = "2001"
+title = "Bayesian Inference of Phylogeny and Its Impact on Evolutionary Biology"
+url = "https://doi.org/10.1126/science.1065889"
+kind = "method"
+root = "Huelsenbeck2001"
+status = "todo"
+
+[[paper]]
 id = "mrbayes"
 family = 4
-order = 4
+order = 6
 short = "MrBayes"
 authors = "Huelsenbeck, Ronquist"
 year = "2001"
@@ -978,9 +2775,106 @@ root = "MrBayes"
 status = "todo"
 
 [[paper]]
+id = "rannala2002"
+family = 4
+order = 7
+authors = "Rannala"
+year = "2002"
+title = "Identifiability of Parameters in MCMC Bayesian Inference of Phylogeny"
+url = "https://doi.org/10.1080/10635150290102429"
+kind = "theory+algorithm"
+root = "Rannala2002"
+status = "todo"
+
+[[paper]]
+id = "huelsenbeck2002-potential"
+family = 4
+order = 8
+authors = "Huelsenbeck et al."
+year = "2002"
+title = "Potential applications and pitfalls of Bayesian inference of phylogeny"
+url = "https://doi.org/10.1080/10635150290102366"
+kind = "method"
+root = "Huelsenbeck2002Potential"
+status = "todo"
+
+[[paper]]
+id = "mrbayes3"
+family = 4
+order = 9
+short = "MrBayes 3"
+authors = "Ronquist, Huelsenbeck"
+year = "2003"
+title = "MrBayes 3: Bayesian phylogenetic inference under mixed models"
+url = "https://doi.org/10.1093/bioinformatics/btg180"
+kind = "method"
+root = "Mrbayes3"
+status = "todo"
+
+[[paper]]
+id = "huelsenbeck2004-bayesian"
+family = 4
+order = 10
+authors = "Huelsenbeck"
+year = "2004"
+title = "Bayesian Phylogenetic Model Selection Using Reversible Jump Markov Chain Monte Carlo"
+url = "https://doi.org/10.1093/molbev/msh123"
+kind = "method"
+root = "Huelsenbeck2004Bayesian"
+status = "todo"
+
+[[paper]]
+id = "huelsenbeck2004-frequentist"
+family = 4
+order = 11
+authors = "Huelsenbeck, Rannala"
+year = "2004"
+title = "Frequentist Properties of Bayesian Posterior Probabilities of Phylogenetic Trees Under Simple and Complex Substitution Models"
+url = "https://doi.org/10.1080/10635150490522629"
+kind = "theory+algorithm"
+root = "Huelsenbeck2004Frequentist"
+status = "todo"
+
+[[paper]]
+id = "zwickl2004"
+family = 4
+order = 12
+authors = "Zwickl, Holder"
+year = "2004"
+title = "Model parameterization, prior distributions, and the general time-reversible model in Bayesian phylogenetics"
+url = "https://doi.org/10.1080/10635150490522584"
+kind = "theory+algorithm"
+root = "Zwickl2004"
+status = "todo"
+
+[[paper]]
+id = "altekar2004"
+family = 4
+order = 13
+authors = "Altekar et al."
+year = "2004"
+title = "Parallel Metropolis coupled Markov chain Monte Carlo for Bayesian phylogenetic inference"
+url = "https://doi.org/10.1093/bioinformatics/btg427"
+kind = "method"
+root = "Altekar2004"
+status = "todo"
+
+[[paper]]
+id = "yang2005"
+family = 4
+order = 14
+authors = "Yang, Rannala"
+year = "2005"
+title = "Branch-Length Prior Influences Bayesian Posterior Probability of Phylogeny"
+url = "https://doi.org/10.1080/10635150590945313"
+kind = "theory+algorithm"
+root = "Yang2005"
+status = "todo"
+
+[[paper]]
 id = "mossel2005"
 family = 4
-order = 5
+order = 15
 authors = "Mossel, Vigoda"
 year = "2005"
 title = "Phylogenetic MCMC Algorithms Are Misleading on Mixtures of Trees"
@@ -990,9 +2884,33 @@ root = "Mossel2005"
 status = "todo"
 
 [[paper]]
+id = "lewis2005"
+family = 4
+order = 16
+authors = "Lewis, Holder, Holsinger"
+year = "2005"
+title = "Polytomies and Bayesian Phylogenetic Inference"
+url = "https://doi.org/10.1080/10635150590924208"
+kind = "theory+algorithm"
+root = "Lewis2005"
+status = "todo"
+
+[[paper]]
+id = "mossel2006"
+family = 4
+order = 17
+authors = "Mossel, Vigoda"
+year = "2006"
+title = "Limitations of Markov chain Monte Carlo algorithms for Bayesian inference of phylogeny"
+url = "https://doi.org/10.1214/105051600000000538"
+kind = "theory"
+root = "Mossel2006"
+status = "todo"
+
+[[paper]]
 id = "beast"
 family = 4
-order = 6
+order = 18
 short = "BEAST"
 authors = "Drummond, Rambaut"
 year = "2007"
@@ -1003,9 +2921,33 @@ root = "Beast"
 status = "todo"
 
 [[paper]]
+id = "holder2008"
+family = 4
+order = 19
+authors = "Holder, Sukumaran, Lewis"
+year = "2008"
+title = "A justification for reporting the majority-rule consensus tree in Bayesian phylogenetics"
+url = "https://doi.org/10.1080/10635150802422308"
+kind = "theory+algorithm"
+root = "Holder2008"
+status = "todo"
+
+[[paper]]
+id = "hohna2008"
+family = 4
+order = 20
+authors = "Hohna, Defoin-Platel, Drummond"
+year = "2008"
+title = "Clock-constrained tree proposal operators in Bayesian phylogenetic inference"
+url = "https://doi.org/10.1109/bibe.2008.4696663"
+kind = "method"
+root = "Hohna2008"
+status = "todo"
+
+[[paper]]
 id = "lakner2008"
 family = 4
-order = 7
+order = 21
 authors = "Lakner et al."
 year = "2008"
 title = "Efficiency of Markov Chain Monte Carlo Tree Proposals in Bayesian Phylogenetics"
@@ -1015,9 +2957,106 @@ root = "Lakner2008"
 status = "todo"
 
 [[paper]]
+id = "phylobayes3"
+family = 4
+order = 22
+short = "PhyloBayes 3"
+authors = "Lartillot, Lepage, Blanquart"
+year = "2009"
+title = "PhyloBayes 3: a Bayesian software package for phylogenetic reconstruction and molecular dating"
+url = "https://doi.org/10.1093/bioinformatics/btp368"
+kind = "method"
+root = "Phylobayes3"
+status = "todo"
+
+[[paper]]
+id = "reis2011"
+family = 4
+order = 23
+authors = "Reis, Yang"
+year = "2011"
+title = "Approximate Likelihood Calculation on a Phylogeny for Bayesian Estimation of Divergence Times"
+url = "https://doi.org/10.1093/molbev/msr045"
+kind = "method"
+root = "Reis2011"
+status = "todo"
+
+[[paper]]
+id = "huggins2011"
+family = 4
+order = 24
+authors = "Huggins et al."
+year = "2011"
+title = "Bayes Estimators for Phylogenetic Reconstruction"
+url = "https://doi.org/10.1093/sysbio/syr021"
+kind = "method"
+root = "Huggins2011"
+status = "todo"
+
+[[paper]]
+id = "stefankovic2011"
+family = 4
+order = 25
+authors = "Štefankovič, Vigoda"
+year = "2011"
+title = "Fast Convergence of Markov Chain Monte Carlo Algorithms for Phylogenetic Reconstruction with Homogeneous Data on Closely Related Species"
+url = "https://doi.org/10.1137/100790550"
+kind = "theory+algorithm"
+root = "Stefankovic2011"
+status = "todo"
+
+[[paper]]
+id = "hohna2011"
+family = 4
+order = 26
+authors = "Höhna, Drummond"
+year = "2011"
+title = "Guided Tree Topology Proposals for Bayesian Phylogenetic Inference"
+url = "https://doi.org/10.1093/sysbio/syr074"
+kind = "method"
+root = "Hohna2011"
+status = "todo"
+
+[[paper]]
+id = "xie2011"
+family = 4
+order = 27
+authors = "Xie et al."
+year = "2011"
+title = "Improving Marginal Likelihood Estimation for Bayesian Phylogenetic Model Selection"
+url = "https://doi.org/10.1093/sysbio/syq085"
+kind = "method"
+root = "Xie2011"
+status = "todo"
+
+[[paper]]
+id = "wang2012"
+family = 4
+order = 28
+authors = "Wang"
+year = "2012"
+title = "Bayesian phylogenetic inference via Monte Carlo methods"
+url = "https://doi.org/10.14288/1.0072997"
+kind = "method"
+root = "Wang2012"
+status = "todo"
+
+[[paper]]
+id = "drummond2012"
+family = 4
+order = 29
+authors = "Drummond et al."
+year = "2012"
+title = "Bayesian Phylogenetics with BEAUti and the BEAST 1.7"
+url = "https://doi.org/10.1093/molbev/mss075"
+kind = "method"
+root = "Drummond2012"
+status = "todo"
+
+[[paper]]
 id = "mrbayes3-2"
 family = 4
-order = 8
+order = 30
 short = "MrBayes 3.2"
 authors = "Ronquist et al."
 year = "2012"
@@ -1029,9 +3068,34 @@ status = "todo"
 builds_on = ["mrbayes"]
 
 [[paper]]
+id = "bouchardcote2012"
+family = 4
+order = 31
+authors = "Bouchard-Côté, Sankararaman, Jordan"
+year = "2012"
+title = "Phylogenetic Inference via Sequential Monte Carlo"
+url = "https://doi.org/10.1093/sysbio/syr131"
+kind = "method"
+root = "Bouchardcote2012"
+status = "todo"
+
+[[paper]]
+id = "phylobayes-mpi"
+family = 4
+order = 32
+short = "PhyloBayes MPI"
+authors = "Lartillot et al."
+year = "2013"
+title = "PhyloBayes MPI: Phylogenetic Reconstruction with Infinite Mixtures of Profiles in a Parallel Environment"
+url = "https://doi.org/10.1093/sysbio/syt022"
+kind = "method"
+root = "PhylobayesMpi"
+status = "todo"
+
+[[paper]]
 id = "beast2"
 family = 4
-order = 9
+order = 33
 short = "BEAST 2"
 authors = "Bouckaert et al."
 year = "2014"
@@ -1043,9 +3107,45 @@ status = "todo"
 builds_on = ["beast"]
 
 [[paper]]
+id = "lewis2014"
+family = 4
+order = 34
+authors = "Lewis et al."
+year = "2014"
+title = "Posterior Predictive Bayesian Phylogenetic Model Selection"
+url = "https://doi.org/10.1093/sysbio/syt068"
+kind = "method"
+root = "Lewis2014"
+status = "todo"
+
+[[paper]]
+id = "wang2015"
+family = 4
+order = 35
+authors = "Wang, Bouchard-Côté, Doucet"
+year = "2015"
+title = "Bayesian Phylogenetic Inference Using a Combinatorial Sequential Monte Carlo Method"
+url = "https://doi.org/10.1080/01621459.2015.1054487"
+kind = "method"
+root = "Wang2015"
+status = "todo"
+
+[[paper]]
+id = "lewis2015"
+family = 4
+order = 36
+authors = "Lewis, Holder, Swofford"
+year = "2015"
+title = "Phycas: software for Bayesian phylogenetic analysis"
+url = "https://doi.org/10.1093/sysbio/syu132"
+kind = "method"
+root = "Lewis2015"
+status = "todo"
+
+[[paper]]
 id = "whidden2015"
 family = 4
-order = 10
+order = 37
 authors = "Whidden, Matsen"
 year = "2015"
 title = "Quantifying MCMC Exploration of Phylogenetic Tree Space"
@@ -1057,7 +3157,7 @@ status = "todo"
 [[paper]]
 id = "revbayes"
 family = 4
-order = 11
+order = 38
 short = "RevBayes"
 authors = "Höhna et al."
 year = "2016"
@@ -1067,42 +3167,218 @@ kind = "method"
 root = "RevBayes"
 status = "todo"
 
+[[paper]]
+id = "baele2017"
+family = 4
+order = 39
+authors = "Baele et al."
+year = "2017"
+title = "Adaptive MCMC in Bayesian phylogenetics: an application to analyzing partitioned data in BEAST"
+url = "https://doi.org/10.1093/bioinformatics/btx088"
+kind = "method"
+root = "Baele2017"
+status = "todo"
+
+[[paper]]
+id = "warren2017"
+family = 4
+order = 40
+authors = "Warren, Geneva, Lanfear"
+year = "2017"
+title = "RWTY (R We There Yet): An R Package for Examining Convergence of Bayesian Phylogenetic Analyses"
+url = "https://doi.org/10.1093/molbev/msw279"
+kind = "method"
+root = "Warren2017"
+status = "todo"
+
+[[paper]]
+id = "rambaut2018"
+family = 4
+order = 41
+authors = "Rambaut et al."
+year = "2018"
+title = "Posterior Summarization in Bayesian Phylogenetics Using Tracer 1.7"
+url = "https://doi.org/10.1093/sysbio/syy032"
+kind = "method"
+root = "Rambaut2018"
+status = "todo"
+
+[[paper]]
+id = "fourment2019"
+family = 4
+order = 42
+authors = "Fourment, Darling"
+year = "2019"
+title = "Evaluating probabilistic programming and fast variational Bayesian inference in phylogenetics"
+url = "https://doi.org/10.7717/peerj.8272"
+kind = "theory+algorithm"
+root = "Fourment2019"
+status = "todo"
+
+[[paper]]
+id = "spade2020"
+family = 4
+order = 43
+authors = "Spade"
+year = "2020"
+title = "Geometric ergodicity of a Metropolis-Hastings algorithm for Bayesian inference of phylogenetic branch lengths"
+url = "https://doi.org/10.1007/s00180-020-00969-1"
+kind = "theory"
+root = "Spade2020"
+status = "todo"
+
+[[paper]]
+id = "douglas2021"
+family = 4
+order = 44
+authors = "Douglas, Zhang, Bouckaert"
+year = "2021"
+title = "Adaptive dating and fast proposals: Revisiting the phylogenetic relaxed clock model"
+url = "https://doi.org/10.1371/journal.pcbi.1008322"
+kind = "method"
+root = "Douglas2021"
+status = "todo"
+
+[[paper]]
+id = "fabreti2022"
+family = 4
+order = 45
+authors = "Fabreti, Höhna"
+year = "2022"
+title = "Convergence assessment for Bayesian phylogenetic analysis using MCMC simulation"
+url = "https://doi.org/10.1111/2041-210x.13727"
+kind = "theory"
+root = "Fabreti2022"
+status = "todo"
+
+[[paper]]
+id = "koskela2022"
+family = 4
+order = 46
+authors = "Koskela"
+year = "2022"
+title = "Zig-zag sampling for discrete structures and non-reversible phylogenetic MCMC"
+url = "https://doi.org/10.1080/10618600.2022.2032722"
+kind = "method"
+root = "Koskela2022"
+status = "todo"
+
+[[paper]]
+id = "molen2023"
+family = 4
+order = 47
+authors = "Molén, Kviman, Lagergren"
+year = "2023"
+title = "Improved Variational Bayesian Phylogenetic Inference using Mixtures"
+url = "https://arxiv.org/abs/2310.00941"
+kind = "method"
+root = "Molen2023"
+status = "todo"
+
+[[paper]]
+id = "zhang2024-bayesian"
+family = 4
+order = 48
+authors = "Zhang, Drummond, Mendes"
+year = "2024"
+title = "Fast Bayesian inference of phylogenies from multiple continuous characters"
+url = "https://doi.org/10.1093/sysbio/syad067"
+kind = "method"
+root = "Zhang2024Bayesian"
+status = "todo"
+
+[[paper]]
+id = "bouckaert2024"
+family = 4
+order = 49
+authors = "Bouckaert"
+year = "2024"
+title = "Variational Bayesian phylogenies through matrix representation of tree space"
+url = "https://doi.org/10.7717/peerj.17276"
+kind = "method"
+root = "Bouckaert2024"
+status = "todo"
+
+[[paper]]
+id = "stolz2025"
+family = 4
+order = 50
+authors = "Stolz et al."
+year = "2025"
+title = "Enhancing Evolutionary Timelines: The Impact of Stratigraphic Range Information on Phylogenetic Inference"
+url = "https://doi.org/10.1101/2025.04.17.649084"
+kind = "method"
+root = "Stolz2025"
+status = "todo"
+
+[[paper]]
+id = "blassel2025"
+family = 4
+order = 51
+authors = "Blassel et al."
+year = "2025"
+title = "Likelihood-free inference of phylogenetic tree posterior distributions"
+url = "https://arxiv.org/abs/2510.12976"
+kind = "method"
+root = "Blassel2025"
+status = "todo"
+
+[[paper]]
+id = "klawitter2026"
+family = 4
+order = 52
+authors = "Klawitter, Drummond"
+year = "2026"
+title = "Bayesian credible sets for phylogenetic tree topologies with applications to coverage analysis and cross-model comparison"
+url = "https://doi.org/10.1093/molbev/msag141"
+kind = "method"
+root = "Klawitter2026"
+status = "todo"
+
+[[paper]]
+id = "didelot2026"
+family = 4
+order = 53
+authors = "Didelot, Falush, Wilson"
+year = "2026"
+title = "Bayesian phylogenetic inference accounting for recombination in whole bacterial genomes"
+url = "https://doi.org/10.64898/2026.11.04.764181"
+kind = "method"
+root = "Didelot2026"
+status = "todo"
+
+[[paper]]
+id = "jiao2026"
+family = 4
+order = 54
+authors = "Jiao, Flouris, Yang"
+year = "2026"
+title = "Mixing efficiency of trans-model Markov chain Monte Carlo algorithms with applications in Bayesian phylogenetics"
+url = "https://arxiv.org/abs/2607.07188"
+kind = "method"
+root = "Jiao2026"
+status = "todo"
+
 # ---------------------------------------------------------------------------------------------
 # 5. Parsimony, support, rooting and scalable inference
 # ---------------------------------------------------------------------------------------------
 
-# Maximum parsimony
-
 [[paper]]
-id = "fitch1971"
+id = "farris1970"
 family = 5
 order = 1
-authors = "Fitch"
-year = "1971"
-title = "Toward Defining the Course of Evolution: Minimum Change for a Specific Tree Topology"
-url = "https://doi.org/10.2307/2412116"
-kind = "theory+algorithm"
-root = "Fitch1971"
+authors = "Farris"
+year = "1970"
+title = "Methods for Computing Wagner Trees"
+url = "https://doi.org/10.1093/sysbio/19.1.83"
+kind = "method"
+root = "Farris1970"
 status = "todo"
-
-[[paper]]
-id = "tuffley1997"
-family = 5
-order = 2
-authors = "Tuffley, Steel"
-year = "1997"
-title = "Links Between Maximum Likelihood and Maximum Parsimony Under a Simple Model of Site Substitution"
-url = "https://doi.org/10.1007/BF02459467"
-kind = "theory"
-root = "Tuffley1997"
-status = "todo"
-
-# Branch support, rooting and hypothesis testing
 
 [[paper]]
 id = "felsenstein1985"
 family = 5
-order = 3
+order = 2
 authors = "Felsenstein"
 year = "1985"
 title = "Confidence Limits on Phylogenies: An Approach Using the Bootstrap"
@@ -1114,7 +3390,7 @@ status = "todo"
 [[paper]]
 id = "kishino1989"
 family = 5
-order = 4
+order = 3
 authors = "Kishino, Hasegawa"
 year = "1989"
 title = "Evaluation of the Maximum Likelihood Estimate of the Evolutionary Tree Topologies from DNA Sequence Data, and the Branching Order in Hominoidea"
@@ -1124,9 +3400,45 @@ root = "Kishino1989"
 status = "todo"
 
 [[paper]]
-id = "huelsenbeck1996"
+id = "wheeler1990"
+family = 5
+order = 4
+authors = "Wheeler"
+year = "1990"
+title = "COMBINATORIAL WEIGHTS IN PHYLOGENETIC ANALYSIS: A STATISTICAL PARSIMONY PROCEDURE"
+url = "https://doi.org/10.1111/j.1096-0031.1990.tb00543.x"
+kind = "theory+algorithm"
+root = "Wheeler1990"
+status = "todo"
+
+[[paper]]
+id = "zharkikh1995"
 family = 5
 order = 5
+authors = "Zharkikh, Li"
+year = "1995"
+title = "Estimation of Confidence in Phylogeny: The Complete-and-Partial Bootstrap Technique"
+url = "https://doi.org/10.1006/mpev.1995.1005"
+kind = "method"
+root = "Zharkikh1995"
+status = "todo"
+
+[[paper]]
+id = "steel1995"
+family = 5
+order = 6
+authors = "Steel, Charleston"
+year = "1995"
+title = "Five surprising properties of parsimoniously colored trees"
+url = "https://doi.org/10.1007/bf02460622"
+kind = "theory"
+root = "Steel1995"
+status = "todo"
+
+[[paper]]
+id = "huelsenbeck1996"
+family = 5
+order = 7
 authors = "Huelsenbeck, Hillis, Nielsen"
 year = "1996"
 title = "A Likelihood-Ratio Test of Monophyly"
@@ -1138,7 +3450,7 @@ status = "todo"
 [[paper]]
 id = "efron1996"
 family = 5
-order = 6
+order = 8
 authors = "Efron, Halloran, Holmes"
 year = "1996"
 title = "Bootstrap Confidence Levels for Phylogenetic Trees"
@@ -1149,110 +3461,69 @@ status = "todo"
 builds_on = ["felsenstein1985"]
 
 [[paper]]
-id = "shimodaira1999"
-family = 5
-order = 7
-authors = "Shimodaira, Hasegawa"
-year = "1999"
-title = "Multiple Comparisons of Log-Likelihoods with Applications to Phylogenetic Inference"
-url = "https://doi.org/10.1093/oxfordjournals.molbev.a026201"
-kind = "theory+algorithm"
-root = "Shimodaira1999"
-status = "todo"
-
-[[paper]]
-id = "shimodaira2002"
-family = 5
-order = 8
-authors = "Shimodaira"
-year = "2002"
-title = "An Approximately Unbiased Test of Phylogenetic Tree Selection"
-url = "https://doi.org/10.1080/10635150290069913"
-kind = "method"
-root = "Shimodaira2002"
-status = "todo"
-
-[[paper]]
-id = "huelsenbeck2002"
+id = "farris1996"
 family = 5
 order = 9
-authors = "Huelsenbeck, Bollback, Levine"
-year = "2002"
-title = "Inferring the Root of a Phylogenetic Tree"
-url = "https://doi.org/10.1080/106351502753475862"
+authors = "Farris et al."
+year = "1996"
+title = "PARSIMONY JACKKNIFING OUTPERFORMS NEIGHBOR‐JOINING"
+url = "https://doi.org/10.1111/j.1096-0031.1996.tb00196.x"
 kind = "method"
-root = "Huelsenbeck2002"
+root = "Farris1996"
 status = "todo"
 
 [[paper]]
-id = "yap2005"
+id = "strimmer1997"
 family = 5
 order = 10
-authors = "Yap, Speed"
-year = "2005"
-title = "Rooting a Phylogenetic Tree with Nonreversible Substitution Models"
-url = "https://doi.org/10.1186/1471-2148-5-2"
+authors = "Strimmer, von Haeseler"
+year = "1997"
+title = "Likelihood-mapping: A simple method to visualize phylogenetic content of a sequence alignment"
+url = "https://doi.org/10.1073/pnas.94.13.6815"
 kind = "method"
-root = "Yap2005"
+root = "Strimmer1997"
 status = "todo"
 
 [[paper]]
-id = "anisimova2006"
+id = "tuffley1997"
 family = 5
 order = 11
-short = "aLRT"
-authors = "Anisimova, Gascuel"
-year = "2006"
-title = "Approximate Likelihood-Ratio Test for Branches: A Fast, Accurate, and Powerful Alternative"
-url = "https://doi.org/10.1080/10635150600755453"
-kind = "theory+algorithm"
-root = "Anisimova2006"
+authors = "Tuffley, Steel"
+year = "1997"
+title = "Links Between Maximum Likelihood and Maximum Parsimony Under a Simple Model of Site Substitution"
+url = "https://doi.org/10.1007/BF02459467"
+kind = "theory"
+root = "Tuffley1997"
 status = "todo"
 
 [[paper]]
-id = "minh2013"
+id = "berlocher1997"
 family = 5
 order = 12
-authors = "Minh, Nguyen, von Haeseler"
-year = "2013"
-title = "Ultrafast Approximation for Phylogenetic Bootstrap"
-url = "https://doi.org/10.1093/molbev/mst024"
-kind = "method"
-root = "Minh2013"
+authors = "Berlocher, Swofford"
+year = "1997"
+title = "Searching for Phylogenetic Trees Under the Frequency Parsimony Criterion: An Approximation Using Generalized Parsimony"
+url = "https://doi.org/10.2307/2413645"
+kind = "theory+algorithm"
+root = "Berlocher1997"
 status = "todo"
 
 [[paper]]
-id = "ufboot2"
+id = "ronquist1998"
 family = 5
 order = 13
-short = "UFBoot2"
-authors = "Hoang et al."
-year = "2018"
-title = "UFBoot2: Improving the Ultrafast Bootstrap Approximation"
-url = "https://doi.org/10.1093/molbev/msx281"
+authors = "Ronquist"
+year = "1998"
+title = "Fast Fitch‐Parsimony Algorithms for Large Data Sets"
+url = "https://doi.org/10.1111/j.1096-0031.1998.tb00346.x"
 kind = "method"
-root = "UfBoot2"
+root = "Ronquist1998"
 status = "todo"
-builds_on = ["minh2013"]
-
-[[paper]]
-id = "naserkhdour2022"
-family = 5
-order = 14
-authors = "Naser-Khdour, Minh, Lanfear"
-year = "2022"
-title = "Assessing Confidence in Root Placement on Phylogenies: An Empirical Study Using Nonreversible Models for Mammals"
-url = "https://doi.org/10.1093/sysbio/syab067"
-kind = "method"
-root = "NaserKhdour2022"
-status = "todo"
-
-# Large-scale divide-and-conquer reconstruction
 
 [[paper]]
 id = "dcm"
 family = 5
-order = 15
+order = 14
 short = "DCM"
 authors = "Huson, Nettles, Warnow"
 year = "1999"
@@ -1263,9 +3534,33 @@ root = "Dcm"
 status = "todo"
 
 [[paper]]
-id = "dcm2"
+id = "huson1999-hybrid"
+family = 5
+order = 15
+authors = "Huson et al."
+year = "1999"
+title = "Hybrid Tree Reconstruction Methods"
+url = "https://doi.org/10.1145/347792.347812"
+kind = "method"
+root = "Huson1999Hybrid"
+status = "todo"
+
+[[paper]]
+id = "shimodaira1999"
 family = 5
 order = 16
+authors = "Shimodaira, Hasegawa"
+year = "1999"
+title = "Multiple Comparisons of Log-Likelihoods with Applications to Phylogenetic Inference"
+url = "https://doi.org/10.1093/oxfordjournals.molbev.a026201"
+kind = "theory+algorithm"
+root = "Shimodaira1999"
+status = "todo"
+
+[[paper]]
+id = "dcm2"
+family = 5
+order = 17
 short = "DCM2"
 authors = "Huson, Vawter, Warnow"
 year = "1999"
@@ -1278,21 +3573,57 @@ builds_on = ["dcm"]
 note = "In the proceedings of ISMB 1999, 118–129, with no DOI: the link is its PubMed record."
 
 [[paper]]
-id = "huson1999-hybrid"
+id = "shimodaira2001"
 family = 5
-order = 17
-authors = "Huson et al."
-year = "1999"
-title = "Hybrid Tree Reconstruction Methods"
-url = "https://doi.org/10.1145/347792.347812"
+order = 18
+authors = "Shimodaira"
+year = "2001"
+title = "MULTIPLE COMPARISONS OF LOG-LIKELIHOODS AND COMBINING NONNESTED MODELS WITH APPLICATIONS TO PHYLOGENETIC TREE SELECTION"
+url = "https://doi.org/10.1081/sta-100105696"
+kind = "theory+algorithm"
+root = "Shimodaira2001"
+status = "todo"
+
+[[paper]]
+id = "shimodaira2002"
+family = 5
+order = 19
+authors = "Shimodaira"
+year = "2002"
+title = "An Approximately Unbiased Test of Phylogenetic Tree Selection"
+url = "https://doi.org/10.1080/10635150290069913"
 kind = "method"
-root = "Huson1999Hybrid"
+root = "Shimodaira2002"
+status = "todo"
+
+[[paper]]
+id = "huelsenbeck2002"
+family = 5
+order = 20
+authors = "Huelsenbeck, Bollback, Levine"
+year = "2002"
+title = "Inferring the Root of a Phylogenetic Tree"
+url = "https://doi.org/10.1080/106351502753475862"
+kind = "method"
+root = "Huelsenbeck2002"
+status = "todo"
+
+[[paper]]
+id = "waddell2002"
+family = 5
+order = 21
+authors = "Waddell, Kishino, Ota"
+year = "2002"
+title = "Very fast algorithms for evaluating the stability of ML and Bayesian phylogenetic trees from sequence data"
+url = "https://doi.org/10.11234/gi1990.13.82"
+kind = "method"
+root = "Waddell2002"
 status = "todo"
 
 [[paper]]
 id = "rec-i-dcm3"
 family = 5
-order = 18
+order = 22
 short = "Rec-I-DCM3"
 authors = "Roshan et al."
 year = "2004"
@@ -1304,9 +3635,168 @@ status = "todo"
 builds_on = ["dcm"]
 
 [[paper]]
+id = "prec-i-dcm3"
+family = 5
+order = 23
+short = "PRec-I-DCM3"
+authors = "Coarfa et al."
+year = "2005"
+title = "PRec-I-DCM3: A Parallel Framework for Fast and Accurate Large Scale Phylogeny Reconstruction"
+url = "https://doi.org/10.1109/icpads.2005.240"
+kind = "method"
+root = "PrecIDcm3"
+status = "todo"
+
+[[paper]]
+id = "yap2005"
+family = 5
+order = 24
+authors = "Yap, Speed"
+year = "2005"
+title = "Rooting a Phylogenetic Tree with Nonreversible Substitution Models"
+url = "https://doi.org/10.1186/1471-2148-5-2"
+kind = "method"
+root = "Yap2005"
+status = "todo"
+
+[[paper]]
+id = "sanjuan2005"
+family = 5
+order = 25
+authors = "Sanjuán, Wróbel"
+year = "2005"
+title = "Weighted Least-Squares Likelihood Ratio Test for Branch Testing in Phylogenies Reconstructed from Distance Measures"
+url = "https://doi.org/10.1080/10635150590923308"
+kind = "theory+algorithm"
+root = "Sanjuan2005"
+status = "todo"
+
+[[paper]]
+id = "anisimova2006"
+family = 5
+order = 26
+short = "aLRT"
+authors = "Anisimova, Gascuel"
+year = "2006"
+title = "Approximate Likelihood-Ratio Test for Branches: A Fast, Accurate, and Powerful Alternative"
+url = "https://doi.org/10.1080/10635150600755453"
+kind = "theory+algorithm"
+root = "Anisimova2006"
+status = "todo"
+
+[[paper]]
+id = "rasmussen2007"
+family = 5
+order = 27
+authors = "Rasmussen, Kellis"
+year = "2007"
+title = "Accurate gene-tree reconstruction by learning gene- and species-specific substitution rates across multiple complete genomes"
+url = "https://doi.org/10.1101/gr.7105007"
+kind = "method"
+root = "Rasmussen2007"
+status = "todo"
+
+[[paper]]
+id = "whelan2007"
+family = 5
+order = 28
+authors = "Whelan"
+year = "2007"
+title = "New Approaches to Phylogenetic Tree Search and Their Application to Large Numbers of Protein Alignments"
+url = "https://doi.org/10.1080/10635150701611134"
+kind = "method"
+root = "Whelan2007"
+status = "todo"
+
+[[paper]]
+id = "sonderegger2007"
+family = 5
+order = 29
+authors = "Sonderegger"
+year = "2007"
+title = "The anâtaxis phylogenetic reconstruction algorithm"
+url = "https://www.semanticscholar.org/paper/b99ead2e3106214011b9bc4cca6901d64a340c37"
+kind = "method"
+root = "Sonderegger2007"
+status = "todo"
+
+[[paper]]
+id = "sul2008"
+family = 5
+order = 30
+authors = "Sul, Matthews, Williams"
+year = "2008"
+title = "New Approaches to Compare Phylogenetic Search Heuristics"
+url = "https://doi.org/10.1109/bibm.2008.81"
+kind = "method"
+root = "Sul2008"
+status = "todo"
+
+[[paper]]
+id = "wu2008"
+family = 5
+order = 31
+authors = "Wu, Moulton, Steel"
+year = "2008"
+title = "Refining Phylogenetic Trees Given Additional Data: An Algorithm Based on Parsimony"
+url = "https://doi.org/10.1109/tcbb.2008.102"
+kind = "theory+algorithm"
+root = "Wu2008"
+status = "todo"
+
+[[paper]]
+id = "fischer2009"
+family = 5
+order = 32
+authors = "Fischer, Thatte"
+year = "2009"
+title = "Maximum parsimony on subsets of taxa"
+url = "https://doi.org/10.1016/j.jtbi.2009.06.010"
+kind = "theory"
+root = "Fischer2009"
+status = "todo"
+
+[[paper]]
+id = "giga"
+family = 5
+order = 33
+short = "GIGA"
+authors = "Thomas"
+year = "2010"
+title = "GIGA: a simple, efficient algorithm for gene tree inference in the genomic age"
+url = "https://doi.org/10.1186/1471-2105-11-312"
+kind = "method"
+root = "Giga"
+status = "todo"
+
+[[paper]]
+id = "didier2011"
+family = 5
+order = 34
+authors = "Didier"
+year = "2011"
+title = "Parametric Maximum Parsimonious Reconstruction on Trees"
+url = "https://doi.org/10.1007/s11538-010-9574-8"
+kind = "theory+algorithm"
+root = "Didier2011"
+status = "todo"
+
+[[paper]]
+id = "brown2011"
+family = 5
+order = 35
+authors = "Brown, Truszkowski"
+year = "2011"
+title = "Towards a Practical O(n logn) Phylogeny Algorithm"
+url = "https://doi.org/10.1007/978-3-642-23038-7_2"
+kind = "theory+algorithm"
+root = "Brown2011"
+status = "todo"
+
+[[paper]]
 id = "dactal"
 family = 5
-order = 19
+order = 36
 short = "DACTAL"
 authors = "Nelesen et al."
 year = "2012"
@@ -1317,13 +3807,1040 @@ root = "Dactal"
 status = "todo"
 
 [[paper]]
+id = "truszkowski2013"
+family = 5
+order = 37
+authors = "Truszkowski"
+year = "2013"
+title = "Fast Algorithms for Large-Scale Phylogenetic Reconstruction"
+url = "https://www.semanticscholar.org/paper/f403f95bfd70d9521dd44fa1aa6508bbe0b802b7"
+kind = "method"
+root = "Truszkowski2013"
+status = "todo"
+
+[[paper]]
+id = "mihaescu2013"
+family = 5
+order = 38
+authors = "Mihaescu, Hill, Rao"
+year = "2013"
+title = "Fast Phylogeny Reconstruction Through Learning of Ancestral Sequences"
+url = "https://doi.org/10.1007/s00453-012-9644-4"
+kind = "theory+algorithm"
+root = "Mihaescu2013"
+status = "todo"
+
+[[paper]]
+id = "aberer2013"
+family = 5
+order = 39
+authors = "Aberer, Krompass, Stamatakis"
+year = "2013"
+title = "Pruning Rogue Taxa Improves Phylogenetic Accuracy: An Efficient Algorithm and Webservice"
+url = "https://doi.org/10.1093/sysbio/sys078"
+kind = "method"
+root = "Aberer2013"
+status = "todo"
+
+[[paper]]
+id = "minh2013"
+family = 5
+order = 40
+authors = "Minh, Nguyen, von Haeseler"
+year = "2013"
+title = "Ultrafast Approximation for Phylogenetic Bootstrap"
+url = "https://doi.org/10.1093/molbev/mst024"
+kind = "method"
+root = "Minh2013"
+status = "todo"
+
+[[paper]]
+id = "bitphylogeny"
+family = 5
+order = 41
+short = "BitPhylogeny"
+authors = "Yuan et al."
+year = "2015"
+title = "BitPhylogeny: a probabilistic framework for reconstructing intra-tumor phylogenies"
+url = "https://doi.org/10.1186/s13059-015-0592-6"
+kind = "method"
+root = "Bitphylogeny"
+status = "todo"
+
+[[paper]]
+id = "hoang2016"
+family = 5
+order = 42
+authors = "Hoang et al."
+year = "2016"
+title = "A new phylogenetic tree sampling method for maximum parsimony bootstrapping and proof-of-concept implementation"
+url = "https://doi.org/10.1109/kse.2016.7758020"
+kind = "method"
+root = "Hoang2016"
+status = "todo"
+
+[[paper]]
+id = "mai2017"
+family = 5
+order = 43
+authors = "Mai, Sayyari, Mirarab"
+year = "2017"
+title = "Minimum variance rooting of phylogenetic trees and implications for species tree reconstruction"
+url = "https://doi.org/10.1371/journal.pone.0182238"
+kind = "theory+algorithm"
+root = "Mai2017"
+status = "todo"
+
+[[paper]]
+id = "mpboot"
+family = 5
+order = 44
+short = "MPBoot"
+authors = "Hoang et al."
+year = "2018"
+title = "MPBoot: fast phylogenetic maximum parsimony tree inference and bootstrap approximation"
+url = "https://doi.org/10.1186/s12862-018-1131-3"
+kind = "method"
+root = "Mpboot"
+status = "todo"
+
+[[paper]]
+id = "zhang2018-absolute"
+family = 5
+order = 45
+authors = "Zhang, Rao, Warnow"
+year = "2018"
+title = "New Absolute Fast Converging Phylogeny Estimation Methods with Improved Scalability and Accuracy"
+url = "https://doi.org/10.4230/lipics.wabi.2018.8"
+kind = "theory+algorithm"
+root = "Zhang2018Absolute"
+status = "todo"
+
+[[paper]]
+id = "fischer2018"
+family = 5
+order = 46
+authors = "Fischer"
+year = "2018"
+title = "On the uniqueness of the maximum parsimony tree for data with up to two substitutions: An extension of the classic Buneman theorem in phylogenetics"
+url = "https://doi.org/10.1016/j.ympev.2019.03.013"
+kind = "theory"
+root = "Fischer2018"
+status = "todo"
+
+[[paper]]
+id = "ufboot2"
+family = 5
+order = 47
+short = "UFBoot2"
+authors = "Hoang et al."
+year = "2018"
+title = "UFBoot2: Improving the Ultrafast Bootstrap Approximation"
+url = "https://doi.org/10.1093/molbev/msx281"
+kind = "method"
+root = "UfBoot2"
+status = "todo"
+builds_on = ["minh2013"]
+
+[[paper]]
 id = "zhang2019"
 family = 5
-order = 20
+order = 48
 authors = "Zhang, Rao, Warnow"
 year = "2019"
 title = "Constrained Incremental Tree Building: New Absolute Fast Converging Phylogeny Estimation Methods with Improved Scalability and Accuracy"
 url = "https://doi.org/10.1186/s13015-019-0136-9"
 kind = "theory+algorithm"
 root = "Zhang2019"
+status = "todo"
+
+[[paper]]
+id = "suvorov2020"
+family = 5
+order = 49
+authors = "Suvorov, Hochuli, Schrider"
+year = "2020"
+title = "Accurate Inference of Tree Topologies from Multiple Sequence Alignments Using Deep Learning"
+url = "https://doi.org/10.1093/sysbio/syz060"
+kind = "method"
+root = "Suvorov2020"
+status = "todo"
+
+[[paper]]
+id = "park2021"
+family = 5
+order = 50
+authors = "Park, Zaharias, Warnow"
+year = "2021"
+title = "Disjoint Tree Mergers for Large-Scale Maximum Likelihood Tree Estimation"
+url = "https://doi.org/10.3390/a14050148"
+kind = "method"
+root = "Park2021"
+status = "todo"
+
+[[paper]]
+id = "villaloboscid2022"
+family = 5
+order = 51
+authors = "Villalobos-Cid et al."
+year = "2022"
+title = "A multi-modal algorithm based on an NSGA-II scheme for phylogenetic tree inference."
+url = "https://doi.org/10.1016/j.biosystems.2022.104606"
+kind = "method"
+root = "Villaloboscid2022"
+status = "todo"
+
+[[paper]]
+id = "naserkhdour2022"
+family = 5
+order = 52
+authors = "Naser-Khdour, Minh, Lanfear"
+year = "2022"
+title = "Assessing Confidence in Root Placement on Phylogenies: An Empirical Study Using Nonreversible Models for Mammals"
+url = "https://doi.org/10.1093/sysbio/syab067"
+kind = "method"
+root = "NaserKhdour2022"
+status = "todo"
+
+[[paper]]
+id = "alachiotis2022"
+family = 5
+order = 53
+authors = "Alachiotis et al."
+year = "2022"
+title = "Scalable Phylogeny Reconstruction with Disaggregated Near-memory Processing"
+url = "https://doi.org/10.1145/3484983"
+kind = "method"
+root = "Alachiotis2022"
+status = "todo"
+
+[[paper]]
+id = "fischer2023-defining"
+family = 5
+order = 54
+authors = "Fischer"
+year = "2023"
+title = "Defining Binary Phylogenetic Trees Using Parsimony"
+url = "https://doi.org/10.1007/s00026-022-00627-x"
+kind = "theory"
+root = "Fischer2023Defining"
+status = "todo"
+
+[[paper]]
+id = "wilde2023"
+family = 5
+order = 55
+authors = "Wilde, Fischer"
+year = "2023"
+title = "Defining binary phylogenetic trees using parsimony: New bounds"
+url = "https://doi.org/10.1016/j.dam.2023.08.005"
+kind = "theory"
+root = "Wilde2023"
+status = "todo"
+
+[[paper]]
+id = "wang2023"
+family = 5
+order = 56
+authors = "Wang et al."
+year = "2023"
+title = "Fusang: a framework for phylogenetic tree inference via deep learning"
+url = "https://doi.org/10.1093/nar/gkad805"
+kind = "method"
+root = "Wang2023"
+status = "todo"
+
+[[paper]]
+id = "ma2024"
+family = 5
+order = 57
+authors = "Ma et al."
+year = "2024"
+title = "Bases-dependent Rapid Phylogenetic Clustering (Bd-RPC) enables precise and efficient phylogenetic estimation in viruses"
+url = "https://doi.org/10.1093/ve/veae005"
+kind = "method"
+root = "Ma2024"
+status = "todo"
+
+[[paper]]
+id = "mai2024"
+family = 5
+order = 58
+authors = "Mai, Charvel, Mirarab"
+year = "2024"
+title = "Expectation-Maximization enables Phylogenetic Dating under a Categorical Rate Model"
+url = "https://doi.org/10.1093/sysbio/syae034"
+kind = "method"
+root = "Mai2024"
+status = "todo"
+
+[[paper]]
+id = "lemoine2024"
+family = 5
+order = 59
+authors = "Lemoine, Gascuel"
+year = "2024"
+title = "The Bayesian Phylogenetic Bootstrap and its Application to Short Trees and Branches"
+url = "https://doi.org/10.1093/molbev/msae238"
+kind = "theory+algorithm"
+root = "Lemoine2024"
+status = "todo"
+
+[[paper]]
+id = "zhang2025"
+family = 5
+order = 60
+authors = "Zhang et al."
+year = "2025"
+title = "Accurate and Efficient Phylogenetic Inference through End-To-End Deep Learning"
+url = "https://doi.org/10.1093/molbev/msaf260"
+kind = "method"
+root = "Zhang2025"
+status = "todo"
+
+[[paper]]
+id = "fischer2025-correctness"
+family = 5
+order = 61
+authors = "Fischer"
+year = "2025"
+title = "On the Correctness of Maximum Parsimony for Data with Few Substitutions in the NNI Neighborhood of Phylogenetic Trees"
+url = "https://doi.org/10.1007/s00026-024-00725-y"
+kind = "theory"
+root = "Fischer2025Correctness"
+status = "todo"
+
+[[paper]]
+id = "nesterenko2025"
+family = 5
+order = 62
+authors = "Nesterenko et al."
+year = "2025"
+title = "Phyloformer: Fast, Accurate, and Versatile Phylogenetic Reconstruction with Deep Neural Networks"
+url = "https://doi.org/10.1093/molbev/msaf051"
+kind = "method"
+root = "Nesterenko2025"
+status = "todo"
+
+[[paper]]
+id = "iq-net"
+family = 5
+order = 63
+short = "IQ-NET"
+authors = "Yang et al."
+year = "2026"
+title = "IQ-NET: fast and accurate quartet phylogenetic inference using deep learning trained on empirical DNA alignments"
+url = "https://doi.org/10.1016/j.ympev.2026.108744"
+kind = "method"
+root = "IqNet"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 6. Ancestral state and sequence reconstruction
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "fitch1971"
+family = 6
+order = 1
+authors = "Fitch"
+year = "1971"
+title = "Toward Defining the Course of Evolution: Minimum Change for a Specific Tree Topology"
+url = "https://doi.org/10.2307/2412116"
+kind = "theory+algorithm"
+root = "Fitch1971"
+status = "todo"
+
+[[paper]]
+id = "hartigan1973"
+family = 6
+order = 2
+authors = "Hartigan"
+year = "1973"
+title = "Minimum Mutation Fits to a Given Tree"
+url = "https://doi.org/10.2307/2529676"
+kind = "theory+algorithm"
+root = "Hartigan1973"
+status = "todo"
+
+[[paper]]
+id = "yang1995"
+family = 6
+order = 3
+authors = "Yang, Kumar, Nei"
+year = "1995"
+title = "A new method of inference of ancestral nucleotide and amino acid sequences."
+url = "https://doi.org/10.1093/genetics/141.4.1641"
+kind = "method"
+root = "Yang1995"
+status = "todo"
+
+[[paper]]
+id = "maddison1995"
+family = 6
+order = 4
+authors = "Maddison"
+year = "1995"
+title = "Calculating the Probability Distributions of Ancestral States Reconstructed by Parsimony on Phylogenetic Trees"
+url = "https://doi.org/10.2307/2413655"
+kind = "theory+algorithm"
+root = "Maddison1995"
+status = "todo"
+
+[[paper]]
+id = "li2008"
+family = 6
+order = 5
+authors = "Li, Steel, Zhang"
+year = "2008"
+title = "More Taxa Are Not Necessarily Better for the Reconstruction of Ancestral Character States"
+url = "https://doi.org/10.1080/10635150802203898"
+kind = "theory"
+root = "Li2008"
+status = "todo"
+
+[[paper]]
+id = "zhang2010"
+family = 6
+order = 6
+authors = "Zhang et al."
+year = "2010"
+title = "Analyzing the Fitch method for reconstructing ancestral states on ultrametric phylogenetic trees"
+url = "https://doi.org/10.1007/s11538-010-9505-8"
+kind = "theory"
+root = "Zhang2010"
+status = "todo"
+
+[[paper]]
+id = "gascuel2010"
+family = 6
+order = 7
+authors = "Gascuel, Steel"
+year = "2010"
+title = "Inferring ancestral sequences in taxon-rich phylogenies"
+url = "https://doi.org/10.1016/j.mbs.2010.07.002"
+kind = "theory+algorithm"
+root = "Gascuel2010"
+status = "todo"
+
+[[paper]]
+id = "yang2011"
+family = 6
+order = 8
+authors = "Yang et al."
+year = "2011"
+title = "Analysis on the reconstruction accuracy of the Fitch method for inferring ancestral states"
+url = "https://doi.org/10.1186/1471-2105-12-18"
+kind = "theory"
+root = "Yang2011"
+status = "todo"
+
+[[paper]]
+id = "westesson2012"
+family = 6
+order = 9
+authors = "Westesson et al."
+year = "2012"
+title = "Accurate Reconstruction of Insertion-Deletion Histories by Statistical Phylogenetics"
+url = "https://doi.org/10.1371/journal.pone.0034572"
+kind = "theory+algorithm"
+root = "Westesson2012"
+status = "todo"
+
+[[paper]]
+id = "gascuel2014"
+family = 6
+order = 10
+authors = "Gascuel, Steel"
+year = "2014"
+title = "Predicting the Ancestral Character Changes in a Tree is Typically Easier than Predicting the Root State"
+url = "https://doi.org/10.1093/sysbio/syu010"
+kind = "theory"
+root = "Gascuel2014"
+status = "todo"
+
+[[paper]]
+id = "herbst2017"
+family = 6
+order = 11
+authors = "Herbst, Fischer"
+year = "2017"
+title = "Ancestral Sequence Reconstruction with Maximum Parsimony"
+url = "https://doi.org/10.1007/s11538-017-0354-6"
+kind = "theory"
+root = "Herbst2017"
+status = "todo"
+
+[[paper]]
+id = "herbst2018"
+family = 6
+order = 12
+authors = "Herbst, Fischer"
+year = "2018"
+title = "On the Accuracy of Ancestral Sequence Reconstruction for Ultrametric Trees with Parsimony"
+url = "https://doi.org/10.1007/s11538-018-0407-5"
+kind = "theory"
+root = "Herbst2018"
+status = "todo"
+
+[[paper]]
+id = "herbst2019"
+family = 6
+order = 13
+authors = "Herbst, Li, Steel"
+year = "2019"
+title = "Quantifying the accuracy of ancestral state prediction in a phylogenetic tree under maximum parsimony"
+url = "https://doi.org/10.1007/s00285-019-01330-x"
+kind = "theory"
+root = "Herbst2019"
+status = "todo"
+
+[[paper]]
+id = "mapgl"
+family = 6
+order = 14
+short = "MapGL"
+authors = "Diehl, Boyle"
+year = "2020"
+title = "MapGL: inferring evolutionary gain and loss of short genomic sequence features by phylogenetic maximum parsimony"
+url = "https://doi.org/10.1186/s12859-020-03742-9"
+kind = "theory+algorithm"
+root = "Mapgl"
+status = "todo"
+
+[[paper]]
+id = "roch2021"
+family = 6
+order = 15
+authors = "Roch, Wang"
+year = "2021"
+title = "Sufficient condition for root reconstruction by parsimony on binary trees with general weights"
+url = "https://doi.org/10.1214/21-ecp423"
+kind = "theory"
+root = "Roch2021"
+status = "todo"
+
+[[paper]]
+id = "arpip"
+family = 6
+order = 16
+short = "ARPIP"
+authors = "Jowkar et al."
+year = "2023"
+title = "ARPIP: Ancestral Sequence Reconstruction with Insertions and Deletions under the Poisson Indel Process"
+url = "https://doi.org/10.1093/sysbio/syac050"
+kind = "theory+algorithm"
+root = "Arpip"
+status = "todo"
+
+[[paper]]
+id = "tule2024"
+family = 6
+order = 17
+authors = "Tule et al."
+year = "2024"
+title = "Optimal phylogenetic reconstruction of insertion and deletion events"
+url = "https://doi.org/10.1093/bioinformatics/btae254"
+kind = "theory"
+root = "Tule2024"
+status = "todo"
+
+[[paper]]
+id = "iglhaut2024"
+family = 6
+order = 18
+authors = "Iglhaut et al."
+year = "2024"
+title = "Please Mind the Gap: Indel-Aware Parsimony for Fast and Accurate Ancestral Sequence Reconstruction and Multiple Sequence Alignment Including Long Indels"
+url = "https://doi.org/10.1093/molbev/msae109"
+kind = "theory+algorithm"
+root = "Iglhaut2024"
+status = "todo"
+
+[[paper]]
+id = "jowkar2024"
+family = 6
+order = 19
+authors = "Jowkar et al."
+year = "2024"
+title = "Single-character insertion–deletion model preserves long indels in ancestral sequence reconstruction"
+url = "https://doi.org/10.1186/s12859-024-05986-1"
+kind = "method"
+root = "Jowkar2024"
+status = "todo"
+
+[[paper]]
+id = "moutet2025"
+family = 6
+order = 20
+authors = "Moutet, Rivals, Pardi"
+year = "2025"
+title = "Algorithms to reconstruct past indels: The deletion-only parsimony problem"
+url = "https://doi.org/10.1371/journal.pcbi.1012585"
+kind = "theory+algorithm"
+root = "Moutet2025"
+status = "todo"
+
+[[paper]]
+id = "taxatreemapper"
+family = 6
+order = 21
+short = "TaxaTreeMapper"
+authors = "Salman, Hosszú"
+year = "2025"
+title = "TaxaTreeMapper: A Novel Algorithm for Phylogenetic Ancestral State Reconstruction Using Set Theory"
+url = "https://doi.org/10.36244/icj.2025.5.2"
+kind = "theory+algorithm"
+root = "Taxatreemapper"
+status = "todo"
+
+[[paper]]
+id = "jin2026"
+family = 6
+order = 22
+authors = "Jin"
+year = "2026"
+title = "A three-leaf counterexample for Fitch reconstruction under a molecular clock"
+url = "https://clopen.solutions/submissions/aim-paper-main-43/v1/"
+kind = "theory"
+root = "Jin2026"
+status = "todo"
+
+[[paper]]
+id = "fitch-ancestral-reconstruction"
+family = 6
+order = 23
+authors = "random-notes contributors"
+year = "2026"
+title = "Accuracy and safety radii for Fitch ancestral-state reconstruction"
+url = "https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/fitch-ancestral-reconstruction/paper.tex"
+kind = "theory"
+root = "FitchAncestralReconstruction"
+status = "todo"
+
+[[paper]]
+id = "fitch-extremal"
+family = 6
+order = 24
+authors = "random-notes contributors"
+year = "2026"
+title = "How few tips can determine a Fitch root state? Exact support counts and optimal tip placement"
+url = "https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/fitch-extremal/paper.tex"
+kind = "theory"
+root = "FitchExtremal"
+status = "todo"
+
+[[paper]]
+id = "fitch-minimum-support"
+family = 6
+order = 25
+authors = "random-notes contributors"
+year = "2026"
+title = "When Fitch root-support counts stabilize and how tree shape changes the minimum"
+url = "https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/fitch-minimum-support/paper.tex"
+kind = "theory"
+root = "FitchMinimumSupport"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 7. Alignment-free tree inference
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "tang2003"
+family = 7
+order = 1
+authors = "Tang, Moret"
+year = "2003"
+title = "Scaling up accurate phylogenetic reconstruction from gene-order data"
+url = "https://doi.org/10.1093/bioinformatics/btg1042"
+kind = "method"
+root = "Tang2003"
+status = "todo"
+
+[[paper]]
+id = "qi2004"
+family = 7
+order = 2
+short = "CVTree"
+authors = "Qi, Luo, Hao"
+year = "2004"
+title = "CVTree: a phylogenetic tree reconstruction tool based on whole genomes"
+url = "https://doi.org/10.1093/nar/gkh362"
+kind = "method"
+root = "Qi2004"
+status = "todo"
+
+[[paper]]
+id = "hu2011"
+family = 7
+order = 3
+authors = "Hu et al."
+year = "2011"
+title = "Maximum likelihood phylogenetic reconstruction using gene order encodings"
+url = "https://doi.org/10.1109/cibcb.2011.5948459"
+kind = "method"
+root = "Hu2011"
+status = "todo"
+
+[[paper]]
+id = "kolekar2012"
+family = 7
+order = 4
+authors = "Kolekar, Kale, Kulkarni-Kale"
+year = "2012"
+title = "Alignment-free distance measure based on return time distribution for sequence analysis: Applications to clustering, molecular phylogeny and subtyping"
+url = "https://doi.org/10.1016/j.ympev.2012.07.003"
+kind = "method"
+root = "Kolekar2012"
+status = "todo"
+
+[[paper]]
+id = "dendroblast"
+family = 7
+order = 5
+short = "DendroBLAST"
+authors = "Kelly, Maini"
+year = "2013"
+title = "DendroBLAST: Approximate Phylogenetic Trees in the Absence of Multiple Sequence Alignments"
+url = "https://doi.org/10.1371/journal.pone.0058537"
+kind = "method"
+root = "Dendroblast"
+status = "todo"
+
+[[paper]]
+id = "chan2014"
+family = 7
+order = 6
+authors = "Chan et al."
+year = "2014"
+title = "Inferring phylogenies of evolving sequences without multiple sequence alignment"
+url = "https://doi.org/10.1038/srep06504"
+kind = "method"
+root = "Chan2014"
+status = "todo"
+
+[[paper]]
+id = "fan2015"
+family = 7
+order = 7
+authors = "Fan et al."
+year = "2015"
+title = "An assembly and alignment-free method of phylogeny reconstruction from next-generation sequencing data"
+url = "https://doi.org/10.1186/s12864-015-1647-5"
+kind = "method"
+root = "Fan2015"
+status = "todo"
+
+[[paper]]
+id = "alfred"
+family = 7
+order = 8
+short = "ALFRED"
+authors = "Thankachan et al."
+year = "2016"
+title = "ALFRED: A Practical Method for Alignment-Free Distance Computation"
+url = "https://doi.org/10.1089/cmb.2015.0217"
+kind = "method"
+root = "Alfred"
+status = "todo"
+
+[[paper]]
+id = "bogusz2016"
+family = 7
+order = 9
+authors = "Bogusz, Whelan"
+year = "2016"
+title = "Phylogenetic Tree Estimation With and Without Alignment: New Distance Methods and Benchmarking"
+url = "https://doi.org/10.1093/sysbio/syw074"
+kind = "method"
+root = "Bogusz2016"
+status = "todo"
+
+[[paper]]
+id = "bromberg2016"
+family = 7
+order = 10
+authors = "Bromberg, Grishin, Otwinowski"
+year = "2016"
+title = "Phylogeny Reconstruction with Alignment-Free Method That Corrects for Horizontal Gene Transfer"
+url = "https://doi.org/10.1371/journal.pcbi.1004985"
+kind = "method"
+root = "Bromberg2016"
+status = "todo"
+
+[[paper]]
+id = "thankachan2017"
+family = 7
+order = 11
+authors = "Thankachan et al."
+year = "2017"
+title = "A greedy alignment-free distance estimator for phylogenetic inference"
+url = "https://doi.org/10.1186/s12859-017-1658-0"
+kind = "method"
+root = "Thankachan2017"
+status = "todo"
+
+[[paper]]
+id = "leimeister2017"
+family = 7
+order = 12
+authors = "Leimeister, Sohrabi-Jahromi, Morgenstern"
+year = "2017"
+title = "Fast and accurate phylogeny reconstruction using filtered spaced-word matches"
+url = "https://doi.org/10.1093/bioinformatics/btw776"
+kind = "method"
+root = "Leimeister2017"
+status = "todo"
+
+[[paper]]
+id = "allman2017-statistically"
+family = 7
+order = 13
+authors = "Allman, Rhodes, Sullivant"
+year = "2017"
+title = "Statistically Consistent k -mer Methods for Phylogenetic Tree Reconstruction"
+url = "https://doi.org/10.1089/cmb.2015.0216"
+kind = "theory+algorithm"
+root = "Allman2017Statistically"
+status = "todo"
+
+[[paper]]
+id = "criscuolo2019"
+family = 7
+order = 14
+authors = "Criscuolo"
+year = "2019"
+title = "A fast alignment-free bioinformatics procedure to infer accurate distance-based phylogenetic trees from genome assemblies"
+url = "https://doi.org/10.3897/rio.5.e36178"
+kind = "method"
+root = "Criscuolo2019"
+status = "todo"
+
+[[paper]]
+id = "bernard2019"
+family = 7
+order = 15
+authors = "Bernard et al."
+year = "2019"
+title = "Alignment-free inference of hierarchical and reticulate phylogenomic relationships"
+url = "https://doi.org/10.1093/bib/bbx067"
+kind = "method"
+root = "Bernard2019"
+status = "todo"
+
+[[paper]]
+id = "zahin2019"
+family = 7
+order = 16
+authors = "Zahin et al."
+year = "2019"
+title = "An Alignment-free Method for Phylogeny Estimation using Maximum Likelihood"
+url = "https://doi.org/10.1101/2019.12.13.875526"
+kind = "method"
+root = "Zahin2019"
+status = "todo"
+
+[[paper]]
+id = "prot-spam"
+family = 7
+order = 17
+short = "Prot-SpaM"
+authors = "Leimeister et al."
+year = "2019"
+title = "Prot-SpaM : fast alignment-free phylogeny reconstruction based on whole-proteome sequences"
+url = "https://doi.org/10.1093/gigascience/giy148"
+kind = "method"
+root = "ProtSpam"
+status = "todo"
+
+[[paper]]
+id = "pvtree"
+family = 7
+order = 18
+short = "PVTree"
+authors = "Kang et al."
+year = "2019"
+title = "PVTree: A Sequential Pattern Mining Method for Alignment Independent Phylogeny Reconstruction"
+url = "https://doi.org/10.3390/genes10020073"
+kind = "method"
+root = "Pvtree"
+status = "todo"
+
+[[paper]]
+id = "chockalingam2020"
+family = 7
+order = 19
+authors = "Chockalingam et al."
+year = "2020"
+title = "An alignment-free heuristic for fast sequence comparisons with applications to phylogeny reconstruction"
+url = "https://doi.org/10.1186/s12859-020-03738-5"
+kind = "method"
+root = "Chockalingam2020"
+status = "todo"
+
+[[paper]]
+id = "kitsune"
+family = 7
+order = 20
+short = "KITSUNE"
+authors = "Pornputtapong et al."
+year = "2020"
+title = "KITSUNE: A Tool for Identifying Empirically Optimal K-mer Length for Alignment-Free Phylogenomic Analysis"
+url = "https://doi.org/10.3389/fbioe.2020.556413"
+kind = "method"
+root = "Kitsune"
+status = "todo"
+
+[[paper]]
+id = "multi-spam"
+family = 7
+order = 21
+short = "Multi-SpaM"
+authors = "Dencker et al."
+year = "2020"
+title = "‘Multi-SpaM’: a maximum-likelihood approach to phylogeny reconstruction using multiple spaced-word matches and quartet trees"
+url = "https://doi.org/10.1093/nargab/lqz013"
+kind = "method"
+root = "MultiSpam"
+status = "todo"
+
+[[paper]]
+id = "zuo2021"
+family = 7
+order = 22
+short = "CVTree"
+authors = "Zuo"
+year = "2021"
+title = "CVTree: A Parallel Alignment-free Phylogeny and Taxonomy Tool based on Composition Vectors of Genomes"
+url = "https://doi.org/10.1101/2021.02.04.429726"
+kind = "method"
+root = "Zuo2021"
+status = "todo"
+
+[[paper]]
+id = "sans"
+family = 7
+order = 23
+short = "SANS"
+authors = "Rempel, Wittler"
+year = "2021"
+title = "SANS serif: alignment-free, whole-genome-based phylogenetic reconstruction"
+url = "https://doi.org/10.1093/bioinformatics/btab444"
+kind = "method"
+root = "Sans"
+status = "todo"
+
+[[paper]]
+id = "seqdistk"
+family = 7
+order = 24
+short = "SeqDistK"
+authors = "Liu et al."
+year = "2021"
+title = "SeqDistK: a Novel Tool for Alignment-free Phylogenetic Analysis"
+url = "https://doi.org/10.1101/2021.08.16.456500"
+kind = "method"
+root = "Seqdistk"
+status = "todo"
+
+[[paper]]
+id = "rahman2023"
+family = 7
+order = 25
+authors = "Rahman et al."
+year = "2023"
+title = "Alignment Free Phylogeny Construction Using Maximum Likelihood Using k -mer Counts"
+url = "https://doi.org/10.1101/2023.12.05.570306"
+kind = "method"
+root = "Rahman2023"
+status = "todo"
+
+[[paper]]
+id = "kinn"
+family = 7
+order = 26
+short = "KINN"
+authors = "Tang, Yu, Li"
+year = "2023"
+title = "KINN: An alignment-free accurate phylogeny reconstruction method based on inner distance distributions of k-mer pairs in biological sequences"
+url = "https://doi.org/10.1016/j.ympev.2022.107662"
+kind = "method"
+root = "Kinn"
+status = "todo"
+
+[[paper]]
+id = "cgrwdl"
+family = 7
+order = 27
+short = "CGRWDL"
+authors = "Wang, Yu, Li"
+year = "2024"
+title = "CGRWDL: alignment-free phylogeny reconstruction method for viruses based on chaos game representation weighted by dynamical language model"
+url = "https://doi.org/10.3389/fmicb.2024.1339156"
+kind = "method"
+root = "Cgrwdl"
+status = "todo"
+
+[[paper]]
+id = "mike"
+family = 7
+order = 28
+short = "MIKE"
+authors = "Wang et al."
+year = "2024"
+title = "MIKE: an ultrafast, assembly-, and alignment-free approach for phylogenetic tree construction."
+url = "https://doi.org/10.1093/bioinformatics/btae154"
+kind = "method"
+root = "Mike"
+status = "todo"
+
+[[paper]]
+id = "treewave"
+family = 7
+order = 29
+short = "TreeWave"
+authors = "Boumajdi et al."
+year = "2024"
+title = "TreeWave: command line tool for alignment-free phylogeny reconstruction based on graphical representation of DNA sequences and genomic signal processing"
+url = "https://doi.org/10.1186/s12859-024-05992-3"
+kind = "method"
+root = "Treewave"
+status = "todo"
+
+[[paper]]
+id = "islam2025"
+family = 7
+order = 30
+authors = "Islam et al."
+year = "2025"
+title = "Integrating Machine Learning and Scaling Strategies for Accurate K-mer Based Alignment-Free Phylogenetics"
+url = "https://doi.org/10.1145/3789938.3789947"
+kind = "method"
+root = "Islam2025"
+status = "todo"
+
+[[paper]]
+id = "torresblancabadillo2026"
+family = 7
+order = 31
+authors = "Torresblanca-Badillo"
+year = "2026"
+title = "A 5-Adic Ultrametric Framework for Alignment-Free Phylogenetic Analysis of Hantavirus RNA Sequences"
+url = "https://doi.org/10.3390/math14142498"
+kind = "theory+algorithm"
+root = "Torresblancabadillo2026"
+status = "todo"
+
+[[paper]]
+id = "ml-maws"
+family = 7
+order = 32
+short = "ML-MAWS"
+authors = "Saha et al."
+year = "2026"
+title = "ML-MAWS: Alignment-Free Maximum Likelihood Phylogeny Estimation Using Minimal Absent Words"
+url = "https://arxiv.org/abs/2606.25584"
+kind = "method"
+root = "MlMaws"
 status = "todo"

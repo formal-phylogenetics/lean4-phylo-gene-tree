@@ -6,10 +6,7 @@
 # papers and the order of the papers in each, by year, are those of the maintainer's catalogue of
 # the field (2026-11-28), but for its drafts, which are not published. The citations of the entries
 # made before it were checked against Crossref; the others are the catalogue's. Each formalization
-# records the exact citation in its Phase 0, and corrects the entry here. Jukes and Cantor's chapter
-# "Evolution of Protein Molecules" (in H. N. Munro (ed.), Mammalian Protein Metabolism III, Academic
-# Press, 1969), the source of the JC69 model, is the source of a foundation (the root's sequence
-# models), not a paper of this catalog.
+# records the exact citation in its Phase 0, and corrects the entry here.
 #
 # Fields of a paper:
 #   id          the repository is lean4-<id>: the method's name in lower case when the paper names
@@ -97,15 +94,15 @@ status = "todo"
 starred = true
 
 [[paper]]
-id = "masami1984"
+id = "hasegawa1984"
 family = 1
 order = 3
-authors = "Masami, Taka-aki"
+authors = "Hasegawa, Yano"
 year = "1984"
 title = "MAXIMUM LIKELIHOOD METHOD OF PHYLOGENETIC INFERENCE FROM DNA SEQUENCE DATA"
 url = "https://doi.org/10.5691/jjb.5.1"
 kind = "method"
-root = "Masami1984"
+root = "Hasegawa1984"
 status = "todo"
 
 [[paper]]
@@ -445,15 +442,15 @@ status = "todo"
 starred = true
 
 [[paper]]
-id = "p2007"
+id = "wang2007-global"
 family = 1
 order = 31
-authors = "P. et al."
+authors = "Wang et al."
 year = "2007"
 title = "A GLOBAL MAXIMUM LIKELIHOOD SUPER-QUARTET PHYLOGENY METHOD"
 url = "https://doi.org/10.1142/9781860947995_0014"
 kind = "theory+algorithm"
-root = "P2007"
+root = "Wang2007Global"
 status = "todo"
 
 [[paper]]
@@ -981,7 +978,7 @@ starred = true
 id = "cavallisforza1967"
 family = 2
 order = 3
-authors = "Cavalli-sforza, Edwards"
+authors = "Cavalli-Sforza, Edwards"
 year = "1967"
 title = "Phylogenetic Analysis: Models and Estimation Procedures"
 url = "https://doi.org/10.1111/j.1558-5646.1967.tb03411.x"
@@ -1520,15 +1517,15 @@ root = "Tria2010"
 status = "todo"
 
 [[paper]]
-id = "s2010"
+id = "pompei2010"
 family = 2
 order = 46
-authors = "S. et al."
+authors = "Pompei et al."
 year = "2010"
 title = "Distance-based phylogenetic algorithms: New insights and applications"
 url = "https://doi.org/10.1142/s0218202510004672"
 kind = "method"
-root = "S2010"
+root = "Pompei2010"
 status = "todo"
 
 [[paper]]
@@ -1791,15 +1788,15 @@ status = "todo"
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "thomas1969"
+id = "jukes1969"
 family = 3
 order = 1
-authors = "Thomas, Charles"
+authors = "Jukes, Cantor"
 year = "1969"
 title = "Evolution of Protein Molecules"
 url = "https://doi.org/10.1016/b978-1-4832-3211-9.50009-7"
 kind = "theory+algorithm"
-root = "Thomas1969"
+root = "Jukes1969"
 status = "todo"
 starred = true
 
@@ -2043,15 +2040,15 @@ status = "todo"
 starred = true
 
 [[paper]]
-id = "m1994"
+id = "steel1994-reconstructing"
 family = 3
 order = 21
-authors = "M., Székely, M."
+authors = "Steel, Székely, Hendy"
 year = "1994"
 title = "Reconstructing Trees When Sequence Sites Evolve at Variable Rates"
 url = "https://doi.org/10.1089/cmb.1994.1.153"
 kind = "theory+algorithm"
-root = "M1994"
+root = "Steel1994Reconstructing"
 status = "todo"
 
 [[paper]]

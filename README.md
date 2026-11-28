@@ -66,7 +66,7 @@ The starred papers (★) are a shorter route through the field.
 
 - [ ] Felsenstein (1973), [Maximum-Likelihood Estimation of Evolutionary Trees from Continuous Characters](https://pmc.ncbi.nlm.nih.gov/articles/PMC1762641/)
 - [ ] ★ Felsenstein (1981), [Evolutionary Trees from DNA Sequences: A Maximum Likelihood Approach](https://doi.org/10.1007/BF01734359)
-- [ ] Masami, Taka-aki (1984), [MAXIMUM LIKELIHOOD METHOD OF PHYLOGENETIC INFERENCE FROM DNA SEQUENCE DATA](https://doi.org/10.5691/jjb.5.1)
+- [ ] Hasegawa, Yano (1984), [MAXIMUM LIKELIHOOD METHOD OF PHYLOGENETIC INFERENCE FROM DNA SEQUENCE DATA](https://doi.org/10.5691/jjb.5.1)
 - [ ] Goldman (1990), [Maximum Likelihood Inference of Phylogenetic Trees, with Special Reference to a Poisson Process Model of DNA Substitution and to Parsimony Analyses](https://doi.org/10.2307/2992355)
 - [ ] Kishino, Miyata, Hasegawa (1990), [Maximum likelihood inference of protein phylogeny and the origin of chloroplasts](https://doi.org/10.1007/bf02109483)
 - [ ] Olsen et al. (1994), [fastDNAmL: a tool for construction of phylogenetic trees of DNA sequences using maximum likelihood.](https://doi.org/10.1093/bioinformatics/10.1.41)
@@ -94,7 +94,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Roch (2006), [A Short Proof That Phylogenetic Tree Reconstruction by Maximum Likelihood Is Hard](https://doi.org/10.1109/TCBB.2006.4)
 - [ ] Chor, Tuller (2006), [Finding a maximum likelihood tree is hard](https://doi.org/10.1145/1183907.1183909)
 - [ ] ★ Stamatakis (2006), [RAxML-VI-HPC: Maximum Likelihood-Based Phylogenetic Analyses with Thousands of Taxa and Mixed Models](https://doi.org/10.1093/bioinformatics/btl446)
-- [ ] P. et al. (2007), [A GLOBAL MAXIMUM LIKELIHOOD SUPER-QUARTET PHYLOGENY METHOD](https://doi.org/10.1142/9781860947995_0014)
+- [ ] Wang et al. (2007), [A GLOBAL MAXIMUM LIKELIHOOD SUPER-QUARTET PHYLOGENY METHOD](https://doi.org/10.1142/9781860947995_0014)
 - [ ] Morrison (2007), [Increasing the Efficiency of Searches for the Maximum Likelihood Tree in a Phylogenetic Analysis of up to 150 Nucleotide Sequences](https://doi.org/10.1080/10635150701779808)
 - [ ] Ott et al. (2007), [Large-scale maximum likelihood-based phylogenetic analysis on the IBM BlueGene/L](https://doi.org/10.1145/1362622.1362628)
 - [ ] Yang (2007), [PAML 4: Phylogenetic Analysis by Maximum Likelihood](https://doi.org/10.1093/molbev/msm088)
@@ -139,7 +139,7 @@ The starred papers (★) are a shorter route through the field.
 
 - [ ] ★ Sokal, Michener (1958), [A Statistical Method for Evaluating Systematic Relationships](https://www.biodiversitylibrary.org/part/385476)
 - [ ] ★ Fitch, Margoliash (1967), [Construction of Phylogenetic Trees: A Method Based on Mutation Distances as Estimated from Cytochrome c Sequences Is of General Applicability](https://doi.org/10.1126/science.155.3760.279)
-- [ ] ★ Cavalli-sforza, Edwards (1967), [Phylogenetic Analysis: Models and Estimation Procedures](https://doi.org/10.1111/j.1558-5646.1967.tb03411.x)
+- [ ] ★ Cavalli-Sforza, Edwards (1967), [Phylogenetic Analysis: Models and Estimation Procedures](https://doi.org/10.1111/j.1558-5646.1967.tb03411.x)
 - [ ] ★ Saitou, Nei (1987), [The Neighbor-Joining Method: A New Method for Reconstructing Phylogenetic Trees](https://doi.org/10.1093/oxfordjournals.molbev.a040454), partly covered by lean4-phylogenetics
 - [ ] Studier, Keppler (1988), [A Note on the Neighbor-Joining Algorithm of Saitou and Nei](https://doi.org/10.1093/oxfordjournals.molbev.a040527), partly covered by lean4-phylogenetics, lean4-tinnik
 - [ ] Rzhetsky, Nei (1992), [Statistical properties of the ordinary least-squares, generalized least-squares, and minimum-evolution methods of phylogenetic inference](https://doi.org/10.1007/bf00161174)
@@ -182,7 +182,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Wheeler (2009), [Large-Scale Neighbor-Joining with NINJA](https://doi.org/10.1007/978-3-642-04241-6_31)
 - [ ] Mihaescu, Levy, Pachter (2009), [Why Neighbor-Joining Works](https://doi.org/10.1007/s00453-007-9116-4)
 - [ ] Tria et al. (2010), [A Stochastic Local Search Algorithm for Distance-Based Phylogeny Reconstruction](https://doi.org/10.1093/molbev/msq154)
-- [ ] S. et al. (2010), [Distance-based phylogenetic algorithms: New insights and applications](https://doi.org/10.1142/s0218202510004672)
+- [ ] Pompei et al. (2010), [Distance-based phylogenetic algorithms: New insights and applications](https://doi.org/10.1142/s0218202510004672)
 - [ ] Gilks, Nye, Lio (2011), [A Variance-Components Model for Distance-Matrix Phylogenetic Reconstruction](https://doi.org/10.2202/1544-6115.1574)
 - [ ] Haws, Hodge, Yoshida (2011), [Optimality of the Neighbor Joining Algorithm and Faces of the Balanced Minimum Evolution Polytope](https://doi.org/10.1007/s11538-011-9640-x)
 - [ ] Fiorini, Joret (2012), [Approximating the Balanced Minimum Evolution Problem](https://doi.org/10.1016/j.orl.2011.10.003)
@@ -207,7 +207,7 @@ The starred papers (★) are a shorter route through the field.
 
 ### 3. Evolutionary models and model selection
 
-- [ ] ★ Thomas, Charles (1969), [Evolution of Protein Molecules](https://doi.org/10.1016/b978-1-4832-3211-9.50009-7)
+- [ ] ★ Jukes, Cantor (1969), [Evolution of Protein Molecules](https://doi.org/10.1016/b978-1-4832-3211-9.50009-7)
 - [ ] Fitch, Markowitz (1970), [An improved method for determining codon variability in a gene and its application to the rate of fixation of mutations in evolution](https://doi.org/10.1007/BF00486096)
 - [ ] Neyman (1971), [Molecular Studies of Evolution: A Source of Novel Statistical Problems](https://doi.org/10.1016/B978-0-12-307550-5.50005-8)
 - [ ] ★ Farris (1973), [A Probability Model for Inferring Evolutionary Trees](https://doi.org/10.1093/sysbio/22.3.250)
@@ -227,7 +227,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Muse, Gaut (1994), [A Likelihood Approach for Comparing Synonymous and Nonsynonymous Nucleotide Substitution Rates, with Application to the Chloroplast Genome](https://doi.org/10.1093/oxfordjournals.molbev.a040152)
 - [ ] Yang, Goldman, Friday (1994), [Comparison of models for nucleotide substitution used in maximum-likelihood phylogenetic estimation.](https://doi.org/10.1093/oxfordjournals.molbev.a040112)
 - [ ] ★ Yang (1994), [Maximum Likelihood Phylogenetic Estimation from DNA Sequences with Variable Rates Over Sites: Approximate Methods](https://doi.org/10.1007/BF00160154)
-- [ ] M., Székely, M. (1994), [Reconstructing Trees When Sequence Sites Evolve at Variable Rates](https://doi.org/10.1089/cmb.1994.1.153)
+- [ ] Steel, Székely, Hendy (1994), [Reconstructing Trees When Sequence Sites Evolve at Variable Rates](https://doi.org/10.1089/cmb.1994.1.153)
 - [ ] Gu, Fu, Li (1995), [Maximum Likelihood Estimation of the Heterogeneity of Substitution Rate Among Nucleotide Sites](https://doi.org/10.1093/oxfordjournals.molbev.a040235)
 - [ ] Felsenstein, Churchill (1996), [A Hidden Markov Model Approach to Variation Among Sites in Rate of Evolution](https://doi.org/10.1093/oxfordjournals.molbev.a025575)
 - [ ] Waddell, Steel (1997), [General time-reversible distances with unequal rates across sites: mixing gamma and inverse Gaussian distributions with invariant sites](https://doi.org/10.1006/mpev.1997.0452)

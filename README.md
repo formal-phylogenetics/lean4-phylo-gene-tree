@@ -29,8 +29,8 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | [1. Maximum likelihood](#1-maximum-likelihood) | 70 | 0 | 0 | 0 | 70 |
 | [2. Distance-based inference](#2-distance-based-inference) | 67 | 0 | 0 | 2 | 65 |
 | [3. Evolutionary models and model selection](#3-evolutionary-models-and-model-selection) | 75 | 0 | 0 | 0 | 75 |
-| [4. Bayesian inference](#4-bayesian-inference) | 54 | 0 | 0 | 0 | 54 |
-| [5. Parsimony, support, rooting and scalable inference](#5-parsimony-support-rooting-and-scalable-inference) | 63 | 0 | 0 | 0 | 63 |
+| [4. Bayesian inference](#4-bayesian-inference) | 55 | 0 | 0 | 0 | 55 |
+| [5. Parsimony, support, rooting and scalable inference](#5-parsimony-support-rooting-and-scalable-inference) | 62 | 0 | 0 | 0 | 62 |
 | [6. Ancestral state and sequence reconstruction](#6-ancestral-state-and-sequence-reconstruction) | 22 | 0 | 0 | 0 | 22 |
 | [7. Alignment-free tree inference](#7-alignment-free-tree-inference) | 32 | 0 | 0 | 0 | 32 |
 | **All** | **383** | **0** | **0** | **2** | **381** |
@@ -334,6 +334,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Molén, Kviman, Lagergren (2023), [Improved Variational Bayesian Phylogenetic Inference using Mixtures](https://arxiv.org/abs/2310.00941)
 - [ ] Zhang, Drummond, Mendes (2024), [Fast Bayesian inference of phylogenies from multiple continuous characters](https://doi.org/10.1093/sysbio/syad067)
 - [ ] Bouckaert (2024), [Variational Bayesian phylogenies through matrix representation of tree space](https://doi.org/10.7717/peerj.17276)
+- [ ] Macaulay, Fourment (2024), [Differentiable phylogenetics via hyperbolic embeddings with Dodonaphy](https://doi.org/10.1093/bioadv/vbae082)
 - [ ] Stolz et al. (2025), [Enhancing Evolutionary Timelines: The Impact of Stratigraphic Range Information on Phylogenetic Inference](https://doi.org/10.1101/2025.04.17.649084)
 - [ ] Blassel et al. (2025), [Likelihood-free inference of phylogenetic tree posterior distributions](https://arxiv.org/abs/2510.12976)
 - [ ] Klawitter, Drummond (2026), [Bayesian credible sets for phylogenetic tree topologies with applications to coverage analysis and cross-model comparison](https://doi.org/10.1093/molbev/msag141)
@@ -370,7 +371,6 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Anisimova, Gascuel (2006), [Approximate Likelihood-Ratio Test for Branches: A Fast, Accurate, and Powerful Alternative](https://doi.org/10.1080/10635150600755453)
 - [ ] Rasmussen, Kellis (2007), [Accurate gene-tree reconstruction by learning gene- and species-specific substitution rates across multiple complete genomes](https://doi.org/10.1101/gr.7105007)
 - [ ] Whelan (2007), [New Approaches to Phylogenetic Tree Search and Their Application to Large Numbers of Protein Alignments](https://doi.org/10.1080/10635150701611134)
-- [ ] Sonderegger (2007), [The anâtaxis phylogenetic reconstruction algorithm](https://www.semanticscholar.org/paper/b99ead2e3106214011b9bc4cca6901d64a340c37)
 - [ ] Sul, Matthews, Williams (2008), [New Approaches to Compare Phylogenetic Search Heuristics](https://doi.org/10.1109/bibm.2008.81)
 - [ ] Wu, Moulton, Steel (2008), [Refining Phylogenetic Trees Given Additional Data: An Algorithm Based on Parsimony](https://doi.org/10.1109/tcbb.2008.102)
 - [ ] Fischer, Thatte (2009), [Maximum parsimony on subsets of taxa](https://doi.org/10.1016/j.jtbi.2009.06.010)

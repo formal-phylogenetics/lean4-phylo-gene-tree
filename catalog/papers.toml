@@ -4,9 +4,10 @@
 #
 # Started on 2026-11-25 from the maintainer's checklist and its expansion. The families, their
 # papers and the order of the papers in each, by year, are those of the maintainer's catalogue of
-# the field (2026-11-28), but for its drafts, which are not published. The citations of the entries
-# made before it were checked against Crossref; the others are the catalogue's. Each formalization
-# records the exact citation in its Phase 0, and corrects the entry here.
+# the field (2026-11-28), but for its drafts, which are not published, and the works whose paper
+# could not be had. Dodonaphy (Macaulay, Fourment 2024) is the maintainer's addition. The citations
+# of the entries made before it were checked against Crossref; the others are the catalogue's. Each
+# formalization records the exact citation in its Phase 0, and corrects the entry here.
 #
 # Fields of a paper:
 #   id          the repository is lean4-<id>: the method's name in lower case when the paper names
@@ -3326,9 +3327,22 @@ root = "Bouckaert2024"
 status = "todo"
 
 [[paper]]
-id = "stolz2025"
+id = "dodonaphy"
 family = 4
 order = 50
+short = "Dodonaphy"
+authors = "Macaulay, Fourment"
+year = "2024"
+title = "Differentiable phylogenetics via hyperbolic embeddings with Dodonaphy"
+url = "https://doi.org/10.1093/bioadv/vbae082"
+kind = "method"
+root = "Dodonaphy"
+status = "todo"
+
+[[paper]]
+id = "stolz2025"
+family = 4
+order = 51
 authors = "Stolz et al."
 year = "2025"
 title = "Enhancing Evolutionary Timelines: The Impact of Stratigraphic Range Information on Phylogenetic Inference"
@@ -3340,7 +3354,7 @@ status = "todo"
 [[paper]]
 id = "blassel2025"
 family = 4
-order = 51
+order = 52
 authors = "Blassel et al."
 year = "2025"
 title = "Likelihood-free inference of phylogenetic tree posterior distributions"
@@ -3352,7 +3366,7 @@ status = "todo"
 [[paper]]
 id = "klawitter2026"
 family = 4
-order = 52
+order = 53
 authors = "Klawitter, Drummond"
 year = "2026"
 title = "Bayesian credible sets for phylogenetic tree topologies with applications to coverage analysis and cross-model comparison"
@@ -3364,7 +3378,7 @@ status = "todo"
 [[paper]]
 id = "didelot2026"
 family = 4
-order = 53
+order = 54
 authors = "Didelot, Falush, Wilson"
 year = "2026"
 title = "Bayesian phylogenetic inference accounting for recombination in whole bacterial genomes"
@@ -3376,7 +3390,7 @@ status = "todo"
 [[paper]]
 id = "jiao2026"
 family = 4
-order = 54
+order = 55
 authors = "Jiao, Flouris, Yang"
 year = "2026"
 title = "Mixing efficiency of trans-model Markov chain Monte Carlo algorithms with applications in Bayesian phylogenetics"
@@ -3737,21 +3751,9 @@ root = "Whelan2007"
 status = "todo"
 
 [[paper]]
-id = "sonderegger2007"
-family = 5
-order = 29
-authors = "Sonderegger"
-year = "2007"
-title = "The anâtaxis phylogenetic reconstruction algorithm"
-url = "https://www.semanticscholar.org/paper/b99ead2e3106214011b9bc4cca6901d64a340c37"
-kind = "method"
-root = "Sonderegger2007"
-status = "todo"
-
-[[paper]]
 id = "sul2008"
 family = 5
-order = 30
+order = 29
 authors = "Sul, Matthews, Williams"
 year = "2008"
 title = "New Approaches to Compare Phylogenetic Search Heuristics"
@@ -3763,7 +3765,7 @@ status = "todo"
 [[paper]]
 id = "wu2008"
 family = 5
-order = 31
+order = 30
 authors = "Wu, Moulton, Steel"
 year = "2008"
 title = "Refining Phylogenetic Trees Given Additional Data: An Algorithm Based on Parsimony"
@@ -3775,7 +3777,7 @@ status = "todo"
 [[paper]]
 id = "fischer2009"
 family = 5
-order = 32
+order = 31
 authors = "Fischer, Thatte"
 year = "2009"
 title = "Maximum parsimony on subsets of taxa"
@@ -3787,7 +3789,7 @@ status = "todo"
 [[paper]]
 id = "giga"
 family = 5
-order = 33
+order = 32
 short = "GIGA"
 authors = "Thomas"
 year = "2010"
@@ -3800,7 +3802,7 @@ status = "todo"
 [[paper]]
 id = "didier2011"
 family = 5
-order = 34
+order = 33
 authors = "Didier"
 year = "2011"
 title = "Parametric Maximum Parsimonious Reconstruction on Trees"
@@ -3812,7 +3814,7 @@ status = "todo"
 [[paper]]
 id = "brown2011"
 family = 5
-order = 35
+order = 34
 authors = "Brown, Truszkowski"
 year = "2011"
 title = "Towards a Practical O(n logn) Phylogeny Algorithm"
@@ -3824,7 +3826,7 @@ status = "todo"
 [[paper]]
 id = "dactal"
 family = 5
-order = 36
+order = 35
 short = "DACTAL"
 authors = "Nelesen et al."
 year = "2012"
@@ -3837,7 +3839,7 @@ status = "todo"
 [[paper]]
 id = "truszkowski2013"
 family = 5
-order = 37
+order = 36
 authors = "Truszkowski"
 year = "2013"
 title = "Fast Algorithms for Large-Scale Phylogenetic Reconstruction"
@@ -3849,7 +3851,7 @@ status = "todo"
 [[paper]]
 id = "mihaescu2013"
 family = 5
-order = 38
+order = 37
 authors = "Mihaescu, Hill, Rao"
 year = "2013"
 title = "Fast Phylogeny Reconstruction Through Learning of Ancestral Sequences"
@@ -3861,7 +3863,7 @@ status = "todo"
 [[paper]]
 id = "aberer2013"
 family = 5
-order = 39
+order = 38
 authors = "Aberer, Krompass, Stamatakis"
 year = "2013"
 title = "Pruning Rogue Taxa Improves Phylogenetic Accuracy: An Efficient Algorithm and Webservice"
@@ -3873,7 +3875,7 @@ status = "todo"
 [[paper]]
 id = "minh2013"
 family = 5
-order = 40
+order = 39
 authors = "Minh, Nguyen, von Haeseler"
 year = "2013"
 title = "Ultrafast Approximation for Phylogenetic Bootstrap"
@@ -3885,7 +3887,7 @@ status = "todo"
 [[paper]]
 id = "bitphylogeny"
 family = 5
-order = 41
+order = 40
 short = "BitPhylogeny"
 authors = "Yuan et al."
 year = "2015"
@@ -3898,7 +3900,7 @@ status = "todo"
 [[paper]]
 id = "hoang2016"
 family = 5
-order = 42
+order = 41
 authors = "Hoang et al."
 year = "2016"
 title = "A new phylogenetic tree sampling method for maximum parsimony bootstrapping and proof-of-concept implementation"
@@ -3910,7 +3912,7 @@ status = "todo"
 [[paper]]
 id = "mai2017"
 family = 5
-order = 43
+order = 42
 authors = "Mai, Sayyari, Mirarab"
 year = "2017"
 title = "Minimum variance rooting of phylogenetic trees and implications for species tree reconstruction"
@@ -3922,7 +3924,7 @@ status = "todo"
 [[paper]]
 id = "mpboot"
 family = 5
-order = 44
+order = 43
 short = "MPBoot"
 authors = "Hoang et al."
 year = "2018"
@@ -3935,7 +3937,7 @@ status = "todo"
 [[paper]]
 id = "zhang2018-absolute"
 family = 5
-order = 45
+order = 44
 authors = "Zhang, Rao, Warnow"
 year = "2018"
 title = "New Absolute Fast Converging Phylogeny Estimation Methods with Improved Scalability and Accuracy"
@@ -3947,7 +3949,7 @@ status = "todo"
 [[paper]]
 id = "fischer2018"
 family = 5
-order = 46
+order = 45
 authors = "Fischer"
 year = "2018"
 title = "On the uniqueness of the maximum parsimony tree for data with up to two substitutions: An extension of the classic Buneman theorem in phylogenetics"
@@ -3959,7 +3961,7 @@ status = "todo"
 [[paper]]
 id = "ufboot2"
 family = 5
-order = 47
+order = 46
 short = "UFBoot2"
 authors = "Hoang et al."
 year = "2018"
@@ -3973,7 +3975,7 @@ builds_on = ["minh2013"]
 [[paper]]
 id = "zhang2019"
 family = 5
-order = 48
+order = 47
 authors = "Zhang, Rao, Warnow"
 year = "2019"
 title = "Constrained Incremental Tree Building: New Absolute Fast Converging Phylogeny Estimation Methods with Improved Scalability and Accuracy"
@@ -3985,7 +3987,7 @@ status = "todo"
 [[paper]]
 id = "suvorov2020"
 family = 5
-order = 49
+order = 48
 authors = "Suvorov, Hochuli, Schrider"
 year = "2020"
 title = "Accurate Inference of Tree Topologies from Multiple Sequence Alignments Using Deep Learning"
@@ -3997,7 +3999,7 @@ status = "todo"
 [[paper]]
 id = "park2021"
 family = 5
-order = 50
+order = 49
 authors = "Park, Zaharias, Warnow"
 year = "2021"
 title = "Disjoint Tree Mergers for Large-Scale Maximum Likelihood Tree Estimation"
@@ -4009,7 +4011,7 @@ status = "todo"
 [[paper]]
 id = "villaloboscid2022"
 family = 5
-order = 51
+order = 50
 authors = "Villalobos-Cid et al."
 year = "2022"
 title = "A multi-modal algorithm based on an NSGA-II scheme for phylogenetic tree inference."
@@ -4021,7 +4023,7 @@ status = "todo"
 [[paper]]
 id = "naserkhdour2022"
 family = 5
-order = 52
+order = 51
 authors = "Naser-Khdour, Minh, Lanfear"
 year = "2022"
 title = "Assessing Confidence in Root Placement on Phylogenies: An Empirical Study Using Nonreversible Models for Mammals"
@@ -4033,7 +4035,7 @@ status = "todo"
 [[paper]]
 id = "alachiotis2022"
 family = 5
-order = 53
+order = 52
 authors = "Alachiotis et al."
 year = "2022"
 title = "Scalable Phylogeny Reconstruction with Disaggregated Near-memory Processing"
@@ -4045,7 +4047,7 @@ status = "todo"
 [[paper]]
 id = "fischer2023-defining"
 family = 5
-order = 54
+order = 53
 authors = "Fischer"
 year = "2023"
 title = "Defining Binary Phylogenetic Trees Using Parsimony"
@@ -4057,7 +4059,7 @@ status = "todo"
 [[paper]]
 id = "wilde2023"
 family = 5
-order = 55
+order = 54
 authors = "Wilde, Fischer"
 year = "2023"
 title = "Defining binary phylogenetic trees using parsimony: New bounds"
@@ -4069,7 +4071,7 @@ status = "todo"
 [[paper]]
 id = "wang2023"
 family = 5
-order = 56
+order = 55
 authors = "Wang et al."
 year = "2023"
 title = "Fusang: a framework for phylogenetic tree inference via deep learning"
@@ -4081,7 +4083,7 @@ status = "todo"
 [[paper]]
 id = "ma2024"
 family = 5
-order = 57
+order = 56
 authors = "Ma et al."
 year = "2024"
 title = "Bases-dependent Rapid Phylogenetic Clustering (Bd-RPC) enables precise and efficient phylogenetic estimation in viruses"
@@ -4093,7 +4095,7 @@ status = "todo"
 [[paper]]
 id = "mai2024"
 family = 5
-order = 58
+order = 57
 authors = "Mai, Charvel, Mirarab"
 year = "2024"
 title = "Expectation-Maximization enables Phylogenetic Dating under a Categorical Rate Model"
@@ -4105,7 +4107,7 @@ status = "todo"
 [[paper]]
 id = "lemoine2024"
 family = 5
-order = 59
+order = 58
 authors = "Lemoine, Gascuel"
 year = "2024"
 title = "The Bayesian Phylogenetic Bootstrap and its Application to Short Trees and Branches"
@@ -4117,7 +4119,7 @@ status = "todo"
 [[paper]]
 id = "zhang2025"
 family = 5
-order = 60
+order = 59
 authors = "Zhang et al."
 year = "2025"
 title = "Accurate and Efficient Phylogenetic Inference through End-To-End Deep Learning"
@@ -4129,7 +4131,7 @@ status = "todo"
 [[paper]]
 id = "fischer2025-correctness"
 family = 5
-order = 61
+order = 60
 authors = "Fischer"
 year = "2025"
 title = "On the Correctness of Maximum Parsimony for Data with Few Substitutions in the NNI Neighborhood of Phylogenetic Trees"
@@ -4141,7 +4143,7 @@ status = "todo"
 [[paper]]
 id = "nesterenko2025"
 family = 5
-order = 62
+order = 61
 authors = "Nesterenko et al."
 year = "2025"
 title = "Phyloformer: Fast, Accurate, and Versatile Phylogenetic Reconstruction with Deep Neural Networks"
@@ -4153,7 +4155,7 @@ status = "todo"
 [[paper]]
 id = "iq-net"
 family = 5
-order = 63
+order = 62
 short = "IQ-NET"
 authors = "Yang et al."
 year = "2026"

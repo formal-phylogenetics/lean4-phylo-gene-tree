@@ -107,7 +107,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Stamatakis, Alachiotis (2010), [Time and memory efficient likelihood-based tree searches on phylogenomic alignments with missing data](https://doi.org/10.1093/bioinformatics/btq205)
 - [ ] Izquierdo-Carrasco, Smith, Stamatakis (2011), [Algorithms, data structures, and numerics for likelihood-based phylogenetic inference of huge trees](https://doi.org/10.1186/1471-2105-12-470)
 - [ ] Westesson et al. (2011), [An alignment-free generalization to indels of Felsenstein's phylogenetic pruning algorithm](https://www.semanticscholar.org/paper/b487b0cc69b2930470a30818a5bccfa2b96bfdfb)
-- [ ] Betreuer et al. (2011), [An Efficient Algorithm for Phylogeny Reconstruction by Maximum Likelihood](https://www.semanticscholar.org/paper/f8a394209b2c076e549e709d389b429c6c69afea)
+- [ ] Nguyen (2011), [An Efficient Algorithm for Phylogeny Reconstruction by Maximum Likelihood](https://www.semanticscholar.org/paper/f8a394209b2c076e549e709d389b429c6c69afea)
 - [ ] Holder, Steel (2011), [Estimating phylogenetic trees from pairwise likelihoods and posterior probabilities of substitution counts](https://doi.org/10.1016/j.jtbi.2011.04.005)
 - [ ] Kiryu (2011), [Sufficient statistics and expectation maximization algorithms in phylogenetic tree models](https://doi.org/10.1093/bioinformatics/btr420)
 - [ ] Tsuji et al. (2012), [An asynchronous parallel genetic algorithm for the maximum likelihood phylogenetic tree search](https://doi.org/10.1109/cec.2012.6256560)

@@ -29,11 +29,11 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | [1. Maximum likelihood](#1-maximum-likelihood) | 70 | 0 | 0 | 0 | 70 |
 | [2. Distance-based inference](#2-distance-based-inference) | 67 | 0 | 0 | 2 | 65 |
 | [3. Evolutionary models and model selection](#3-evolutionary-models-and-model-selection) | 75 | 0 | 0 | 0 | 75 |
-| [4. Bayesian inference](#4-bayesian-inference) | 55 | 0 | 0 | 0 | 55 |
+| [4. Bayesian inference](#4-bayesian-inference) | 56 | 0 | 0 | 0 | 56 |
 | [5. Parsimony, support, rooting and scalable inference](#5-parsimony-support-rooting-and-scalable-inference) | 62 | 0 | 0 | 0 | 62 |
-| [6. Ancestral state and sequence reconstruction](#6-ancestral-state-and-sequence-reconstruction) | 22 | 0 | 0 | 0 | 22 |
+| [6. Ancestral state and sequence reconstruction](#6-ancestral-state-and-sequence-reconstruction) | 23 | 0 | 0 | 0 | 23 |
 | [7. Alignment-free tree inference](#7-alignment-free-tree-inference) | 32 | 0 | 0 | 0 | 32 |
-| **All** | **383** | **0** | **0** | **2** | **381** |
+| **All** | **385** | **0** | **0** | **2** | **383** |
 
 <!-- END catalog:summary -->
 
@@ -340,6 +340,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Klawitter, Drummond (2026), [Bayesian credible sets for phylogenetic tree topologies with applications to coverage analysis and cross-model comparison](https://doi.org/10.1093/molbev/msag141)
 - [ ] Didelot, Falush, Wilson (2026), [Bayesian phylogenetic inference accounting for recombination in whole bacterial genomes](https://doi.org/10.64898/2026.11.04.764181)
 - [ ] Jiao, Flouris, Yang (2026), [Mixing efficiency of trans-model Markov chain Monte Carlo algorithms with applications in Bayesian phylogenetics](https://arxiv.org/abs/2607.07188)
+- [ ] Macaulay, Darling, Fourment (2023), [Fidelity of hyperbolic space for Bayesian phylogenetic inference](https://doi.org/10.1371/journal.pcbi.1011084)
 
 ### 5. Parsimony, support, rooting and scalable inference
 
@@ -430,6 +431,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Moutet, Rivals, Pardi (2025), [Algorithms to reconstruct past indels: The deletion-only parsimony problem](https://doi.org/10.1371/journal.pcbi.1012585)
 - [ ] Salman, Hosszú (2025), [TaxaTreeMapper: A Novel Algorithm for Phylogenetic Ancestral State Reconstruction Using Set Theory](https://doi.org/10.36244/icj.2025.5.2)
 - [ ] Jin (2026), [A three-leaf counterexample for Fitch reconstruction under a molecular clock](https://clopen.solutions/submissions/aim-paper-main-43/v1/)
+- [ ] Patro et al. (2012), [Parsimonious reconstruction of network evolution](https://doi.org/10.1186/1748-7188-7-25)
 
 ### 7. Alignment-free tree inference
 

@@ -3399,6 +3399,18 @@ kind = "method"
 root = "Jiao2026"
 status = "todo"
 
+[[paper]]
+id = "macaulay2023"
+family = 4
+order = 56
+authors = "Macaulay, Darling, Fourment"
+year = "2023"
+title = "Fidelity of hyperbolic space for Bayesian phylogenetic inference"
+url = "https://doi.org/10.1371/journal.pcbi.1011084"
+kind = "method+evaluation"
+root = "Macaulay2023"
+status = "todo"
+
 # ---------------------------------------------------------------------------------------------
 # 5. Parsimony, support, rooting and scalable inference
 # ---------------------------------------------------------------------------------------------
@@ -4436,6 +4448,18 @@ title = "A three-leaf counterexample for Fitch reconstruction under a molecular 
 url = "https://clopen.solutions/submissions/aim-paper-main-43/v1/"
 kind = "theory"
 root = "Jin2026"
+status = "todo"
+
+[[paper]]
+id = "patro2012"
+family = 6
+order = 23
+authors = "Patro et al."
+year = "2012"
+title = "Parsimonious reconstruction of network evolution"
+url = "https://doi.org/10.1186/1748-7188-7-25"
+kind = "theory+algorithm"
+root = "Patro2012"
 status = "todo"
 
 # ---------------------------------------------------------------------------------------------

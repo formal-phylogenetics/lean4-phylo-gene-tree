@@ -27,13 +27,13 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Maximum likelihood](#1-maximum-likelihood) | 72 | 0 | 0 | 0 | 72 |
-| [2. Distance-based inference](#2-distance-based-inference) | 68 | 0 | 0 | 2 | 66 |
+| [2. Distance-based inference](#2-distance-based-inference) | 69 | 0 | 0 | 2 | 67 |
 | [3. Evolutionary models and model selection](#3-evolutionary-models-and-model-selection) | 76 | 0 | 0 | 0 | 76 |
 | [4. Bayesian inference](#4-bayesian-inference) | 56 | 0 | 0 | 0 | 56 |
-| [5. Parsimony, support, rooting and scalable inference](#5-parsimony-support-rooting-and-scalable-inference) | 69 | 0 | 0 | 0 | 69 |
+| [5. Parsimony, support, rooting and scalable inference](#5-parsimony-support-rooting-and-scalable-inference) | 73 | 0 | 0 | 0 | 73 |
 | [6. Ancestral state and sequence reconstruction](#6-ancestral-state-and-sequence-reconstruction) | 23 | 0 | 0 | 0 | 23 |
-| [7. Alignment-free tree inference](#7-alignment-free-tree-inference) | 42 | 0 | 0 | 0 | 42 |
-| **All** | **406** | **0** | **0** | **2** | **404** |
+| [7. Alignment-free tree inference](#7-alignment-free-tree-inference) | 43 | 0 | 0 | 0 | 43 |
+| **All** | **412** | **0** | **0** | **2** | **410** |
 
 <!-- END catalog:summary -->
 
@@ -153,6 +153,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Makarenkov, Leclerc (1999), [An Algorithm for the Fitting of a Tree Metric According to a Weighted Least-Squares Criterion](https://doi.org/10.1007/s003579900040)
 - [ ] Pearson, Robins, Zhang (1999), [Generalized neighbor-joining: more reliable phylogenetic tree reconstruction](https://doi.org/10.1093/oxfordjournals.molbev.a026165)
 - [ ] ★ Atteson (1999), [The Performance of Neighbor-Joining Methods of Phylogenetic Reconstruction](https://doi.org/10.1007/PL00008277)
+- [ ] Huson, Smith, Warnow (1999), [Estimating Large Distances in Phylogenetic Reconstruction](https://doi.org/10.1007/3-540-48318-7_22)
 - [ ] Pauplin (2000), [Direct Calculation of a Tree Length Using a Distance Matrix](https://doi.org/10.1007/s002390010065)
 - [ ] Ota, Li (2000), [NJML: a hybrid algorithm for the neighbor-joining and maximum-likelihood methods](https://doi.org/10.1093/oxfordjournals.molbev.a026423)
 - [ ] Bruno, Socci, Halpern (2000), [Weighted Neighbor Joining: A Likelihood-Based Approach to Distance-Based Phylogeny Reconstruction](https://doi.org/10.1093/oxfordjournals.molbev.a026231)
@@ -360,6 +361,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Strimmer, von Haeseler (1997), [Likelihood-mapping: A simple method to visualize phylogenetic content of a sequence alignment](https://doi.org/10.1073/pnas.94.13.6815)
 - [ ] Tuffley, Steel (1997), [Links Between Maximum Likelihood and Maximum Parsimony Under a Simple Model of Site Substitution](https://doi.org/10.1007/BF02459467)
 - [ ] Berlocher, Swofford (1997), [Searching for Phylogenetic Trees Under the Frequency Parsimony Criterion: An Approximation Using Generalized Parsimony](https://doi.org/10.2307/2413645)
+- [ ] Rice, Warnow (1997), [Parsimony is hard to beat!](https://doi.org/10.1007/bfb0045079)
 - [ ] Ronquist (1998), [Fast Fitch‐Parsimony Algorithms for Large Data Sets](https://doi.org/10.1111/j.1096-0031.1998.tb00346.x)
 - [ ] Huson, Nettles, Warnow (1999), [Disk-Covering, a Fast-Converging Method for Phylogenetic Tree Reconstruction](https://doi.org/10.1089/106652799318337)
 - [ ] Huson et al. (1999), [Hybrid Tree Reconstruction Methods](https://doi.org/10.1145/347792.347812)
@@ -372,6 +374,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Moret, Wang, Warnow (2002), [Toward new software for computational phylogenetics](https://doi.org/10.1109/mc.2002.1016902)
 - [ ] Moret, Warnow (2002), [Reconstructing Optimal Phylogenetic Trees: A Challenge in Experimental Algorithmics](https://doi.org/10.1007/3-540-36383-1_8)
 - [ ] Nakhleh et al. (2002), [The Accuracy of Fast Phylogenetic Methods for Large Datasets](https://doi.org/10.1142/9789812799623_0020)
+- [ ] Stockham, Wang, Warnow (2002), [Statistically based postprocessing of phylogenetic analysis by clustering](https://doi.org/10.1093/bioinformatics/18.suppl_1.s285)
 - [ ] Ganapathy, Ramachandran, Warnow (2003), [Better Hill-Climbing Searches for Parsimony](https://doi.org/10.1007/978-3-540-39763-2_19)
 - [ ] Roshan et al. (2004), [Rec-I-DCM3: A Fast Algorithmic Technique for Reconstructing Large Phylogenetic Trees](https://doi.org/10.1109/CSB.2004.1332422)
 - [ ] Coarfa et al. (2005), [PRec-I-DCM3: A Parallel Framework for Fast and Accurate Large Scale Phylogeny Reconstruction](https://doi.org/10.1109/icpads.2005.240)
@@ -401,12 +404,14 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Fischer (2019), [On the uniqueness of the maximum parsimony tree for data with up to two substitutions: An extension of the classic Buneman theorem in phylogenetics](https://doi.org/10.1016/j.ympev.2019.03.013)
 - [ ] Hoang et al. (2018), [UFBoot2: Improving the Ultrafast Bootstrap Approximation](https://doi.org/10.1093/molbev/msx281)
 - [ ] Zhang, Rao, Warnow (2019), [Constrained Incremental Tree Building: New Absolute Fast Converging Phylogeny Estimation Methods with Improved Scalability and Accuracy](https://doi.org/10.1186/s13015-019-0136-9)
+- [ ] Warnow (2019), [Divide-and-Conquer Tree Estimation: Opportunities and Challenges](https://doi.org/10.1007/978-3-030-10837-3_6)
 - [ ] Suvorov, Hochuli, Schrider (2020), [Accurate Inference of Tree Topologies from Multiple Sequence Alignments Using Deep Learning](https://doi.org/10.1093/sysbio/syz060)
 - [ ] Park, Zaharias, Warnow (2021), [Disjoint Tree Mergers for Large-Scale Maximum Likelihood Tree Estimation](https://doi.org/10.3390/a14050148)
 - [ ] Villalobos-Cid et al. (2022), [A multi-modal algorithm based on an NSGA-II scheme for phylogenetic tree inference](https://doi.org/10.1016/j.biosystems.2022.104606)
 - [ ] Naser-Khdour, Minh, Lanfear (2022), [Assessing Confidence in Root Placement on Phylogenies: An Empirical Study Using Nonreversible Models for Mammals](https://doi.org/10.1093/sysbio/syab067)
 - [ ] Alachiotis et al. (2021), [Scalable Phylogeny Reconstruction with Disaggregated Near-memory Processing](https://doi.org/10.1145/3484983)
 - [ ] Le et al. (2021), [Using Constrained-INC for Large-Scale Gene Tree and Species Tree Estimation](https://doi.org/10.1109/tcbb.2020.2990867)
+- [ ] Zaharias, Grosshauser, Warnow (2022), [Re-evaluating Deep Neural Networks for Phylogeny Estimation: The Issue of Taxon Sampling](https://doi.org/10.1089/cmb.2021.0383)
 - [ ] Fischer (2023), [Defining Binary Phylogenetic Trees Using Parsimony](https://doi.org/10.1007/s00026-022-00627-x)
 - [ ] Wilde, Fischer (2023), [Defining binary phylogenetic trees using parsimony: New bounds](https://doi.org/10.1016/j.dam.2023.08.005)
 - [ ] Wang et al. (2023), [Fusang: a framework for phylogenetic tree inference via deep learning](https://doi.org/10.1093/nar/gkad805)
@@ -458,6 +463,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Moret, Tang, Warnow (2005), [Reconstructing Phylogenies from Gene-Content and Gene-Order Data](https://doi.org/10.1093/oso/9780198566106.003.0012)
 - [ ] Moret, Warnow (2005), [Advances in Phylogeny Reconstruction from Gene Order and Content Data](https://doi.org/10.1016/s0076-6879(05)95035-0)
 - [ ] Wang et al. (2006), [Distance-Based Genome Rearrangement Phylogeny](https://doi.org/10.1007/s00239-005-0216-y)
+- [ ] Wang, Warnow (2006), [Reconstructing Chromosomal Evolution](https://doi.org/10.1137/s0097539701397229)
 - [ ] Hu et al. (2011), [Maximum likelihood phylogenetic reconstruction using gene order encodings](https://doi.org/10.1109/cibcb.2011.5948459)
 - [ ] Kolekar, Kale, Kulkarni-Kale (2012), [Alignment-free distance measure based on return time distribution for sequence analysis: Applications to clustering, molecular phylogeny and subtyping](https://doi.org/10.1016/j.ympev.2012.07.003)
 - [ ] Kelly, Maini (2013), [DendroBLAST: Approximate Phylogenetic Trees in the Absence of Multiple Sequence Alignments](https://doi.org/10.1371/journal.pone.0058537)

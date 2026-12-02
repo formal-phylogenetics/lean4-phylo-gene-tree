@@ -4905,7 +4905,7 @@ authors = "Bernard et al."
 year = "2019"
 title = "Alignment-free inference of hierarchical and reticulate phylogenomic relationships"
 url = "https://doi.org/10.1093/bib/bbx067"
-kind = "method"
+kind = "survey"
 root = "Bernard2019"
 status = "todo"
 

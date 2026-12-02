@@ -26,14 +26,14 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Maximum likelihood](#1-maximum-likelihood) | 70 | 0 | 0 | 0 | 70 |
-| [2. Distance-based inference](#2-distance-based-inference) | 67 | 0 | 0 | 2 | 65 |
-| [3. Evolutionary models and model selection](#3-evolutionary-models-and-model-selection) | 75 | 0 | 0 | 0 | 75 |
+| [1. Maximum likelihood](#1-maximum-likelihood) | 72 | 0 | 0 | 0 | 72 |
+| [2. Distance-based inference](#2-distance-based-inference) | 68 | 0 | 0 | 2 | 66 |
+| [3. Evolutionary models and model selection](#3-evolutionary-models-and-model-selection) | 76 | 0 | 0 | 0 | 76 |
 | [4. Bayesian inference](#4-bayesian-inference) | 56 | 0 | 0 | 0 | 56 |
-| [5. Parsimony, support, rooting and scalable inference](#5-parsimony-support-rooting-and-scalable-inference) | 62 | 0 | 0 | 0 | 62 |
+| [5. Parsimony, support, rooting and scalable inference](#5-parsimony-support-rooting-and-scalable-inference) | 69 | 0 | 0 | 0 | 69 |
 | [6. Ancestral state and sequence reconstruction](#6-ancestral-state-and-sequence-reconstruction) | 23 | 0 | 0 | 0 | 23 |
-| [7. Alignment-free tree inference](#7-alignment-free-tree-inference) | 32 | 0 | 0 | 0 | 32 |
-| **All** | **385** | **0** | **0** | **2** | **383** |
+| [7. Alignment-free tree inference](#7-alignment-free-tree-inference) | 42 | 0 | 0 | 0 | 42 |
+| **All** | **406** | **0** | **0** | **2** | **404** |
 
 <!-- END catalog:summary -->
 
@@ -110,6 +110,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Nguyen (2011), [An Efficient Algorithm for Phylogeny Reconstruction by Maximum Likelihood](https://www.semanticscholar.org/paper/f8a394209b2c076e549e709d389b429c6c69afea)
 - [ ] Holder, Steel (2011), [Estimating phylogenetic trees from pairwise likelihoods and posterior probabilities of substitution counts](https://doi.org/10.1016/j.jtbi.2011.04.005)
 - [ ] Kiryu (2011), [Sufficient statistics and expectation maximization algorithms in phylogenetic tree models](https://doi.org/10.1093/bioinformatics/btr420)
+- [ ] Liu, Linder, Warnow (2011), [RAxML and FastTree: Comparing Two Methods for Large-Scale Maximum Likelihood Phylogeny Estimation](https://doi.org/10.1371/journal.pone.0027731)
 - [ ] Tsuji et al. (2012), [An asynchronous parallel genetic algorithm for the maximum likelihood phylogenetic tree search](https://doi.org/10.1109/cec.2012.6256560)
 - [ ] Kenney, Gu (2012), [Hessian Calculation for Phylogenetic Likelihood based on the Pruning Algorithm and its Applications](https://doi.org/10.1515/1544-6115.1779)
 - [ ] Stamatakis (2014), [RAxML Version 8: A Tool for Phylogenetic Analysis and Post-Analysis of Large Phylogenies](https://doi.org/10.1093/bioinformatics/btu033)
@@ -125,6 +126,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Whidden et al. (2020), [Systematic Exploration of the High Likelihood Set of Phylogenetic Tree Topologies](https://doi.org/10.1093/sysbio/syz047)
 - [ ] Feng et al. (2021), [Estimation of cell lineage trees by maximum-likelihood phylogenetics](https://doi.org/10.1214/20-aoas1400)
 - [ ] Azouri et al. (2021), [Harnessing machine learning to guide phylogenetic-tree search algorithms](https://doi.org/10.1038/s41467-021-22073-8)
+- [ ] Smirnov, Warnow (2021), [Phylogeny Estimation Given Sequence Length Heterogeneity](https://doi.org/10.1093/sysbio/syaa058)
 - [ ] Kaindl, Small, Stam (2022), [AB12PHYLO: An Integrated Pipeline for Maximum Likelihood Phylogenetic Inference from ABI Trace Data](https://doi.org/10.1094/phytofr-08-21-0055-a)
 - [ ] Jun et al. (2023), [A topology-marginal composite likelihood via a generalized phylogenetic pruning algorithm](https://doi.org/10.1186/s13015-023-00235-1)
 - [ ] Togkousidis et al. (2023), [Adaptive RAxML-NG: Accelerating Phylogenetic Inference under Maximum Likelihood using Dataset Difficulty](https://doi.org/10.1093/molbev/msad227)
@@ -157,6 +159,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Desper, Gascuel (2002), [Fast and Accurate Phylogeny Reconstruction Algorithms Based on the Minimum-Evolution Principle](https://doi.org/10.1089/106652702761034136)
 - [ ] Ranwez, Gascuel (2002), [Improvement of Distance-Based Phylogenetic Methods by a Local Maximum Likelihood Approach Using Triplets](https://doi.org/10.1093/oxfordjournals.molbev.a004019)
 - [ ] Denis, Gascuel (2003), [On the consistency of the minimum evolution principle of phylogenetic inference](https://doi.org/10.1016/s0166-218x(02)00285-8)
+- [ ] St. John et al. (2003), [Performance study of phylogenetic methods: (unweighted) quartet methods and neighbor-joining](https://doi.org/10.1016/s0196-6774(03)00049-x)
 - [ ] Desper, Gascuel (2004), [Theoretical Foundation of the Balanced Minimum Evolution Method of Phylogenetic Inference and Its Relationship to Weighted Least-Squares Tree Fitting](https://doi.org/10.1093/molbev/msh049)
 - [ ] Ogurtsov, Sunyaev, Kondrashov (2004), [Indel-Based Evolutionary Distance and Mouse–Human Divergence](https://doi.org/10.1101/gr.2450504)
 - [ ] Mailund, Pedersen (2004), [QuickJoin—fast neighbour-joining tree reconstruction](https://doi.org/10.1093/bioinformatics/bth359)
@@ -239,6 +242,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Bollback (2002), [Bayesian Model Adequacy and Choice in Phylogenetics](https://doi.org/10.1093/oxfordjournals.molbev.a004175)
 - [ ] Jow et al. (2002), [Bayesian Phylogenetics Using an RNA Substitution Model Applied to Early Mammalian Evolution](https://doi.org/10.1093/oxfordjournals.molbev.a004221)
 - [ ] Huelsenbeck (2002), [Testing a Covariotide Model of DNA Substitution](https://doi.org/10.1093/oxfordjournals.molbev.a004128)
+- [ ] Nakhleh et al. (2002), [Estimating the Deviation from a Molecular Clock](https://doi.org/10.1007/3-540-45784-4_22)
 - [ ] Susko et al. (2003), [Estimation of Rates-Across-Sites Distributions in Phylogenetic Substitution Models](https://doi.org/10.1080/10635150390235395)
 - [ ] Siepel, Haussler (2004), [Phylogenetic Estimation of Context-Dependent Substitution Rates by Maximum Likelihood](https://doi.org/10.1093/molbev/msh039)
 - [ ] ★ Lartillot, Philippe (2004), [A Bayesian Mixture Model for Across-Site Heterogeneities in the Amino-Acid Replacement Process](https://doi.org/10.1093/molbev/msh112)
@@ -365,10 +369,16 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Shimodaira (2002), [An Approximately Unbiased Test of Phylogenetic Tree Selection](https://doi.org/10.1080/10635150290069913)
 - [ ] Huelsenbeck, Bollback, Levine (2002), [Inferring the Root of a Phylogenetic Tree](https://doi.org/10.1080/106351502753475862)
 - [ ] Waddell, Kishino, Ota (2002), [Very fast algorithms for evaluating the stability of ML and Bayesian phylogenetic trees from sequence data](https://doi.org/10.11234/gi1990.13.82)
+- [ ] Moret, Wang, Warnow (2002), [Toward new software for computational phylogenetics](https://doi.org/10.1109/mc.2002.1016902)
+- [ ] Moret, Warnow (2002), [Reconstructing Optimal Phylogenetic Trees: A Challenge in Experimental Algorithmics](https://doi.org/10.1007/3-540-36383-1_8)
+- [ ] Nakhleh et al. (2002), [The Accuracy of Fast Phylogenetic Methods for Large Datasets](https://doi.org/10.1142/9789812799623_0020)
+- [ ] Ganapathy, Ramachandran, Warnow (2003), [Better Hill-Climbing Searches for Parsimony](https://doi.org/10.1007/978-3-540-39763-2_19)
 - [ ] Roshan et al. (2004), [Rec-I-DCM3: A Fast Algorithmic Technique for Reconstructing Large Phylogenetic Trees](https://doi.org/10.1109/CSB.2004.1332422)
 - [ ] Coarfa et al. (2005), [PRec-I-DCM3: A Parallel Framework for Fast and Accurate Large Scale Phylogeny Reconstruction](https://doi.org/10.1109/icpads.2005.240)
 - [ ] Yap, Speed (2005), [Rooting a Phylogenetic Tree with Nonreversible Substitution Models](https://doi.org/10.1186/1471-2148-5-2)
 - [ ] Sanjuán, Wróbel (2005), [Weighted Least-Squares Likelihood Ratio Test for Branch Testing in Phylogenies Reconstructed from Distance Measures](https://doi.org/10.1080/10635150590923308)
+- [ ] Warnow (2005), [Large-scale Phylogenetic Analysis](https://doi.org/10.1201/9781420036275.ch21)
+- [ ] Linder, Warnow (2005), [An Overview of Phylogeny Reconstruction](https://doi.org/10.1201/9781420036275.pt5)
 - [ ] Anisimova, Gascuel (2006), [Approximate Likelihood-Ratio Test for Branches: A Fast, Accurate, and Powerful Alternative](https://doi.org/10.1080/10635150600755453)
 - [ ] Rasmussen, Kellis (2007), [Accurate gene-tree reconstruction by learning gene- and species-specific substitution rates across multiple complete genomes](https://doi.org/10.1101/gr.7105007)
 - [ ] Whelan (2007), [New Approaches to Phylogenetic Tree Search and Their Application to Large Numbers of Protein Alignments](https://doi.org/10.1080/10635150701611134)
@@ -396,6 +406,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Villalobos-Cid et al. (2022), [A multi-modal algorithm based on an NSGA-II scheme for phylogenetic tree inference](https://doi.org/10.1016/j.biosystems.2022.104606)
 - [ ] Naser-Khdour, Minh, Lanfear (2022), [Assessing Confidence in Root Placement on Phylogenies: An Empirical Study Using Nonreversible Models for Mammals](https://doi.org/10.1093/sysbio/syab067)
 - [ ] Alachiotis et al. (2021), [Scalable Phylogeny Reconstruction with Disaggregated Near-memory Processing](https://doi.org/10.1145/3484983)
+- [ ] Le et al. (2021), [Using Constrained-INC for Large-Scale Gene Tree and Species Tree Estimation](https://doi.org/10.1109/tcbb.2020.2990867)
 - [ ] Fischer (2023), [Defining Binary Phylogenetic Trees Using Parsimony](https://doi.org/10.1007/s00026-022-00627-x)
 - [ ] Wilde, Fischer (2023), [Defining binary phylogenetic trees using parsimony: New bounds](https://doi.org/10.1016/j.dam.2023.08.005)
 - [ ] Wang et al. (2023), [Fusang: a framework for phylogenetic tree inference via deep learning](https://doi.org/10.1093/nar/gkad805)
@@ -435,8 +446,18 @@ The starred papers (★) are a shorter route through the field.
 
 ### 7. Alignment-free tree inference
 
+- [ ] Cosner et al. (2000), [A New Fast Heuristic for Computing the Breakpoint Phylogeny and Experimental Phylogenetic Analyses of Real and Synthetic Data](https://pubmed.ncbi.nlm.nih.gov/10977071/)
+- [ ] Cosner et al. (2000), [An Empirical Comparison of Phylogenetic Methods on Chloroplast Gene Order Data in Campanulaceae](https://doi.org/10.1007/978-94-011-4309-7_11)
+- [ ] Moret et al. (2001), [A New Implementation and Detailed Study of Breakpoint Analysis](https://doi.org/10.1142/9789814447362_0056)
+- [ ] Moret et al. (2001), [New approaches for reconstructing phylogenies from gene order data](https://doi.org/10.1093/bioinformatics/17.suppl_1.s165)
+- [ ] Moret et al. (2002), [Steps toward accurate reconstructions of phylogenies from gene-order data](https://doi.org/10.1016/s0022-0000(02)00007-7)
+- [ ] Moret, Bader, Warnow (2002), [High-Performance Algorithm Engineering for Computational Phylogenetics](https://doi.org/10.1023/a:1014362705613)
+- [ ] Wang et al. (2002), [Fast Phylogenetic Methods for the Analysis of Genome Rearrangement Data: An Empirical Study](https://doi.org/10.1142/9789812799623_0049)
 - [ ] Tang, Moret (2003), [Scaling up accurate phylogenetic reconstruction from gene-order data](https://doi.org/10.1093/bioinformatics/btg1042)
 - [ ] Qi, Luo, Hao (2004), [CVTree: a phylogenetic tree reconstruction tool based on whole genomes](https://doi.org/10.1093/nar/gkh362)
+- [ ] Moret, Tang, Warnow (2005), [Reconstructing Phylogenies from Gene-Content and Gene-Order Data](https://doi.org/10.1093/oso/9780198566106.003.0012)
+- [ ] Moret, Warnow (2005), [Advances in Phylogeny Reconstruction from Gene Order and Content Data](https://doi.org/10.1016/s0076-6879(05)95035-0)
+- [ ] Wang et al. (2006), [Distance-Based Genome Rearrangement Phylogeny](https://doi.org/10.1007/s00239-005-0216-y)
 - [ ] Hu et al. (2011), [Maximum likelihood phylogenetic reconstruction using gene order encodings](https://doi.org/10.1109/cibcb.2011.5948459)
 - [ ] Kolekar, Kale, Kulkarni-Kale (2012), [Alignment-free distance measure based on return time distribution for sequence analysis: Applications to clustering, molecular phylogeny and subtyping](https://doi.org/10.1016/j.ympev.2012.07.003)
 - [ ] Kelly, Maini (2013), [DendroBLAST: Approximate Phylogenetic Trees in the Absence of Multiple Sequence Alignments](https://doi.org/10.1371/journal.pone.0058537)

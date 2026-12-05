@@ -16,10 +16,11 @@
 #   order       its place in the family, by year
 #   short       the method's name, when it has one
 #   kind        "theory" (an identifiability, consistency or characterization theorem),
-#               "theory+algorithm", "theory+method", "method", "evaluation" (a study of methods on
-#               data, with definitions or claims worth formalizing), "method+evaluation",
-#               "theory+evaluation", or "survey" (a synthesis of a field or a problem: its results,
-#               methods and open questions)
+#               "theory+algorithm", "theory+method", "method", "empirical" (a study of methods on
+#               data, with definitions or claims worth formalizing), "method+empirical",
+#               "theory+empirical", "survey" (a synthesis of a field or a problem: its results,
+#               methods and open questions), or "thesis" (a doctoral or master's thesis whose
+#               results are in no paper of the catalogs)
 #   root        the Lean package, the root of its code and, by default, the paper's name: the
 #               method's name, otherwise first author and year (lean4-phylogenetics'
 #               docs/CONVENTIONS.md, Section 2)
@@ -651,7 +652,7 @@ authors = "Liu, Linder, Warnow"
 year = "2011"
 title = "RAxML and FastTree: Comparing Two Methods for Large-Scale Maximum Likelihood Phylogeny Estimation"
 url = "https://doi.org/10.1371/journal.pone.0027731"
-kind = "evaluation"
+kind = "empirical"
 root = "Liu2011"
 status = "todo"
 
@@ -853,7 +854,7 @@ authors = "Smirnov, Warnow"
 year = "2021"
 title = "Phylogeny Estimation Given Sequence Length Heterogeneity"
 url = "https://doi.org/10.1093/sysbio/syaa058"
-kind = "evaluation"
+kind = "empirical"
 root = "Smirnov2021"
 status = "todo"
 
@@ -1257,7 +1258,7 @@ authors = "St. John et al."
 year = "2003"
 title = "Performance study of phylogenetic methods: (unweighted) quartet methods and neighbor-joining"
 url = "https://doi.org/10.1016/s0196-6774(03)00049-x"
-kind = "theory+evaluation"
+kind = "theory+empirical"
 root = "Stjohn2003"
 status = "todo"
 
@@ -3470,7 +3471,7 @@ authors = "Macaulay, Darling, Fourment"
 year = "2023"
 title = "Fidelity of hyperbolic space for Bayesian phylogenetic inference"
 url = "https://doi.org/10.1371/journal.pcbi.1011084"
-kind = "method+evaluation"
+kind = "method+empirical"
 root = "Macaulay2023"
 status = "todo"
 
@@ -3633,7 +3634,7 @@ authors = "Rice, Warnow"
 year = "1997"
 title = "Parsimony is hard to beat!"
 url = "https://doi.org/10.1007/bfb0045079"
-kind = "evaluation"
+kind = "empirical"
 root = "Rice1997"
 status = "todo"
 
@@ -3781,7 +3782,7 @@ authors = "Nakhleh et al."
 year = "2002"
 title = "The Accuracy of Fast Phylogenetic Methods for Large Datasets"
 url = "https://doi.org/10.1142/9789812799623_0020"
-kind = "evaluation"
+kind = "empirical"
 root = "Nakhleh2002Accuracy"
 status = "todo"
 
@@ -4166,6 +4167,7 @@ url = "https://doi.org/10.1007/978-3-030-10837-3_6"
 kind = "survey"
 root = "Warnow2019"
 status = "todo"
+note = "Its preprint, of an earlier version, is arXiv 1805.03530 (2018), \"Supertree construction: opportunities and challenges\"."
 
 [[paper]]
 id = "suvorov2020"
@@ -4248,7 +4250,7 @@ authors = "Zaharias, Grosshauser, Warnow"
 year = "2022"
 title = "Re-evaluating Deep Neural Networks for Phylogeny Estimation: The Issue of Taxon Sampling"
 url = "https://doi.org/10.1089/cmb.2021.0383"
-kind = "evaluation"
+kind = "empirical"
 root = "Zaharias2022Dnn"
 status = "todo"
 
@@ -4682,7 +4684,7 @@ authors = "Cosner et al."
 year = "2000"
 title = "An Empirical Comparison of Phylogenetic Methods on Chloroplast Gene Order Data in Campanulaceae"
 url = "https://doi.org/10.1007/978-94-011-4309-7_11"
-kind = "evaluation"
+kind = "empirical"
 root = "Cosner2000Empirical"
 status = "todo"
 
@@ -4746,7 +4748,7 @@ authors = "Wang et al."
 year = "2002"
 title = "Fast Phylogenetic Methods for the Analysis of Genome Rearrangement Data: An Empirical Study"
 url = "https://doi.org/10.1142/9789812799623_0049"
-kind = "evaluation"
+kind = "empirical"
 root = "Wang2002"
 status = "todo"
 

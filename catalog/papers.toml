@@ -1110,8 +1110,11 @@ title = "BIONJ: An Improved Version of the NJ Algorithm Based on a Simple Model 
 url = "https://doi.org/10.1093/oxfordjournals.molbev.a025808"
 kind = "method"
 root = "BioNj"
-status = "todo"
+status = "partial"
 builds_on = ["neighbor-joining"]
+covered_by = [
+  { repo = "lean4-layer2017", what = "the variance of the new dissimilarities under its model's Eq. (8), the summand of the objective that BIONJ minimizes (Layer2017/External/Gascuel1997/)" },
+]
 
 [[paper]]
 id = "makarenkov1997"

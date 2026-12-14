@@ -27,13 +27,13 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Maximum likelihood](#1-maximum-likelihood) | 72 | 0 | 0 | 0 | 72 |
-| [2. Distance-based inference](#2-distance-based-inference) | 69 | 0 | 0 | 2 | 67 |
+| [2. Distance-based inference](#2-distance-based-inference) | 69 | 0 | 0 | 3 | 66 |
 | [3. Evolutionary models and model selection](#3-evolutionary-models-and-model-selection) | 76 | 0 | 0 | 1 | 75 |
 | [4. Bayesian inference](#4-bayesian-inference) | 56 | 0 | 0 | 0 | 56 |
 | [5. Parsimony, support, rooting and scalable inference](#5-parsimony-support-rooting-and-scalable-inference) | 73 | 0 | 0 | 0 | 73 |
 | [6. Ancestral state and sequence reconstruction](#6-ancestral-state-and-sequence-reconstruction) | 23 | 0 | 0 | 0 | 23 |
 | [7. Alignment-free tree inference](#7-alignment-free-tree-inference) | 43 | 0 | 0 | 0 | 43 |
-| **All** | **412** | **0** | **0** | **3** | **409** |
+| **All** | **412** | **0** | **0** | **4** | **408** |
 
 <!-- END catalog:summary -->
 
@@ -148,7 +148,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] ★ Lake (1994), [Reconstructing Evolutionary Trees from DNA and Protein Sequences: Paralinear Distances](https://doi.org/10.1073/pnas.91.4.1455)
 - [ ] Lockhart et al. (1994), [Recovering Evolutionary Trees Under a More Realistic Model of Sequence Evolution](https://doi.org/10.1093/oxfordjournals.molbev.a040136)
 - [ ] Farach, Kannan, Warnow (1995), [A Robust Model for Finding Optimal Evolutionary Trees](https://doi.org/10.1007/BF01188585)
-- [ ] Gascuel (1997), [BIONJ: An Improved Version of the NJ Algorithm Based on a Simple Model of Sequence Data](https://doi.org/10.1093/oxfordjournals.molbev.a025808)
+- [ ] Gascuel (1997), [BIONJ: An Improved Version of the NJ Algorithm Based on a Simple Model of Sequence Data](https://doi.org/10.1093/oxfordjournals.molbev.a025808), partly covered by lean4-layer2017
 - [ ] Makarenkov, Leclerc (1997), [Circular orders of tree metrics, and their uses for the reconstruction and fitting of phylogenetic trees](https://doi.org/10.1090/dimacs/037/11)
 - [ ] Makarenkov, Leclerc (1999), [An Algorithm for the Fitting of a Tree Metric According to a Weighted Least-Squares Criterion](https://doi.org/10.1007/s003579900040)
 - [ ] Pearson, Robins, Zhang (1999), [Generalized neighbor-joining: more reliable phylogenetic tree reconstruction](https://doi.org/10.1093/oxfordjournals.molbev.a026165)

@@ -1849,8 +1849,11 @@ title = "Evolution of Protein Molecules"
 url = "https://doi.org/10.1016/b978-1-4832-3211-9.50009-7"
 kind = "theory+algorithm"
 root = "Jukes1969"
-status = "todo"
+status = "partial"
 starred = true
+covered_by = [
+  { repo = "lean4-depp", what = "the Jukes–Cantor model on a rooted tree, the law of a site's pattern of states, and the almost sure convergence of the Jukes–Cantor distance between two taxa to their path length (Depp/External/JukesCantor1969/)" },
+]
 
 [[paper]]
 id = "fitch1970"

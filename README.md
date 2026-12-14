@@ -28,12 +28,12 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Maximum likelihood](#1-maximum-likelihood) | 72 | 0 | 0 | 0 | 72 |
 | [2. Distance-based inference](#2-distance-based-inference) | 69 | 0 | 0 | 2 | 67 |
-| [3. Evolutionary models and model selection](#3-evolutionary-models-and-model-selection) | 76 | 0 | 0 | 0 | 76 |
+| [3. Evolutionary models and model selection](#3-evolutionary-models-and-model-selection) | 76 | 0 | 0 | 1 | 75 |
 | [4. Bayesian inference](#4-bayesian-inference) | 56 | 0 | 0 | 0 | 56 |
 | [5. Parsimony, support, rooting and scalable inference](#5-parsimony-support-rooting-and-scalable-inference) | 73 | 0 | 0 | 0 | 73 |
 | [6. Ancestral state and sequence reconstruction](#6-ancestral-state-and-sequence-reconstruction) | 23 | 0 | 0 | 0 | 23 |
 | [7. Alignment-free tree inference](#7-alignment-free-tree-inference) | 43 | 0 | 0 | 0 | 43 |
-| **All** | **412** | **0** | **0** | **2** | **410** |
+| **All** | **412** | **0** | **0** | **3** | **409** |
 
 <!-- END catalog:summary -->
 
@@ -211,7 +211,7 @@ The starred papers (★) are a shorter route through the field.
 
 ### 3. Evolutionary models and model selection
 
-- [ ] ★ Jukes, Cantor (1969), [Evolution of Protein Molecules](https://doi.org/10.1016/b978-1-4832-3211-9.50009-7)
+- [ ] ★ Jukes, Cantor (1969), [Evolution of Protein Molecules](https://doi.org/10.1016/b978-1-4832-3211-9.50009-7), partly covered by lean4-depp
 - [ ] Fitch, Markowitz (1970), [An improved method for determining codon variability in a gene and its application to the rate of fixation of mutations in evolution](https://doi.org/10.1007/BF00486096)
 - [ ] Neyman (1971), [Molecular Studies of Evolution: A Source of Novel Statistical Problems](https://doi.org/10.1016/B978-0-12-307550-5.50005-8)
 - [ ] ★ Farris (1973), [A Probability Model for Inferring Evolutionary Trees](https://doi.org/10.1093/sysbio/22.3.250)
